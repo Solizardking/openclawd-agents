@@ -1,0 +1,16 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Solizard Agents",
+  "name_for_model": "solizard_agents",
+  "description_for_human": "Solizard-maintained DeFi, trading, portfolio, and Web3 agent definitions JSON API.",
+  "description_for_model": "Solizard-maintained DeFi, trading, portfolio, and Web3 agent definitions JSON API.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "none"
+  },
+  "logo_url": "https://github.com/solizardking.png",
+  "contact_email": "solizardking@users.noreply.github.com",
+  "legal_info_url": "https://github.com/solizardking/agents/blob/main/LICENSE"
+}

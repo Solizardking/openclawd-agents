@@ -1,0 +1,15 @@
+{
+  "name": "agents",
+  "description": "Solizard-maintained DeFi and Web3 AI agent definitions JSON API + MCP metadata.",
+  "version": "1.0.0",
+  "publisher": "solizardking",
+  "repository": "https://github.com/solizardking/agents",
+  "language": "TypeScript",
+  "topics": [
+    "defi",
+    "agents",
+    "ai-agents",
+    "solizard",
+    "open-source"
+  ]
+}
