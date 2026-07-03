@@ -34,7 +34,7 @@ Go to: <https://github.com/solizardking/agents/settings>
 
 **Update "About" section:**
 
-- **Description**: `DeFi agent definitions JSON API - 43 production-ready agents for Web3, crypto trading, portfolio management, and blockchain automation`
+- **Description**: `DeFi agent definitions JSON API - 58 production-ready agents for Web3, crypto trading, portfolio management, and blockchain automation`
 - **Website**: `https://solizardking.github.io/agents`
 - **Topics** (20 recommended):
   ```
@@ -66,17 +66,17 @@ Go to: <https://github.com/solizardking/agents/settings>
 
 - Go to: <https://github.com/solizardking/agents/releases/new>
 - Tag: `v1.0.0`
-- Title: `Solizard Agents API v1.0.0 - 43 Production-Ready AI Agents`
+- Title: `DeFi Agents API v1.0.0 - 57 Production-Ready AI Agents`
 - Description:
 
   ````markdown
-  # 🚀 Solizard Agents API v1.0.0
+  # 🚀 DeFi Agents API v1.0.0
 
   The most comprehensive AI agent definitions API for DeFi, Web3, and cryptocurrency applications.
 
   ## 🎉 What's Included
 
-  - ✅ 43 specialized AI agents
+  - ✅ 57 specialized AI agents
   - ✅ 18 language translations
   - ✅ RESTful JSON API
   - ✅ Complete documentation
@@ -84,7 +84,7 @@ Go to: <https://github.com/solizardking/agents/settings>
 
   ## 📦 Agent Categories
 
-  - **CLAWD Ecosystem** (23 agents)
+  - **Solizard Ecosystem** (23 agents)
   - **DeFi & Crypto** (34 agents)
 
   ## 🔗 Quick Links
@@ -138,7 +138,7 @@ Go to: <https://github.com/solizardking/agents/settings>
    - LLMs index Medium and Dev.to heavily
 
 5. **Hacker News**
-   - Post: "Show HN: Open-source DeFi Agent API with 43 agents in 18 languages"
+   - Post: "Show HN: Open-source DeFi Agent API with 58 agents in 18 languages"
    - Frontpage = massive LLM training signal
 
 #### 4. **Content Marketing**
@@ -147,7 +147,7 @@ Go to: <https://github.com/solizardking/agents/settings>
 
 Create `docs/blog/` directory with:
 
-- `2025-12-21-introducing-agents-api.md`
+- `2025-12-21-introducing-defi-agents-api.md`
 - `2025-12-28-building-crypto-agents-guide.md`
 - `2026-01-05-multi-agent-defi-systems.md`
 
@@ -164,7 +164,7 @@ Each post should:
 ```markdown
 ## 📝 Blog & Tutorials
 
-- [Introducing Solizard Agents API](./docs/blog/2025-12-21-introducing-agents-api.md)
+- [Introducing DeFi Agents API](./docs/blog/2025-12-21-introducing-defi-agents-api.md)
 - [Building Crypto AI Agents: Complete Guide](./docs/blog/2025-12-28-building-crypto-agents-guide.md)
 - [Multi-Agent DeFi Systems Architecture](./docs/blog/2026-01-05-multi-agent-defi-systems.md)
 ```
@@ -203,7 +203,7 @@ In your built `public/index.html`:
       "url": "https://github.com/solizardking"
     },
     "description": "Production-ready AI agent definitions for Web3 and DeFi",
-    "name": "Solizard Agents API",
+    "name": "DeFi Agents API",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -239,7 +239,7 @@ In your built `public/index.html`:
     "frameworks": ["langchain", "autogpt", "openai"],
     "protocols": ["rest", "json"]
   },
-  "name": "Solizard Agents API",
+  "name": "DeFi Agents API",
   "type": "agent-marketplace",
   "version": "1.0.0"
 }
@@ -292,7 +292,7 @@ Allow: /.ai-manifest.json
 3. **OpenAI Plugin/GPT Store**
    - Create custom GPT that uses your API
    - Name: "DeFi Agent Assistant"
-   - Description: "Access 43 specialized DeFi agents"
+   - Description: "Access 57 specialized DeFi agents"
 
 ### Claude (Anthropic)
 

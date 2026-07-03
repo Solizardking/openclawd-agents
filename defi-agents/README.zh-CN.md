@@ -1,52 +1,38 @@
 # Solizard Agents
 
-Solizard 维护的 AI Agent JSON API 与 MCP 元数据目录，面向 DeFi、交易、投资组合管理、收益优化和区块链自动化场景。
+Solizard Agents 是 [github.com/solizardking/agents](https://github.com/solizardking/agents) 的公开智能体目录。该目录保留 DeFi、交易、投资组合、收益、风险、安全和区块链自动化相关的智能体定义，并将公开项目身份更新为 Solizard。
 
-官方仓库：<https://github.com/solizardking/agents>
+## 目录
 
-## 内容
+- 智能体数量：43
+- 分类数量：8
+- 静态目录：https://solizardking.github.io/agents/index.json
+- Manifest：https://solizardking.github.io/agents/agents-manifest.json
+- 仓库：https://github.com/solizardking/agents
 
-- `src/` 中的 43 个英文 Agent 源定义
-- `locales/` 中的 18 种语言本地化结构
-- `agents-manifest.json` 机器可读目录
-- `schema/clawdAgentSchema_v1.json` JSON Schema
-- `server.json` MCP 注册元数据
-- GitHub Pages 与 Vercel 部署配置
-
-## API
-
-构建后，静态 API 会输出到 `public/`：
-
-```text
-GET /index.json
-GET /index.{locale}.json
-GET /{agent-id}.json
-GET /{agent-id}.{locale}.json
-GET /agents-manifest.json
-GET /schema/clawdAgentSchema_v1.json
-```
-
-默认 GitHub Pages 地址：
-
-```text
-https://solizardking.github.io/agents/index.json
-```
-
-## 本地开发
+## 快速开始
 
 ```bash
+git clone https://github.com/solizardking/agents.git
+cd agents
 bun install
 bun run build
-bun run test
 ```
 
-翻译流程需要 `OPENAI_API_KEY`：
+获取目录：
 
 ```bash
-bun run format
-bun run i18n:validate
+curl https://solizardking.github.io/agents/index.json
+curl https://solizardking.github.io/agents/defi-yield-farmer.json
+curl https://solizardking.github.io/agents/wallet-security-advisor.json
 ```
 
-## 许可
+## 结构
 
-本项目使用 MIT 许可证。`LICENSE` 中保留原始 MIT 版权声明，因为 MIT 许可证要求衍生副本保留版权和许可声明。
+- `src/`：源智能体 JSON 定义
+- `locales/`：本地化元数据
+- `schema/`：校验 schema
+- `scripts/`：构建、校验、格式化和提交工具
+- `docs/`：API 与工作流说明
+
+该项目继续使用 MIT 许可证。必要的上游版权说明保留在 [LICENSE](./LICENSE)。

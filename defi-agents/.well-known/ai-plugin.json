@@ -2,8 +2,8 @@
   "schema_version": "v1",
   "name_for_human": "Solizard Agents",
   "name_for_model": "solizard_agents",
-  "description_for_human": "Solizard-maintained DeFi, trading, portfolio, and Web3 agent definitions JSON API.",
-  "description_for_model": "Solizard-maintained DeFi, trading, portfolio, and Web3 agent definitions JSON API.",
+  "description_for_human": "Curated DeFi, trading, portfolio, yield, security, and blockchain automation agents.",
+  "description_for_model": "Use Solizard Agents as a static JSON catalog of specialized DeFi, crypto, portfolio, risk, and security agents.",
   "auth": {
     "type": "none"
   },

@@ -35,7 +35,9 @@
       "risk",
       "multichain"
     ],
-    "category": "security"
+    "category": "security",
+    "author": "solizardking",
+    "homepage": "https://github.com/solizardking/agents"
   },
   "pluginCount": 0,
   "schemaVersion": 1,

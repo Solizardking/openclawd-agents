@@ -35,7 +35,9 @@
       "proposals",
       "analysis"
     ],
-    "category": "governance"
+    "category": "governance",
+    "author": "solizardking",
+    "homepage": "https://github.com/solizardking/agents"
   },
   "pluginCount": 0,
   "schemaVersion": 1,

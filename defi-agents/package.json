@@ -1,7 +1,7 @@
 {
   "name": "@solizardking/agents",
   "version": "1.0.0",
-  "description": "Solizard-maintained JSON API and MCP-ready catalog of specialized AI agents for DeFi, trading, portfolio management, yield optimization, and blockchain automation.",
+  "description": "Solizard Agents is a curated JSON agent catalog for DeFi, trading, portfolio management, yield optimization, and blockchain automation.",
   "homepage": "https://github.com/solizardking/agents",
   "repository": {
     "type": "git",
@@ -60,5 +60,8 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org"
+  },
+  "bugs": {
+    "url": "https://github.com/solizardking/agents/issues"
   }
 }

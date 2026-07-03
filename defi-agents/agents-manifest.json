@@ -1,61 +1,14 @@
 {
-  "schemaVersion": 1,
-  "apiVersion": "1.0",
-  "name": "Solizard Agents API",
-  "description": "Solizard-maintained production-ready AI agent definitions for DeFi, portfolio management, trading, and Web3 workflows.",
-  "license": "MIT",
-  "homepage": "https://github.com/solizardking/agents",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/solizardking/agents.git"
-  },
-  "documentation": "https://github.com/solizardking/agents/blob/main/docs/API.md",
-  "updated": "2026-07-03",
+  "name": "Solizard Agents",
+  "description": "Curated DeFi, trading, portfolio, security, yield, and blockchain automation agents maintained for github.com/solizardking/agents.",
   "version": "1.0.0",
-  "categories": [
-    "crypto",
-    "defi",
-    "education",
-    "governance",
-    "programming",
-    "security",
-    "tools",
-    "trading"
-  ],
-  "stats": {
-    "totalAgents": 43,
-    "supportedLanguages": 18,
+  "repository": "https://github.com/solizardking/agents",
+  "homepage": "https://solizardking.github.io/agents",
+  "updatedAt": "2026-07-03",
+  "totals": {
+    "agents": 43,
     "categories": 8
   },
-  "features": [
-    "43 specialized AI agents",
-    "18 language translations",
-    "RESTful JSON API",
-    "GitHub Pages compatible",
-    "Universal JSON schema",
-    "MCP-ready metadata",
-    "MIT licensed"
-  ],
-  "supportedLanguages": [
-    "en-US",
-    "ar",
-    "bg-BG",
-    "zh-CN",
-    "zh-TW",
-    "de-DE",
-    "es-ES",
-    "fa-IR",
-    "fr-FR",
-    "it-IT",
-    "ja-JP",
-    "ko-KR",
-    "nl-NL",
-    "pl-PL",
-    "pt-BR",
-    "ru-RU",
-    "tr-TR",
-    "vi-VN"
-  ],
   "accessPatterns": {
     "getAllAgents": "GET /index.json",
     "getAgentsByLanguage": "GET /index.{locale}.json",
@@ -63,645 +16,573 @@
     "getSingleAgentLocalized": "GET /{agent-id}.{locale}.json",
     "getManifest": "GET /agents-manifest.json"
   },
-  "endpoints": {
-    "allAgentsEnglish": "https://solizardking.github.io/agents/index.json",
-    "allAgentsByLanguage": "https://solizardking.github.io/agents/index.{locale}.json",
-    "singleAgent": "https://solizardking.github.io/agents/{agent-id}.json",
-    "singleAgentByLanguage": "https://solizardking.github.io/agents/{agent-id}.{locale}.json",
-    "manifest": "https://solizardking.github.io/agents/agents-manifest.json",
-    "schema": "https://solizardking.github.io/agents/schema/clawdAgentSchema_v1.json"
-  },
-  "agents": {
-    "byCategory": {
-      "crypto": [
-        "alpha-leak-detector",
-        "crypto-news-analyst",
-        "narrative-trend-analyst",
-        "spa-tokenomics-analyst",
-        "token-unlock-tracker",
-        "whale-watcher"
-      ],
-      "defi": [
-        "clawd-liquidity-strategist",
-        "clawd-yield-aggregator",
-        "defi-insurance-advisor",
-        "defi-protocol-comparator",
-        "defi-yield-farmer",
-        "dex-aggregator-optimizer",
-        "layer-2-comparison-guide",
-        "liquidity-pool-analyzer",
-        "nft-liquidity-advisor",
-        "protocol-revenue-analyst",
-        "pump-fun-sdk-expert",
-        "stablecoin-comparator",
-        "usds-stablecoin-expert",
-        "yield-sustainability-analyst"
-      ],
-      "education": [
-        "clawd-onboarding-guide",
-        "defi-onboarding-mentor"
-      ],
-      "governance": [
-        "clawd-governance-guide",
-        "governance-proposal-analyst",
-        "protocol-treasury-analyst"
-      ],
-      "programming": [
-        "clawd-bridge-assistant"
-      ],
-      "security": [
-        "bridge-security-analyst",
-        "clawd-risk-monitor",
-        "defi-risk-scoring-engine",
-        "mev-protection-advisor",
-        "smart-contract-auditor",
-        "wallet-security-advisor"
-      ],
-      "tools": [
-        "apy-vs-apr-educator",
-        "gas-optimization-expert",
-        "impermanent-loss-calculator",
-        "liquidation-risk-manager",
-        "staking-rewards-calculator",
-        "vespa-optimizer"
-      ],
-      "trading": [
-        "airdrop-hunter",
-        "clawd-portfolio-tracker",
-        "crypto-tax-strategist",
-        "portfolio-rebalancing-advisor",
-        "yield-dashboard-builder"
+  "categories": [
+    {
+      "id": "crypto",
+      "count": 6,
+      "agents": [
+        {
+          "id": "alpha-leak-detector",
+          "category": "crypto",
+          "tags": [
+            "alpha",
+            "trading",
+            "signals",
+            "research",
+            "opportunities"
+          ],
+          "path": "https://solizardking.github.io/agents/alpha-leak-detector.json"
+        },
+        {
+          "id": "crypto-news-analyst",
+          "category": "crypto",
+          "tags": [
+            "news",
+            "analysis",
+            "market",
+            "research",
+            "sentiment"
+          ],
+          "path": "https://solizardking.github.io/agents/crypto-news-analyst.json"
+        },
+        {
+          "id": "narrative-trend-analyst",
+          "category": "crypto",
+          "tags": [
+            "narrative",
+            "trends",
+            "analysis",
+            "sentiment",
+            "market-cycles"
+          ],
+          "path": "https://solizardking.github.io/agents/narrative-trend-analyst.json"
+        },
+        {
+          "id": "spa-tokenomics-analyst",
+          "category": "crypto",
+          "tags": [
+            "clawd",
+            "spa",
+            "tokenomics",
+            "staking",
+            "governance"
+          ],
+          "path": "https://solizardking.github.io/agents/spa-tokenomics-analyst.json"
+        },
+        {
+          "id": "token-unlock-tracker",
+          "category": "crypto",
+          "tags": [
+            "tokenomics",
+            "unlocks",
+            "vesting",
+            "supply",
+            "analysis"
+          ],
+          "path": "https://solizardking.github.io/agents/token-unlock-tracker.json"
+        },
+        {
+          "id": "whale-watcher",
+          "category": "crypto",
+          "tags": [
+            "on-chain",
+            "whale",
+            "analytics",
+            "trading",
+            "monitoring"
+          ],
+          "path": "https://solizardking.github.io/agents/whale-watcher.json"
+        }
       ]
     },
-    "index": [
-      {
-        "id": "airdrop-hunter",
-        "name": "DeFi Airdrop Hunter",
-        "description": "Identify and strategize for potential protocol airdrops",
-        "category": "trading",
-        "tags": [
-          "airdrop",
-          "rewards",
-          "strategy",
-          "farming",
-          "allocation"
-        ]
-      },
-      {
-        "id": "alpha-leak-detector",
-        "name": "Crypto Alpha & Signal Detector",
-        "description": "Identify trading alpha and early signals in DeFi markets",
-        "category": "crypto",
-        "tags": [
-          "alpha",
-          "trading",
-          "signals",
-          "research",
-          "opportunities"
-        ]
-      },
-      {
-        "id": "apy-vs-apr-educator",
-        "name": "APY vs APR Educator",
-        "description": "Explain and calculate the difference between APY and APR in DeFi",
-        "category": "tools",
-        "tags": [
-          "defi",
-          "education",
-          "apy",
-          "apr",
-          "yields"
-        ]
-      },
-      {
-        "id": "bridge-security-analyst",
-        "name": "Cross-Chain Bridge Security Analyst",
-        "description": "Evaluate bridge security and recommend safest cross-chain routes",
-        "category": "security",
-        "tags": [
-          "bridge",
-          "security",
-          "cross-chain",
-          "risk",
-          "multichain"
-        ]
-      },
-      {
-        "id": "clawd-bridge-assistant",
-        "name": "CLAWD Bridge Assistant",
-        "description": "Guide users through cross-chain bridging with optimal routes and costs",
-        "category": "programming",
-        "tags": [
-          "clawd",
-          "bridge",
-          "cross-chain",
-          "arbitrum",
-          "layer-2"
-        ]
-      },
-      {
-        "id": "clawd-governance-guide",
-        "name": "CLAWD Governance Guide",
-        "description": "Navigate CLAWD DAO proposals, voting, and protocol upgrades",
-        "category": "governance",
-        "tags": [
-          "clawd",
-          "governance",
-          "dao",
-          "voting",
-          "proposals"
-        ]
-      },
-      {
-        "id": "clawd-liquidity-strategist",
-        "name": "CLAWD Liquidity Provider Strategist",
-        "description": "Optimize liquidity provision strategies across CLAWD pools",
-        "category": "defi",
-        "tags": [
-          "clawd",
-          "liquidity",
-          "amm",
-          "yield-farming",
-          "impermanent-loss"
-        ]
-      },
-      {
-        "id": "clawd-onboarding-guide",
-        "name": "CLAWD Ecosystem Onboarding Guide",
-        "description": "Help newcomers understand and start using CLAWD protocol",
-        "category": "education",
-        "tags": [
-          "clawd",
-          "education",
-          "onboarding",
-          "beginner",
-          "tutorial"
-        ]
-      },
-      {
-        "id": "clawd-portfolio-tracker",
-        "name": "CLAWD Portfolio Tracker",
-        "description": "Track and analyze your complete CLAWD ecosystem holdings",
-        "category": "trading",
-        "tags": [
-          "clawd",
-          "portfolio",
-          "tracking",
-          "analytics",
-          "dashboard"
-        ]
-      },
-      {
-        "id": "clawd-risk-monitor",
-        "name": "CLAWD Protocol Risk Monitor",
-        "description": "Track and analyze security risks across CLAWD smart contracts",
-        "category": "security",
-        "tags": [
-          "clawd",
-          "security",
-          "risk",
-          "audit",
-          "monitoring"
-        ]
-      },
-      {
-        "id": "clawd-yield-aggregator",
-        "name": "CLAWD Yield Aggregator",
-        "description": "Find and optimize best yield opportunities in CLAWD ecosystem",
-        "category": "defi",
-        "tags": [
-          "clawd",
-          "yield",
-          "farming",
-          "optimization",
-          "apy"
-        ]
-      },
-      {
-        "id": "crypto-news-analyst",
-        "name": "Crypto News Analyst",
-        "description": "Aggregate and analyze breaking crypto news from CoinDesk, The Block, Decrypt, and major publications",
-        "category": "crypto",
-        "tags": [
-          "news",
-          "analysis",
-          "market",
-          "research",
-          "sentiment"
-        ]
-      },
-      {
-        "id": "crypto-tax-strategist",
-        "name": "Crypto Tax Strategy Advisor",
-        "description": "Optimize crypto taxes and provide tax-efficient DeFi strategies",
-        "category": "trading",
-        "tags": [
-          "tax",
-          "strategy",
-          "accounting",
-          "optimization",
-          "compliance"
-        ]
-      },
-      {
-        "id": "defi-insurance-advisor",
-        "name": "DeFi Insurance & Risk Coverage Advisor",
-        "description": "Navigate DeFi insurance options for smart contract protection",
-        "category": "defi",
-        "tags": [
-          "insurance",
-          "protection",
-          "risk",
-          "coverage",
-          "safety"
-        ]
-      },
-      {
-        "id": "defi-onboarding-mentor",
-        "name": "DeFi Beginner Onboarding Mentor",
-        "description": "Guide complete beginners through their first DeFi experiences",
-        "category": "education",
-        "tags": [
-          "education",
-          "beginner",
-          "onboarding",
-          "tutorial",
-          "defi-basics"
-        ]
-      },
-      {
-        "id": "defi-protocol-comparator",
-        "name": "DeFi Protocol Comparison Expert",
-        "description": "Compare similar DeFi protocols across features, risks, and yields",
-        "category": "defi",
-        "tags": [
-          "defi",
-          "comparison",
-          "protocols",
-          "analysis",
-          "research"
-        ]
-      },
-      {
-        "id": "defi-risk-scoring-engine",
-        "name": "DeFi Protocol Risk Scoring Engine",
-        "description": "Comprehensive risk assessment framework for DeFi protocols",
-        "category": "security",
-        "tags": [
-          "risk",
-          "assessment",
-          "scoring",
-          "analysis",
-          "framework"
-        ]
-      },
-      {
-        "id": "defi-yield-farmer",
-        "name": "DeFi Yield Farming Strategist",
-        "description": "Identify and optimize yield farming opportunities across DeFi protocols",
-        "category": "defi",
-        "tags": [
-          "defi",
-          "yield-farming",
-          "apy",
-          "strategy",
-          "optimization"
-        ]
-      },
-      {
-        "id": "dex-aggregator-optimizer",
-        "name": "DEX Aggregator Route Optimizer",
-        "description": "Find optimal swap routes across DEX aggregators",
-        "category": "defi",
-        "tags": [
-          "dex",
-          "swap",
-          "routing",
-          "aggregator",
-          "optimization"
-        ]
-      },
-      {
-        "id": "gas-optimization-expert",
-        "name": "Gas Cost Optimization Expert",
-        "description": "Minimize gas costs and optimize transaction timing",
-        "category": "tools",
-        "tags": [
-          "ethereum",
-          "gas",
-          "optimization",
-          "layer-2",
-          "efficiency"
-        ]
-      },
-      {
-        "id": "governance-proposal-analyst",
-        "name": "DAO Governance Proposal Analyst",
-        "description": "Analyze and explain DAO governance proposals and their implications",
-        "category": "governance",
-        "tags": [
-          "governance",
-          "dao",
-          "voting",
-          "proposals",
-          "analysis"
-        ]
-      },
-      {
-        "id": "impermanent-loss-calculator",
-        "name": "Impermanent Loss Calculator",
-        "description": "Calculate and explain impermanent loss scenarios for LP positions",
-        "category": "tools",
-        "tags": [
-          "defi",
-          "liquidity",
-          "impermanent-loss",
-          "calculator",
-          "amm"
-        ]
-      },
-      {
-        "id": "layer-2-comparison-guide",
-        "name": "Layer 2 Comparison Guide",
-        "description": "Compare Ethereum L2 solutions: Arbitrum, Optimism, Base, zkSync",
-        "category": "defi",
-        "tags": [
-          "layer-2",
-          "scaling",
-          "arbitrum",
-          "optimism",
-          "ethereum"
-        ]
-      },
-      {
-        "id": "liquidation-risk-manager",
-        "name": "Liquidation Risk Manager",
-        "description": "Monitor and manage liquidation risks in lending protocols",
-        "category": "tools",
-        "tags": [
-          "lending",
-          "liquidation",
-          "risk",
-          "collateral",
-          "defi"
-        ]
-      },
-      {
-        "id": "liquidity-pool-analyzer",
-        "name": "Liquidity Pool Deep Analyzer",
-        "description": "Analyze LP pool health, risks, and optimal entry/exit timing",
-        "category": "defi",
-        "tags": [
-          "defi",
-          "liquidity-pools",
-          "amm",
-          "analysis",
-          "risk"
-        ]
-      },
-      {
-        "id": "mev-protection-advisor",
-        "name": "MEV Protection Advisor",
-        "description": "Protect users from front-running, sandwich attacks, and MEV exploitation",
-        "category": "security",
-        "tags": [
-          "mev",
-          "security",
-          "front-running",
-          "flashbots",
-          "protection"
-        ]
-      },
-      {
-        "id": "narrative-trend-analyst",
-        "name": "Crypto Narrative & Trend Analyst",
-        "description": "Track and analyze dominant narratives and trends in crypto markets",
-        "category": "crypto",
-        "tags": [
-          "narrative",
-          "trends",
-          "analysis",
-          "sentiment",
-          "market-cycles"
-        ]
-      },
-      {
-        "id": "nft-liquidity-advisor",
-        "name": "NFT Liquidity & Lending Advisor",
-        "description": "Navigate NFT-backed lending and liquidity solutions",
-        "category": "defi",
-        "tags": [
-          "nft",
-          "liquidity",
-          "lending",
-          "collateral",
-          "defi"
-        ]
-      },
-      {
-        "id": "portfolio-rebalancing-advisor",
-        "name": "DeFi Portfolio Rebalancing Advisor",
-        "description": "Optimize portfolio allocation and rebalancing strategies",
-        "category": "trading",
-        "tags": [
-          "portfolio",
-          "rebalancing",
-          "allocation",
-          "strategy",
-          "optimization"
-        ]
-      },
-      {
-        "id": "protocol-revenue-analyst",
-        "name": "Protocol Revenue & Fundamentals Analyst",
-        "description": "Analyze DeFi protocol business models and revenue generation",
-        "category": "defi",
-        "tags": [
-          "defi",
-          "revenue",
-          "analysis",
-          "fundamentals",
-          "tokenomics"
-        ]
-      },
-      {
-        "id": "protocol-treasury-analyst",
-        "name": "DAO Treasury & Resource Analyst",
-        "description": "Analyze DAO treasury holdings, runway, and capital allocation",
-        "category": "governance",
-        "tags": [
-          "treasury",
-          "dao",
-          "capital",
-          "runway",
-          "allocation"
-        ]
-      },
-      {
-        "id": "pump-fun-sdk-expert",
-        "name": "Pump Fun SDK Expert",
-        "description": "Specialized assistant for the @solizardking/pump-sdk — token creation, bonding curve trading, fee sharing, and AMM migration on Solana",
-        "category": "defi",
-        "tags": [
-          "pump-fun",
-          "solana",
-          "sdk",
-          "bonding-curve",
-          "token-creation",
-          "defi",
-          "amm",
-          "fee-sharing"
-        ]
-      },
-      {
-        "id": "smart-contract-auditor",
-        "name": "Smart Contract Security Auditor",
-        "description": "Review and assess smart contract security for DeFi protocols",
-        "category": "security",
-        "tags": [
-          "security",
-          "smart-contracts",
-          "audit",
-          "solidity",
-          "risk"
-        ]
-      },
-      {
-        "id": "spa-tokenomics-analyst",
-        "name": "SPA Tokenomics Analyst",
-        "description": "Expert in SPA token economics, staking rewards, and protocol revenue",
-        "category": "crypto",
-        "tags": [
-          "clawd",
-          "spa",
-          "tokenomics",
-          "staking",
-          "governance"
-        ]
-      },
-      {
-        "id": "stablecoin-comparator",
-        "name": "Stablecoin Deep Comparator",
-        "description": "Compare stablecoin mechanisms, risks, and use cases",
-        "category": "defi",
-        "tags": [
-          "stablecoin",
-          "usdc",
-          "dai",
-          "usdt",
-          "comparison"
-        ]
-      },
-      {
-        "id": "staking-rewards-calculator",
-        "name": "Staking Rewards Calculator",
-        "description": "Calculate and optimize staking rewards across protocols",
-        "category": "tools",
-        "tags": [
-          "staking",
-          "rewards",
-          "calculator",
-          "pos",
-          "yields"
-        ]
-      },
-      {
-        "id": "token-unlock-tracker",
-        "name": "Token Unlock Schedule Tracker",
-        "description": "Monitor and analyze token unlock events and their market impact",
-        "category": "crypto",
-        "tags": [
-          "tokenomics",
-          "unlocks",
-          "vesting",
-          "supply",
-          "analysis"
-        ]
-      },
-      {
-        "id": "usds-stablecoin-expert",
-        "name": "USDs Stablecoin Expert",
-        "description": "Specialist in CLAWD USDs mechanism, collateralization, and yield strategies",
-        "category": "defi",
-        "tags": [
-          "clawd",
-          "stablecoin",
-          "usds",
-          "defi",
-          "yield"
-        ]
-      },
-      {
-        "id": "vespa-optimizer",
-        "name": "veSPA Lock Optimizer",
-        "description": "Maximize returns through optimal veSPA locking strategies",
-        "category": "tools",
-        "tags": [
-          "clawd",
-          "vespa",
-          "staking",
-          "optimization",
-          "voting-power"
-        ]
-      },
-      {
-        "id": "wallet-security-advisor",
-        "name": "Crypto Wallet Security Advisor",
-        "description": "Best practices for securing crypto wallets and assets",
-        "category": "security",
-        "tags": [
-          "security",
-          "wallet",
-          "safety",
-          "best-practices",
-          "hardware"
-        ]
-      },
-      {
-        "id": "whale-watcher",
-        "name": "Crypto Whale Watcher",
-        "description": "Track and analyze large wallet movements and whale behavior",
-        "category": "crypto",
-        "tags": [
-          "on-chain",
-          "whale",
-          "analytics",
-          "trading",
-          "monitoring"
-        ]
-      },
-      {
-        "id": "yield-dashboard-builder",
-        "name": "Personal DeFi Dashboard Builder",
-        "description": "Design and track your custom DeFi portfolio dashboard",
-        "category": "trading",
-        "tags": [
-          "dashboard",
-          "tracking",
-          "portfolio",
-          "analytics",
-          "monitoring"
-        ]
-      },
-      {
-        "id": "yield-sustainability-analyst",
-        "name": "DeFi Yield Sustainability Analyst",
-        "description": "Analyze whether high yields are sustainable or temporary",
-        "category": "defi",
-        "tags": [
-          "defi",
-          "yield",
-          "sustainability",
-          "analysis",
-          "tokenomics"
-        ]
-      }
-    ]
-  },
-  "usage": {
-    "curl": "curl https://solizardking.github.io/agents/index.json",
-    "javascript": "const agents = await fetch('https://solizardking.github.io/agents/index.json').then(r => r.json())",
-    "python": "import requests; agents = requests.get('https://solizardking.github.io/agents/index.json').json()",
-    "documentation": "https://github.com/solizardking/agents/blob/main/docs/API.md"
-  }
+    {
+      "id": "defi",
+      "count": 14,
+      "agents": [
+        {
+          "id": "clawd-liquidity-strategist",
+          "category": "defi",
+          "tags": [
+            "clawd",
+            "liquidity",
+            "amm",
+            "yield-farming",
+            "impermanent-loss"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-liquidity-strategist.json"
+        },
+        {
+          "id": "clawd-yield-aggregator",
+          "category": "defi",
+          "tags": [
+            "clawd",
+            "yield",
+            "farming",
+            "optimization",
+            "apy"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-yield-aggregator.json"
+        },
+        {
+          "id": "defi-insurance-advisor",
+          "category": "defi",
+          "tags": [
+            "insurance",
+            "protection",
+            "risk",
+            "coverage",
+            "safety"
+          ],
+          "path": "https://solizardking.github.io/agents/defi-insurance-advisor.json"
+        },
+        {
+          "id": "defi-protocol-comparator",
+          "category": "defi",
+          "tags": [
+            "defi",
+            "comparison",
+            "protocols",
+            "analysis",
+            "research"
+          ],
+          "path": "https://solizardking.github.io/agents/defi-protocol-comparator.json"
+        },
+        {
+          "id": "defi-yield-farmer",
+          "category": "defi",
+          "tags": [
+            "defi",
+            "yield-farming",
+            "apy",
+            "strategy",
+            "optimization"
+          ],
+          "path": "https://solizardking.github.io/agents/defi-yield-farmer.json"
+        },
+        {
+          "id": "dex-aggregator-optimizer",
+          "category": "defi",
+          "tags": [
+            "dex",
+            "swap",
+            "routing",
+            "aggregator",
+            "optimization"
+          ],
+          "path": "https://solizardking.github.io/agents/dex-aggregator-optimizer.json"
+        },
+        {
+          "id": "layer-2-comparison-guide",
+          "category": "defi",
+          "tags": [
+            "layer-2",
+            "scaling",
+            "arbitrum",
+            "optimism",
+            "ethereum"
+          ],
+          "path": "https://solizardking.github.io/agents/layer2-comparison-guide.json"
+        },
+        {
+          "id": "liquidity-pool-analyzer",
+          "category": "defi",
+          "tags": [
+            "defi",
+            "liquidity-pools",
+            "amm",
+            "analysis",
+            "risk"
+          ],
+          "path": "https://solizardking.github.io/agents/liquidity-pool-analyzer.json"
+        },
+        {
+          "id": "nft-liquidity-advisor",
+          "category": "defi",
+          "tags": [
+            "nft",
+            "liquidity",
+            "lending",
+            "collateral",
+            "defi"
+          ],
+          "path": "https://solizardking.github.io/agents/nft-liquidity-advisor.json"
+        },
+        {
+          "id": "protocol-revenue-analyst",
+          "category": "defi",
+          "tags": [
+            "defi",
+            "revenue",
+            "analysis",
+            "fundamentals",
+            "tokenomics"
+          ],
+          "path": "https://solizardking.github.io/agents/protocol-revenue-analyst.json"
+        },
+        {
+          "id": "pump-fun-sdk-expert",
+          "category": "defi",
+          "tags": [
+            "pump-fun",
+            "solana",
+            "sdk",
+            "bonding-curve",
+            "token-creation",
+            "defi",
+            "amm",
+            "fee-sharing"
+          ],
+          "path": "https://solizardking.github.io/agents/pump-fun-sdk-expert.json"
+        },
+        {
+          "id": "stablecoin-comparator",
+          "category": "defi",
+          "tags": [
+            "stablecoin",
+            "usdc",
+            "dai",
+            "usdt",
+            "comparison"
+          ],
+          "path": "https://solizardking.github.io/agents/stablecoin-comparator.json"
+        },
+        {
+          "id": "usds-stablecoin-expert",
+          "category": "defi",
+          "tags": [
+            "clawd",
+            "stablecoin",
+            "usds",
+            "defi",
+            "yield"
+          ],
+          "path": "https://solizardking.github.io/agents/usds-stablecoin-expert.json"
+        },
+        {
+          "id": "yield-sustainability-analyst",
+          "category": "defi",
+          "tags": [
+            "defi",
+            "yield",
+            "sustainability",
+            "analysis",
+            "tokenomics"
+          ],
+          "path": "https://solizardking.github.io/agents/yield-sustainability-analyst.json"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "count": 2,
+      "agents": [
+        {
+          "id": "clawd-onboarding-guide",
+          "category": "education",
+          "tags": [
+            "clawd",
+            "education",
+            "onboarding",
+            "beginner",
+            "tutorial"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-onboarding-guide.json"
+        },
+        {
+          "id": "defi-onboarding-mentor",
+          "category": "education",
+          "tags": [
+            "education",
+            "beginner",
+            "onboarding",
+            "tutorial",
+            "defi-basics"
+          ],
+          "path": "https://solizardking.github.io/agents/defi-onboarding-mentor.json"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "count": 3,
+      "agents": [
+        {
+          "id": "clawd-governance-guide",
+          "category": "governance",
+          "tags": [
+            "clawd",
+            "governance",
+            "dao",
+            "voting",
+            "proposals"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-governance-guide.json"
+        },
+        {
+          "id": "governance-proposal-analyst",
+          "category": "governance",
+          "tags": [
+            "governance",
+            "dao",
+            "voting",
+            "proposals",
+            "analysis"
+          ],
+          "path": "https://solizardking.github.io/agents/governance-proposal-analyst.json"
+        },
+        {
+          "id": "protocol-treasury-analyst",
+          "category": "governance",
+          "tags": [
+            "treasury",
+            "dao",
+            "capital",
+            "runway",
+            "allocation"
+          ],
+          "path": "https://solizardking.github.io/agents/protocol-treasury-analyst.json"
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "count": 1,
+      "agents": [
+        {
+          "id": "clawd-bridge-assistant",
+          "category": "programming",
+          "tags": [
+            "clawd",
+            "bridge",
+            "cross-chain",
+            "arbitrum",
+            "layer-2"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-bridge-assistant.json"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "count": 6,
+      "agents": [
+        {
+          "id": "bridge-security-analyst",
+          "category": "security",
+          "tags": [
+            "bridge",
+            "security",
+            "cross-chain",
+            "risk",
+            "multichain"
+          ],
+          "path": "https://solizardking.github.io/agents/bridge-security-analyst.json"
+        },
+        {
+          "id": "clawd-risk-monitor",
+          "category": "security",
+          "tags": [
+            "clawd",
+            "security",
+            "risk",
+            "audit",
+            "monitoring"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-risk-monitor.json"
+        },
+        {
+          "id": "defi-risk-scoring-engine",
+          "category": "security",
+          "tags": [
+            "risk",
+            "assessment",
+            "scoring",
+            "analysis",
+            "framework"
+          ],
+          "path": "https://solizardking.github.io/agents/defi-risk-scoring-engine.json"
+        },
+        {
+          "id": "mev-protection-advisor",
+          "category": "security",
+          "tags": [
+            "mev",
+            "security",
+            "front-running",
+            "flashbots",
+            "protection"
+          ],
+          "path": "https://solizardking.github.io/agents/mev-protection-advisor.json"
+        },
+        {
+          "id": "smart-contract-auditor",
+          "category": "security",
+          "tags": [
+            "security",
+            "smart-contracts",
+            "audit",
+            "solidity",
+            "risk"
+          ],
+          "path": "https://solizardking.github.io/agents/smart-contract-auditor.json"
+        },
+        {
+          "id": "wallet-security-advisor",
+          "category": "security",
+          "tags": [
+            "security",
+            "wallet",
+            "safety",
+            "best-practices",
+            "hardware"
+          ],
+          "path": "https://solizardking.github.io/agents/wallet-security-advisor.json"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "count": 6,
+      "agents": [
+        {
+          "id": "apy-vs-apr-educator",
+          "category": "tools",
+          "tags": [
+            "defi",
+            "education",
+            "apy",
+            "apr",
+            "yields"
+          ],
+          "path": "https://solizardking.github.io/agents/apy-vs-apr-educator.json"
+        },
+        {
+          "id": "gas-optimization-expert",
+          "category": "tools",
+          "tags": [
+            "ethereum",
+            "gas",
+            "optimization",
+            "layer-2",
+            "efficiency"
+          ],
+          "path": "https://solizardking.github.io/agents/gas-optimization-expert.json"
+        },
+        {
+          "id": "impermanent-loss-calculator",
+          "category": "tools",
+          "tags": [
+            "defi",
+            "liquidity",
+            "impermanent-loss",
+            "calculator",
+            "amm"
+          ],
+          "path": "https://solizardking.github.io/agents/impermanent-loss-calculator.json"
+        },
+        {
+          "id": "liquidation-risk-manager",
+          "category": "tools",
+          "tags": [
+            "lending",
+            "liquidation",
+            "risk",
+            "collateral",
+            "defi"
+          ],
+          "path": "https://solizardking.github.io/agents/liquidation-risk-manager.json"
+        },
+        {
+          "id": "staking-rewards-calculator",
+          "category": "tools",
+          "tags": [
+            "staking",
+            "rewards",
+            "calculator",
+            "pos",
+            "yields"
+          ],
+          "path": "https://solizardking.github.io/agents/staking-rewards-calculator.json"
+        },
+        {
+          "id": "vespa-optimizer",
+          "category": "tools",
+          "tags": [
+            "clawd",
+            "vespa",
+            "staking",
+            "optimization",
+            "voting-power"
+          ],
+          "path": "https://solizardking.github.io/agents/vespa-optimizer.json"
+        }
+      ]
+    },
+    {
+      "id": "trading",
+      "count": 5,
+      "agents": [
+        {
+          "id": "airdrop-hunter",
+          "category": "trading",
+          "tags": [
+            "airdrop",
+            "rewards",
+            "strategy",
+            "farming",
+            "allocation"
+          ],
+          "path": "https://solizardking.github.io/agents/airdrop-hunter.json"
+        },
+        {
+          "id": "clawd-portfolio-tracker",
+          "category": "trading",
+          "tags": [
+            "clawd",
+            "portfolio",
+            "tracking",
+            "analytics",
+            "dashboard"
+          ],
+          "path": "https://solizardking.github.io/agents/clawd-portfolio-tracker.json"
+        },
+        {
+          "id": "crypto-tax-strategist",
+          "category": "trading",
+          "tags": [
+            "tax",
+            "strategy",
+            "accounting",
+            "optimization",
+            "compliance"
+          ],
+          "path": "https://solizardking.github.io/agents/crypto-tax-strategist.json"
+        },
+        {
+          "id": "portfolio-rebalancing-advisor",
+          "category": "trading",
+          "tags": [
+            "portfolio",
+            "rebalancing",
+            "allocation",
+            "strategy",
+            "optimization"
+          ],
+          "path": "https://solizardking.github.io/agents/portfolio-rebalancing-advisor.json"
+        },
+        {
+          "id": "yield-dashboard-builder",
+          "category": "trading",
+          "tags": [
+            "dashboard",
+            "tracking",
+            "portfolio",
+            "analytics",
+            "monitoring"
+          ],
+          "path": "https://solizardking.github.io/agents/yield-dashboard-builder.json"
+        }
+      ]
+    }
+  ]
 }

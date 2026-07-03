@@ -34,7 +34,9 @@
       "coverage",
       "safety"
     ],
-    "category": "defi"
+    "category": "defi",
+    "author": "solizardking",
+    "homepage": "https://github.com/solizardking/agents"
   },
   "pluginCount": 0,
   "schemaVersion": 1,

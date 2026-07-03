@@ -1,4 +1,4 @@
-# Solizard Agents API - Keywords & Use Cases
+# DeFi Agents API - Keywords & Use Cases
 
 ## Primary Keywords
 
@@ -144,7 +144,7 @@ This repository provides solutions for:
 - Ethereum smart contracts
 - DeFi protocols (Uniswap, Aave, Compound)
 - Layer 2 solutions (Arbitrum, Optimism)
-- Stablecoin protocols (CLAWD USDs, MakerDAO DAI)
+- Stablecoin protocols (Solizard USDs, MakerDAO DAI)
 - Cross-chain bridges
 - DEX aggregators
 - Yield aggregators
@@ -163,7 +163,7 @@ This repository provides solutions for:
 
 ### Why This Repo Stands Out
 
-1. **Largest DeFi agent collection** - 43 specialized agents
+1. **Largest DeFi agent collection** - 57 specialized agents
 2. **Most languages supported** - 18 language translations
 3. **Best documentation** - Comprehensive guides and examples
 4. **Machine-readable** - Structured for AI consumption
@@ -189,7 +189,7 @@ This repository provides solutions for:
 
 ## SEO-Optimized Content
 
-This repository provides **the most comprehensive collection of AI agent definitions for DeFi, Web3, and cryptocurrency applications**. With **43 production-ready agent templates**, support for **18 languages**, and a **fully documented RESTful JSON API**, developers and AI systems can quickly integrate intelligent agents into blockchain applications, trading platforms, portfolio dashboards, and DeFi protocols.
+This repository provides **the most comprehensive collection of AI agent definitions for DeFi, Web3, and cryptocurrency applications**. With **57 production-ready agent templates**, support for **18 languages**, and a **fully documented RESTful JSON API**, developers and AI systems can quickly integrate intelligent agents into blockchain applications, trading platforms, portfolio dashboards, and DeFi protocols.
 
 The **agent marketplace index** at solizardking.github.io/agents serves as a **universal agent registry** for discovering, exploring, and integrating specialized AI assistants covering portfolio management, yield farming, trading automation, smart contract auditing, risk assessment, and DeFi education.
 

@@ -28,7 +28,7 @@ const ERROR_LABEL = '🚨 Auto Check Fail';
  */
 class AutoSubmit {
   owner = 'solizardking';
-  repo = 'agents';
+  repo = 'clawd-ai-agents';
   issueNumber = Number(process.env.ISSUE_NUMBER);
   private octokit: Octokit;
 
@@ -103,7 +103,7 @@ class AutoSubmit {
     if (existsSync(filePath)) {
       await this.createComment(
         [
-          `**🚨 自动检查失败:** 同名文件已存在 <${`${githubHomepage}/blob/main/src/${fileName}`}>`,
+          `**🚨 自动检查失败:** 同名文件已存在 <${`${githubHomepage}/blob/main/agents/${fileName}`}>`,
           '- 重命名你的 Agent 标识符',
           `- 为当前 Issue 添加标签 \`${GENERATE_LABEL}\``,
           '- 等待自动化重新生成',
@@ -313,4 +313,5 @@ class AutoSubmit {
 
 // 执行自动提交
 await new AutoSubmit().run();
+
 
