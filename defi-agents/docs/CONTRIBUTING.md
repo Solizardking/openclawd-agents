@@ -67,7 +67,7 @@ Create `/src/your-agent-name.json`:
 **Identifier** (filename):
 
 - Use lowercase
-- Use hyphens for spaces: `clawd-yield-optimizer`
+- Use hyphens for spaces: `solizard-yield-optimizer`
 - No special characters except hyphens
 - Keep it descriptive but concise
 
@@ -93,7 +93,7 @@ Create `/src/your-agent-name.json`:
 
 ### Specific Tags
 
-- Protocol names: `uniswap`, `aave`, `clawd`
+- Protocol names: `uniswap`, `aave`, `solizard`
 - Technologies: `ethereum`, `layer2`, `solidity`
 - Functions: `yield-optimization`, `risk-assessment`
 

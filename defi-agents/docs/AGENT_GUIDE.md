@@ -30,7 +30,7 @@ Agents in AI Agents Library are specialized AI assistants designed to handle spe
 
 **identifier**: URL-safe name (lowercase, hyphens, no spaces)
 
-- Good: `clawd-yield-optimizer`, `defi-portfolio-analyzer`
+- Good: `solizard-yield-optimizer`, `defi-portfolio-analyzer`
 - Bad: `My Agent!`, `DeFi Agent v2`
 
 **title**: Display name (user-facing, can have spaces/caps)

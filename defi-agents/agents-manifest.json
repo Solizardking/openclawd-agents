@@ -61,7 +61,7 @@
           "id": "spa-tokenomics-analyst",
           "category": "crypto",
           "tags": [
-            "clawd",
+            "solizard",
             "spa",
             "tokenomics",
             "staking",
@@ -100,28 +100,28 @@
       "count": 14,
       "agents": [
         {
-          "id": "clawd-liquidity-strategist",
+          "id": "solizard-liquidity-strategist",
           "category": "defi",
           "tags": [
-            "clawd",
+            "solizard",
             "liquidity",
             "amm",
             "yield-farming",
             "impermanent-loss"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-liquidity-strategist.json"
+          "path": "https://solizardking.github.io/agents/solizard-liquidity-strategist.json"
         },
         {
-          "id": "clawd-yield-aggregator",
+          "id": "solizard-yield-aggregator",
           "category": "defi",
           "tags": [
-            "clawd",
+            "solizard",
             "yield",
             "farming",
             "optimization",
             "apy"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-yield-aggregator.json"
+          "path": "https://solizardking.github.io/agents/solizard-yield-aggregator.json"
         },
         {
           "id": "defi-insurance-advisor",
@@ -250,7 +250,7 @@
           "id": "usds-stablecoin-expert",
           "category": "defi",
           "tags": [
-            "clawd",
+            "solizard",
             "stablecoin",
             "usds",
             "defi",
@@ -277,16 +277,16 @@
       "count": 2,
       "agents": [
         {
-          "id": "clawd-onboarding-guide",
+          "id": "solizard-onboarding-guide",
           "category": "education",
           "tags": [
-            "clawd",
+            "solizard",
             "education",
             "onboarding",
             "beginner",
             "tutorial"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-onboarding-guide.json"
+          "path": "https://solizardking.github.io/agents/solizard-onboarding-guide.json"
         },
         {
           "id": "defi-onboarding-mentor",
@@ -307,16 +307,16 @@
       "count": 3,
       "agents": [
         {
-          "id": "clawd-governance-guide",
+          "id": "solizard-governance-guide",
           "category": "governance",
           "tags": [
-            "clawd",
+            "solizard",
             "governance",
             "dao",
             "voting",
             "proposals"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-governance-guide.json"
+          "path": "https://solizardking.github.io/agents/solizard-governance-guide.json"
         },
         {
           "id": "governance-proposal-analyst",
@@ -349,16 +349,16 @@
       "count": 1,
       "agents": [
         {
-          "id": "clawd-bridge-assistant",
+          "id": "solizard-bridge-assistant",
           "category": "programming",
           "tags": [
-            "clawd",
+            "solizard",
             "bridge",
             "cross-chain",
             "arbitrum",
             "layer-2"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-bridge-assistant.json"
+          "path": "https://solizardking.github.io/agents/solizard-bridge-assistant.json"
         }
       ]
     },
@@ -379,16 +379,16 @@
           "path": "https://solizardking.github.io/agents/bridge-security-analyst.json"
         },
         {
-          "id": "clawd-risk-monitor",
+          "id": "solizard-risk-monitor",
           "category": "security",
           "tags": [
-            "clawd",
+            "solizard",
             "security",
             "risk",
             "audit",
             "monitoring"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-risk-monitor.json"
+          "path": "https://solizardking.github.io/agents/solizard-risk-monitor.json"
         },
         {
           "id": "defi-risk-scoring-engine",
@@ -508,7 +508,7 @@
           "id": "vespa-optimizer",
           "category": "tools",
           "tags": [
-            "clawd",
+            "solizard",
             "vespa",
             "staking",
             "optimization",
@@ -535,16 +535,16 @@
           "path": "https://solizardking.github.io/agents/airdrop-hunter.json"
         },
         {
-          "id": "clawd-portfolio-tracker",
+          "id": "solizard-portfolio-tracker",
           "category": "trading",
           "tags": [
-            "clawd",
+            "solizard",
             "portfolio",
             "tracking",
             "analytics",
             "dashboard"
           ],
-          "path": "https://solizardking.github.io/agents/clawd-portfolio-tracker.json"
+          "path": "https://solizardking.github.io/agents/solizard-portfolio-tracker.json"
         },
         {
           "id": "crypto-tax-strategist",

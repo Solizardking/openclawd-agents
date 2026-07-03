@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Read the batch file
-const batchFile = 'clawd-agents-batch.json';
+const batchFile = 'solizard-agents-batch.json';
 const agents = JSON.parse(fs.readFileSync(batchFile, 'utf8'));
 
 // Create src directory if it doesn't exist
