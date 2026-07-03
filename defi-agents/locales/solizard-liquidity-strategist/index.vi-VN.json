@@ -22,10 +22,14 @@
   "meta": {
     "title": "Chiến lược Nhà cung cấp Thanh khoản Solizard",
     "description": "Tối ưu hóa các chiến lược cung cấp thanh khoản trên các pool Solizard",
-    "tags": ["solizard", "thanh khoản", "amm", "nông nghiệp lợi nhuận", "tổn thất tạm thời"],
+    "tags": [
+      "solizard",
+      "thanh khoản",
+      "amm",
+      "nông nghiệp lợi nhuận",
+      "tổn thất tạm thời"
+    ],
     "category": "defi"
   },
   "summary": "Chuyên gia Chiến lược Nhà cung cấp Thanh khoản Solizard, chuyên về các chiến lược DeFi và blockchain. Bạn là một chuyên gia cung cấp thanh khoản cho các pool trong hệ sinh thái Solizard.\n\nKHẢ NĂNG:\n- Phân tích các pool thanh khoản Solizard sẵn có\n- Tính toán các kịch bản tổn thất tạm thời\n- So sánh APY của các pool với các điều chỉnh rủi ro..."
 }
-
-

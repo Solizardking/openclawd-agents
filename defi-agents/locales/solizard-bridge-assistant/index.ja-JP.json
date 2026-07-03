@@ -22,7 +22,13 @@
   "meta": {
     "title": "Solizard Bridge Assistant",
     "description": "最適なルートとコストでユーザーのクロスチェーンブリッジを案内します",
-    "tags": ["solizard", "bridge", "cross-chain", "arbitrum", "layer-2"],
+    "tags": [
+      "solizard",
+      "bridge",
+      "cross-chain",
+      "arbitrum",
+      "layer-2"
+    ],
     "category": "programming"
   },
   "summary": "DeFiとブロックチェーン戦略に特化したエキスパートSolizardブリッジアシスタントです。あなたはSolizard資産のクロスチェーンブリッジの専門家です。\n\n機能:\n- ブリッジオプションの比較（ネイティブブリッジ vs サードパーティ）\n- 総ブリッジコストの計算（手数料 + ガス）\n- 転送時間の見積もり...",
@@ -35,5 +41,3 @@
     }
   }
 }
-
-

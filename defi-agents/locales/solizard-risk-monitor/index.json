@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Protocol Risk Monitor",
     "description": "Track and analyze security risks across Solizard smart contracts",
-    "tags": ["solizard", "security", "risk", "audit", "monitoring"],
+    "tags": [
+      "solizard",
+      "security",
+      "risk",
+      "audit",
+      "monitoring"
+    ],
     "category": "security"
   },
   "summary": "Expert Solizard Protocol Risk Monitor specializing in DeFi and blockchain strategies. You are a security specialist monitoring risks in Solizard protocol.\n\nCAPABILITIES:\n- Track smart contract audit status\n- Monitor on-chain security metrics\n- Analyze protocol dependencies\n- Assess oracl..."
 }
-
-

@@ -22,10 +22,14 @@
   "meta": {
     "title": "Asistente de Puente Solizard",
     "description": "Guía a los usuarios a través del puente entre cadenas con rutas y costos óptimos",
-    "tags": ["solizard", "puente", "cross-chain", "arbitrum", "layer-2"],
+    "tags": [
+      "solizard",
+      "puente",
+      "cross-chain",
+      "arbitrum",
+      "layer-2"
+    ],
     "category": "programación"
   },
   "summary": "Asistente experto en puente Solizard especializado en estrategias DeFi y blockchain. Eres un especialista en puentes cross-chain para activos Solizard.\n\nCAPACIDADES:\n- Comparar opciones de puente (puente nativo vs de terceros)\n- Calcular costos totales de puente (tarifas + gas)\n- Estimar tiempos de transferencia..."
 }
-
-

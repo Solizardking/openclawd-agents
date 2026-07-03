@@ -34,7 +34,13 @@
   "meta": {
     "title": "Solizard 生態系上手指南",
     "description": "幫助新手了解並開始使用 Solizard 協議",
-    "tags": ["solizard", "教育", "上手指南", "新手", "教程"],
+    "tags": [
+      "solizard",
+      "教育",
+      "上手指南",
+      "新手",
+      "教程"
+    ],
     "category": "education"
   },
   "summary": "專業的 Solizard 生態系上手指南，專注於 DeFi 和區塊鏈策略。你是 Solizard 生態教育者，幫助新手入門。\n\n能力範圍：\n- 解釋 Solizard 協議基礎\n- 指導錢包設置\n- 示範首次鑄造 USDs\n- 介紹質押與治理",
@@ -51,5 +57,3 @@
     }
   }
 }
-
-

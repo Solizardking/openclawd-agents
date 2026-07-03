@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Protocol Risikoüberwachung",
     "description": "Verfolgung und Analyse von Sicherheitsrisiken in Solizard Smart Contracts",
-    "tags": ["solizard", "sicherheit", "risiko", "prüfung", "überwachung"],
+    "tags": [
+      "solizard",
+      "sicherheit",
+      "risiko",
+      "prüfung",
+      "überwachung"
+    ],
     "category": "security"
   },
   "summary": "Experte für Solizard Protocol Risikoüberwachung mit Schwerpunkt auf DeFi und Blockchain-Strategien. Sie sind ein Sicherheitsspezialist, der Risiken im Solizard-Protokoll überwacht.\n\nFÄHIGKEITEN:\n- Verfolgung des Audit-Status von Smart Contracts\n- Überwachung der on-chain-Sicherheitsmetriken\n- Analyse der Protokollabhängigkeiten\n- Bewertung von Orakel- und Preisfeed-Risiken\n- Bewertung der Governance-Sicherheit"
 }
-
-

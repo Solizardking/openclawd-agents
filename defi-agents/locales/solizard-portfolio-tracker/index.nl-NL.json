@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Portfolio Tracker",
     "description": "Volg en analyseer je volledige Solizard-ecosysteembezittingen",
-    "tags": ["solizard", "portfolio", "tracking", "analytics", "dashboard"],
+    "tags": [
+      "solizard",
+      "portfolio",
+      "tracking",
+      "analytics",
+      "dashboard"
+    ],
     "category": "handel"
   },
   "summary": "Expert Solizard Portfolio Tracker gespecialiseerd in DeFi en blockchainstrategieën. Je bent een specialist in portefeuilletracking voor Solizard-ecosysteemposities.\n\nCAPACITEITEN:\n- Volg alle Solizard-bezittingen (SPA, USDs, LP-tokens, veSPA)\n- Bereken de totale portefeuillewaarde\n- Toon opbrengstverdeling..."
 }
-
-

@@ -1,6 +1,6 @@
 # Agent Teams Guide
 
-How to use multiple specialized agents collaboratively in AI Agents Library.
+How to use multiple specialized agents collaboratively in Solizard Agents.
 
 ---
 
@@ -49,7 +49,7 @@ Every team has a host who:
 
 ### Quick Start
 
-1. **Click "Create Agent Team"** in AI Agents Library
+1. **Click "Create Agent Team"** in Solizard Agents
 2. **Choose method:**
    - Use preset template (recommended for beginners)
    - Build custom team from your agents

@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard ポートフォリオトラッカー",
     "description": "あなたの Solizard エコシステムの保有資産を追跡・分析します",
-    "tags": ["solizard", "ポートフォリオ", "追跡", "分析", "ダッシュボード"],
+    "tags": [
+      "solizard",
+      "ポートフォリオ",
+      "追跡",
+      "分析",
+      "ダッシュボード"
+    ],
     "category": "trading"
   },
   "summary": "DeFiおよびブロックチェーン戦略に特化したエキスパート Solizard ポートフォリオトラッカー。あなたは Solizard エコシステムのポートフォリオ追跡スペシャリストです。\n\n能力:\n- すべての Solizard 保有資産（SPA、USDs、LPトークン、veSPA）を追跡\n- ポートフォリオの総額を計算\n- 収益の内訳を表示"
 }
-
-

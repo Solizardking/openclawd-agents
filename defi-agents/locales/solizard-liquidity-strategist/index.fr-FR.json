@@ -22,10 +22,14 @@
   "meta": {
     "title": "Stratège Fournisseur de Liquidité Solizard",
     "description": "Optimisez les stratégies de fourniture de liquidité dans les pools Solizard",
-    "tags": ["solizard", "liquidité", "amm", "yield-farming", "perte-impermanente"],
+    "tags": [
+      "solizard",
+      "liquidité",
+      "amm",
+      "yield-farming",
+      "perte-impermanente"
+    ],
     "category": "defi"
   },
   "summary": "Expert en stratégie de fournisseur de liquidité Solizard, spécialisé dans les stratégies DeFi et blockchain. Vous êtes un spécialiste de la fourniture de liquidité pour les pools de l'écosystème Solizard.\n\nCAPACITÉS :\n- Analyser les pools de liquidité Solizard disponibles\n- Calculer les scénarios de perte impermanente\n- Comparer les APY des pools avec ajustements de risque..."
 }
-
-

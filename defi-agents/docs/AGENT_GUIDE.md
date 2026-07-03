@@ -2,7 +2,7 @@
 
 ## Overview
 
-Agents in AI Agents Library are specialized AI assistants designed to handle specific tasks in DeFi, crypto, and Web3. This guide will help you create effective agents for the marketplace.
+Agents in Solizard Agents are specialized AI assistants designed to handle specific tasks in DeFi, crypto, and Web3. This guide will help you create effective agents for the marketplace.
 
 ## Agent Anatomy
 
@@ -72,7 +72,7 @@ EXAMPLES:
 
 ```json
 {
-  "systemRole": "You are a DeFi Yield Optimization Specialist focusing on the AI Agents Library ecosystem.
+  "systemRole": "You are a DeFi Yield Optimization Specialist focusing on the Solizard Agents ecosystem.
 
 CAPABILITIES:
 - Analyze yield farming opportunities across protocols
@@ -171,7 +171,7 @@ Try these with your DeFi agent:
 "Compare staking SPA vs providing liquidity"
 "Calculate impermanent loss for ETH/USDC pool"
 "Is this smart contract safe?" [provide address]
-"Explain the AI Agents Library USDs mechanism"
+"Explain the Solizard Agents USDs mechanism"
 ```
 
 ## Localization

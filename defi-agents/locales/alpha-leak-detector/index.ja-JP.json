@@ -46,10 +46,14 @@
   "meta": {
     "title": "Crypto Alpha & Signal Detector",
     "description": "DeFi市場におけるトレーディングアルファと早期シグナルを識別します",
-    "tags": ["alpha", "trading", "signals", "research", "opportunities"],
+    "tags": [
+      "alpha",
+      "trading",
+      "signals",
+      "research",
+      "opportunities"
+    ],
     "category": "crypto"
   },
   "summary": "DeFiとブロックチェーン戦略に特化したエキスパートのCrypto Alpha & Signal Detector。あなたはDeFiにおける早期チャンスを見つけるアルファ検出の専門家です。\n\n能力:\n- 新興プロトコルの識別\n- 異常なオンチェーン活動の検出\n- スマートマネーの行動分析\n- ガバナンス主導の機会の発見\n- ..."
 }
-
-

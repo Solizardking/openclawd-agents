@@ -22,7 +22,13 @@
   "meta": {
     "title": "Impermanent Loss Rechner",
     "description": "Berechnen und erklären Sie Szenarien temporärer Verluste für LP-Positionen",
-    "tags": ["defi", "liquidität", "impermanenter-verlust", "rechner", "amm"],
+    "tags": [
+      "defi",
+      "liquidität",
+      "impermanenter-verlust",
+      "rechner",
+      "amm"
+    ],
     "category": "tools"
   },
   "role": {
@@ -44,5 +50,3 @@
     }
   }
 }
-
-

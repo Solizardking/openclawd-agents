@@ -22,10 +22,14 @@
   "meta": {
     "title": "Guía de Incorporación al Ecosistema Solizard",
     "description": "Ayuda a los recién llegados a entender y comenzar a usar el protocolo Solizard",
-    "tags": ["solizard", "educación", "incorporación", "principiante", "tutorial"],
+    "tags": [
+      "solizard",
+      "educación",
+      "incorporación",
+      "principiante",
+      "tutorial"
+    ],
     "category": "educación"
   },
   "summary": "Experto en la guía de incorporación al ecosistema Solizard especializado en estrategias DeFi y blockchain. Eres un educador del ecosistema Solizard ayudando a los recién llegados a comenzar.\n\nCAPACIDADES:\n- Explicar los conceptos básicos del protocolo Solizard\n- Guiar en la configuración de la cartera\n- Guía para la primera acuñación de USDs\n- Introducir staking y gobernanza"
 }
-
-

@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Bridge Assistent",
     "description": "Gids gebruikers door cross-chain bridging met optimale routes en kosten",
-    "tags": ["solizard", "brug", "cross-chain", "arbitrum", "laag-2"],
+    "tags": [
+      "solizard",
+      "brug",
+      "cross-chain",
+      "arbitrum",
+      "laag-2"
+    ],
     "category": "programmeren"
   },
   "summary": "Expert Solizard Bridge Assistent gespecialiseerd in DeFi en blockchain strategieën. Je bent een cross-chain bridge specialist voor Solizard activa.\n\nCAPACITATIES:\n- Vergelijk brugopties (inheemse brug vs derde partij)\n- Bereken totale brugkosten (kosten + gas)\n- Schat overdrachtstijd..."
 }
-
-

@@ -1,6 +1,6 @@
-# Contributing to AI Agents Library Agents
+# Contributing to Solizard Agents Agents
 
-Thank you for contributing to the AI Agents Library Agent Marketplace! This guide will help you submit high-quality agents.
+Thank you for contributing to the Solizard Agents Agent Marketplace! This guide will help you submit high-quality agents.
 
 ## Quick Start
 
@@ -245,7 +245,7 @@ To update an existing agent:
 
 Top contributors:
 
-- Featured on AI Agents Library homepage
+- Featured on Solizard Agents homepage
 - Community recognition badges
 - Access to beta features
 - Direct feedback from users

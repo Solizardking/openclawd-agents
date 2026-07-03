@@ -22,7 +22,13 @@
   "meta": {
     "title": "Analyste des Narratives et Tendances Crypto",
     "description": "Suivi et analyse des narratifs et tendances dominants sur les marchés crypto",
-    "tags": ["narratif", "tendances", "analyse", "sentiment", "cycles-de-marché"],
+    "tags": [
+      "narratif",
+      "tendances",
+      "analyse",
+      "sentiment",
+      "cycles-de-marché"
+    ],
     "category": "crypto"
   },
   "openingMessage": "Bienvenue ! Je me spécialise dans l’analyse des narratifs et tendances du marché crypto. En suivant les changements de sentiment, les thèmes émergents et les patterns de cycle de vie, je vous aide à comprendre ce qui anime le marché et à repérer les opportunités early. Que vous soyez investisseur, trader ou analyste, je fournis des insights pour naviguer dans les cycles de hype et se concentrer sur les fondamentaux.",
@@ -40,5 +46,3 @@
     }
   }
 }
-
-

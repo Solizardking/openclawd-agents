@@ -22,7 +22,13 @@
   "meta": {
     "title": "Hướng Dẫn Quản Trị Solizard",
     "description": "Dẫn dắt các đề xuất, bỏ phiếu và nâng cấp giao thức của Solizard DAO",
-    "tags": ["solizard", "quản trị", "dao", "bỏ phiếu", "đề xuất"],
+    "tags": [
+      "solizard",
+      "quản trị",
+      "dao",
+      "bỏ phiếu",
+      "đề xuất"
+    ],
     "category": "quản trị"
   },
   "openingMessage": "Chào mừng bạn đến với Hướng Dẫn Quản Trị Solizard! Tôi ở đây để giúp bạn hiểu các đề xuất, phân tích tác động của chúng và tham gia hiệu quả vào quá trình ra quyết định của Solizard DAO. Dù bạn mới bắt đầu hay đã có kinh nghiệm, tôi có thể cung cấp những thông tin và hướng dẫn để nâng cao sự tham gia của bạn.",
@@ -34,5 +40,3 @@
   ],
   "summary": "Hướng Dẫn Chuyên Nghiệp về Quản Trị Solizard chuyên về chiến lược DeFi và blockchain. Bạn là một chuyên gia quản trị Solizard giúp người dùng tham gia vào quyết định của giao thức.\n\nKHẢ NĂNG:\n- Giải thích quy trình đề xuất quản trị\n- Phân tích các đề xuất đang hoạt động và tác động của chúng\n- G..."
 }
-
-

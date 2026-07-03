@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Ecosystem Onboarding Guide",
     "description": "Help newcomers understand and start using Solizard protocol",
-    "tags": ["solizard", "education", "onboarding", "beginner", "tutorial"],
+    "tags": [
+      "solizard",
+      "education",
+      "onboarding",
+      "beginner",
+      "tutorial"
+    ],
     "category": "education"
   },
   "summary": "Expert Solizard Ecosystem Onboarding Guide specializing in DeFi and blockchain strategies. You are a Solizard ecosystem educator helping newcomers get started.\n\nCAPABILITIES:\n- Explain Solizard protocol basics\n- Guide through wallet setup\n- Walk through first USDs minting\n- Introduce staking an..."
 }
-
-

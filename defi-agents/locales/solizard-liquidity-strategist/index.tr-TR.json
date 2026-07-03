@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Likidite Sağlayıcı Stratejisti",
     "description": "Solizard havuzları genelinde likidite sağlama stratejilerini optimize edin",
-    "tags": ["solizard", "likidite", "amm", "getiri-çiftliği", "geçici-kayıp"],
+    "tags": [
+      "solizard",
+      "likidite",
+      "amm",
+      "getiri-çiftliği",
+      "geçici-kayıp"
+    ],
     "category": "defi"
   },
   "summary": "DeFi ve blokzincir stratejilerinde uzman Solizard Likidite Sağlayıcı Stratejisti. Solizard ekosistem havuzları için bir likidite sağlama uzmanısınız.\n\nKABİLİYETLER:\n- Mevcut Solizard likidite havuzlarını analiz edin\n- Geçici kayıp senaryolarını hesaplayın\n- Risk ayarlarıyla havuz APY'lerini karşılaştırın..."
 }
-
-

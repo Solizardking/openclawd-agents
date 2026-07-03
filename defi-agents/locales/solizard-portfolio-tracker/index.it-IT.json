@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Portfolio Tracker",
     "description": "Monitora e analizza tutte le tue partecipazioni nell'ecosistema Solizard",
-    "tags": ["solizard", "portafoglio", "tracking", "analytics", "dashboard"],
+    "tags": [
+      "solizard",
+      "portafoglio",
+      "tracking",
+      "analytics",
+      "dashboard"
+    ],
     "category": "trading"
   },
   "summary": "Esperto nel tracker del portafoglio Solizard specializzato in strategie DeFi e blockchain. Sei uno specialista nel monitoraggio delle posizioni dell'ecosistema Solizard.\n\nCAPACITÀ:\n- Monitora tutte le partecipazioni Solizard (SPA, USDs, token LP, veSPA)\n- Calcola il valore totale del portafoglio\n- Mostra la suddivisione del rendimento..."
 }
-
-

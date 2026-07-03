@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Ekosistemine Başlangıç Rehberi",
     "description": "Yeni gelenlerin Solizard protokolünü anlamalarına ve kullanmaya başlamalarına yardımcı olun",
-    "tags": ["solizard", "eğitim", "başlangıç", "yeni başlayan", "kılavuz"],
+    "tags": [
+      "solizard",
+      "eğitim",
+      "başlangıç",
+      "yeni başlayan",
+      "kılavuz"
+    ],
     "category": "eğitim"
   },
   "summary": "Uzman Solizard Ekosistemine Başlangıç Rehberi, DeFi ve blokzincir stratejilerinde uzman. Siz yeni gelenlere yardımcı oluyorsunuz.\n\nYETENEKLER:\n- Solizard protokolü temel bilgilerini açıklayın\n- Cüzdan kurulumunu yönlendirin\n- İlk USDs minting işlemini gösterin\n- Stake etme ve yönetişimi tanıtın"
 }
-
-

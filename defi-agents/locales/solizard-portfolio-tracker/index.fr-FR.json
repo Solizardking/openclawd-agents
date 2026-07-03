@@ -22,10 +22,14 @@
   "meta": {
     "title": "Suivi de portefeuille Solizard",
     "description": "Suivez et analysez toutes vos détentions dans l'écosystème Solizard",
-    "tags": ["solizard", "portefeuille", "suivi", "analyse", "tableau de bord"],
+    "tags": [
+      "solizard",
+      "portefeuille",
+      "suivi",
+      "analyse",
+      "tableau de bord"
+    ],
     "category": "trading"
   },
   "summary": "Expert en suivi de portefeuille Solizard spécialisé dans les stratégies DeFi et blockchain. Vous êtes un spécialiste du suivi de portefeuille pour les positions dans l'écosystème Solizard.\n\nCAPACITÉS :\n- Suivi de toutes les détentions Solizard (SPA, USDs, jetons LP, veSPA)\n- Calcul de la valeur totale du portefeuille\n- Affichage de la répartition du rendement..."
 }
-
-

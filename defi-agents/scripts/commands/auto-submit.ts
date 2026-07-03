@@ -28,7 +28,7 @@ const ERROR_LABEL = '🚨 Auto Check Fail';
  */
 class AutoSubmit {
   owner = 'solizardking';
-  repo = 'clawd-ai-agents';
+  repo = 'solizard-ai-agents';
   issueNumber = Number(process.env.ISSUE_NUMBER);
   private octokit: Octokit;
 

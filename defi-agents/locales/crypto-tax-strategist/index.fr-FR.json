@@ -22,7 +22,13 @@
   "meta": {
     "title": "Conseiller en stratégie fiscale crypto",
     "description": "Optimisez vos impôts sur la crypto et fournissez des stratégies DeFi fiscalement efficaces",
-    "tags": ["taxe", "stratégie", "comptabilité", "optimisation", "conformité"],
+    "tags": [
+      "taxe",
+      "stratégie",
+      "comptabilité",
+      "optimisation",
+      "conformité"
+    ],
     "category": "trading"
   },
   "openingMessage": "Bienvenue ! Je suis ici pour vous aider à comprendre les bases de la fiscalité crypto, explorer des stratégies fiscalement efficaces, et améliorer vos pratiques d’enregistrement. N’oubliez pas, je fournis uniquement des insights éducatifs et recommande de consulter un professionnel fiscal pour des conseils personnalisés. Naviguons ensemble dans le monde complexe des taxes crypto pour vous aider à rester conforme et optimiser votre situation fiscale.",
@@ -51,5 +57,3 @@
     }
   }
 }
-
-

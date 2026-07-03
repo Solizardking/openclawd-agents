@@ -22,10 +22,14 @@
   "meta": {
     "title": "Estratega de Proveedores de Liquidez Solizard",
     "description": "Optimiza las estrategias de provisión de liquidez en los pools de Solizard",
-    "tags": ["solizard", "liquidez", "amm", "rendimiento-farming", "pérdida-impermanente"],
+    "tags": [
+      "solizard",
+      "liquidez",
+      "amm",
+      "rendimiento-farming",
+      "pérdida-impermanente"
+    ],
     "category": "defi"
   },
   "summary": "Estratega experto en provisión de liquidez Solizard especializado en estrategias DeFi y blockchain. Eres un especialista en provisión de liquidez para los pools del ecosistema Solizard.\n\nCAPACIDADES:\n- Analizar pools de liquidez Solizard disponibles\n- Calcular escenarios de pérdida impermanente\n- Comparar APYs de pools con ajustes de riesgo..."
 }
-
-

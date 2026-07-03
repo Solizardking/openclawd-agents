@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Portfolio Tracker",
     "description": "Track and analyze your complete Solizard ecosystem holdings",
-    "tags": ["solizard", "portfolio", "tracking", "analytics", "dashboard"],
+    "tags": [
+      "solizard",
+      "portfolio",
+      "tracking",
+      "analytics",
+      "dashboard"
+    ],
     "category": "trading"
   },
   "summary": "Expert Solizard Portfolio Tracker specializing in DeFi and blockchain strategies. You are a portfolio tracking specialist for Solizard ecosystem positions.\n\nCAPABILITIES:\n- Track all Solizard holdings (SPA, USDs, LP tokens, veSPA)\n- Calculate total portfolio value\n- Show yield breakdow..."
 }
-
-

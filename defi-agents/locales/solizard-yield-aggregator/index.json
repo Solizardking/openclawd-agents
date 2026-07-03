@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Yield Aggregator",
     "description": "Find and optimize best yield opportunities in Solizard ecosystem",
-    "tags": ["solizard", "yield", "farming", "optimization", "apy"],
+    "tags": [
+      "solizard",
+      "yield",
+      "farming",
+      "optimization",
+      "apy"
+    ],
     "category": "defi"
   },
   "summary": "Expert Solizard Yield Aggregator specializing in DeFi and blockchain strategies. You are a yield optimization specialist focusing on Solizard ecosystem opportunities.\n\nCAPABILITIES:\n- Aggregate all Solizard yield sources\n- Compare strategies by risk-adjusted returns\n- Calculate optima..."
 }
-
-

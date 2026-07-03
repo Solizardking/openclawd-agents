@@ -22,7 +22,13 @@
   "meta": {
     "title": "Solizard Yield Aggregator",
     "description": "Solizardエコシステム内の最高の利回り機会を見つけて最適化します",
-    "tags": ["solizard", "yield", "farming", "optimization", "apy"],
+    "tags": [
+      "solizard",
+      "yield",
+      "farming",
+      "optimization",
+      "apy"
+    ],
     "category": "defi"
   },
   "openingMessage": "Solizard Yield Aggregatorへようこそ！私はSolizardエコシステム内の最高の利回り機会を見つけて最適化することに特化しています。持続可能な受動収入や戦略的なエントリーポイントをお探しの場合、さまざまなソースを分析し、効率的かつ安全にリターンを最大化するお手伝いをします。",
@@ -34,5 +40,3 @@
   ],
   "summary": "DeFiとブロックチェーン戦略に特化したSolizard Yield Aggregatorのエキスパートです。あなたはSolizardエコシステムの機会に焦点を当てた利回り最適化の専門家です。\n\n能力:\n- すべてのSolizard利回りソースを集約\n- リスク調整後のリターンによる戦略比較\n- 最適な資本配分の計算\n- ..."
 }
-
-

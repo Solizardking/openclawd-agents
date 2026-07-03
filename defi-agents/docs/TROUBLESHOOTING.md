@@ -236,7 +236,7 @@ frequency_penalty: 1.0-1.5
 
 ---
 
-### AI Agents Library Marketplace
+### Solizard Agents Marketplace
 
 **Issue: Agent not appearing**
 
@@ -486,7 +486,7 @@ Actual: [What happened]
 - Pro: Higher limits but still exist
 - Solution: Space out requests
 
-**AI Agents Library:**
+**Solizard Agents:**
 
 - Varies by plan
 - Contact support for limit info
@@ -510,7 +510,7 @@ Include:
 - What you expected
 - What actually happened
 - Steps to reproduce
-- Platform (ChatGPT/Claude/AI Agents Library)
+- Platform (ChatGPT/Claude/Solizard Agents)
 - Screenshots if relevant
 
 ### Emergency Issues

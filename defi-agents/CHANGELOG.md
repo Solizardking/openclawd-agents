@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 #### Master Agent for Simplified UX
 
-- **clawd-portfolio** 🎯 - All-in-one cryptocurrency portfolio management master agent
+- **solizard-portfolio** 🎯 - All-in-one cryptocurrency portfolio management master agent
   - Combines ALL 16 portfolio plugin features into ONE comprehensive agent
   - Portfolio tracking, trading automation, DeFi protocols, analytics, and more
   - Maintains conversation context across all features
@@ -36,22 +36,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 #### New Solizard Portfolio Plugin Agents (16 Agents)
 
-- **clawd-dashboard** - Portfolio overview dashboard with total value, allocation, and performance metrics
-- **clawd-assets-tracker** - Asset tracking and analytics for portfolio positions
-- **clawd-analytics-expert** - Performance analytics and insights for portfolio optimization
-- **clawd-wallet-manager** - Wallet management and configuration assistance
-- **clawd-trading-assistant** - Trade execution helper with market analysis
-- **clawd-ai-trading-bot** - AI-powered trading strategies and automation
-- **clawd-signal-bot** - Trading signals and market alerts
-- **clawd-dca-bot** - Dollar-cost averaging automation and strategies
-- **clawd-arbitrage-bot** - Arbitrage opportunity detection and execution
-- **clawd-pump-screener** - Momentum screening and trend analysis
-- **clawd-defi-center** - DeFi protocol aggregator and explorer
-- **clawd-defi-protocols** - DeFi protocol information and comparison
-- **clawd-strategies-marketplace** - Trading strategy discovery and management
-- **clawd-bot-templates** - Bot template library and customization
-- **clawd-settings-manager** - Settings and configuration management
-- **clawd-help-center** - Help and documentation for Solizard ecosystem
+- **solizard-dashboard** - Portfolio overview dashboard with total value, allocation, and performance metrics
+- **solizard-assets-tracker** - Asset tracking and analytics for portfolio positions
+- **solizard-analytics-expert** - Performance analytics and insights for portfolio optimization
+- **solizard-wallet-manager** - Wallet management and configuration assistance
+- **solizard-trading-assistant** - Trade execution helper with market analysis
+- **solizard-ai-trading-bot** - AI-powered trading strategies and automation
+- **solizard-signal-bot** - Trading signals and market alerts
+- **solizard-dca-bot** - Dollar-cost averaging automation and strategies
+- **solizard-arbitrage-bot** - Arbitrage opportunity detection and execution
+- **solizard-pump-screener** - Momentum screening and trend analysis
+- **solizard-defi-center** - DeFi protocol aggregator and explorer
+- **solizard-defi-protocols** - DeFi protocol information and comparison
+- **solizard-strategies-marketplace** - Trading strategy discovery and management
+- **solizard-bot-templates** - Bot template library and customization
+- **solizard-settings-manager** - Settings and configuration management
+- **solizard-help-center** - Help and documentation for Solizard ecosystem
 
 #### Documentation
 

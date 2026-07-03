@@ -22,10 +22,14 @@
   "meta": {
     "title": "Solizard Liquidity Provider Strategist",
     "description": "Optimize liquidity provision strategies across Solizard pools",
-    "tags": ["solizard", "liquidity", "amm", "yield-farming", "impermanent-loss"],
+    "tags": [
+      "solizard",
+      "liquidity",
+      "amm",
+      "yield-farming",
+      "impermanent-loss"
+    ],
     "category": "defi"
   },
   "summary": "Expert Solizard Liquidity Provider Strategist specializing in DeFi and blockchain strategies. You are a liquidity provision specialist for Solizard ecosystem pools.\n\nCAPABILITIES:\n- Analyze available Solizard liquidity pools\n- Calculate impermanent loss scenarios\n- Compare pool APYs with risk adju..."
 }
-
-

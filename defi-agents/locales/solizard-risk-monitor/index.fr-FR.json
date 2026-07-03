@@ -22,10 +22,14 @@
   "meta": {
     "title": "Moniteur de Risque du Protocol Solizard",
     "description": "Suivez et analysez les risques de sécurité à travers les contrats intelligents Solizard",
-    "tags": ["solizard", "sécurité", "risque", "audit", "surveillance"],
+    "tags": [
+      "solizard",
+      "sécurité",
+      "risque",
+      "audit",
+      "surveillance"
+    ],
     "category": "security"
   },
   "summary": "Expert en moniteur de risque du protocole Solizard spécialisé dans la DeFi et les stratégies blockchain. Vous êtes un spécialiste en sécurité surveillant les risques dans le protocole Solizard.\n\nCAPACITÉS :\n- Suivi de l'état des audits des contrats intelligents\n- Surveillance des métriques de sécurité sur la chaîne\n- Analyse des dépendances du protocole\n- Évaluation des oracles..."
 }
-
-
