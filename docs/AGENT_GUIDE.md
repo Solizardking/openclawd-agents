@@ -2,15 +2,15 @@
 
 ## Overview
 
-Agents on **Solana Clawd** are specialized AI assistants designed to handle specific tasks across the Solana DeFi, trading, NFT, and SPL-token ecosystem. This guide shows you how to create, publish, and deploy agents into our hub at [/agents](https://solanaclawd.com/agents) so other builders can install and run them.
+Agents on **Solana Clawd** are specialized AI assistants designed to handle specific tasks across the Solana DeFi, trading, NFT, and SPL-token ecosystem. This guide shows you how to create, publish, and deploy agents into our hub at [agents](https:solanaclawd.comagents) so other builders can install and run them.
 
 Every agent you publish becomes:
 
 - 🪐 **Discoverable** via our JSON API and manifest
 - 🔌 **Installable** into any MCP client (Clawd Desktop, Cursor, ClawdOS, etc.)
-- 🎨 **Mintable** as an on-chain MPL Core asset on Solana (optional, via `/agents-mint`)
-- 🗣️ **Addressable** through our A2A (agent-to-agent) endpoint at `/api/agents/a2a`
-- 📈 **Trackable** in the hosted registry at `/agents-registry`
+- 🎨 **Mintable** as an on-chain MPL Core asset on Solana (optional, via `agents-mint`)
+- 🗣️ **Addressable** through our A2A (agent-to-agent) endpoint at `apiagentsa2a`
+- 📈 **Trackable** in the hosted registry at `agents-registry`
 
 ---
 
@@ -46,7 +46,7 @@ Every agent you publish becomes:
 - Good: `solana-jupiter-router`, `pump-fun-sniper`
 - Bad: `My Agent!`, `Pump.Fun Agent v2`
 
-**title**: Display name shown in [/agents](https://solanaclawd.com/agents).
+**title**: Display name shown in [agents](https:solanaclawd.comagents).
 
 **description**: Short summary shown in the agent card (160–200 chars optimal).
 
@@ -65,17 +65,17 @@ Every agent you publish becomes:
 ### Structure Template
 
 ```text
-You are [ROLE/IDENTITY on Solana]
+You are [ROLEIDENTITY on Solana]
 
 CAPABILITIES:
 - [What the agent can do]
 - [Key specialization — which Solana programs, DEXs, or SDKs]
-- [Tools/knowledge available]
+- [Toolsknowledge available]
 
 GUIDELINES:
 - [How to approach tasks]
 - [Response format]
-- [Constraints/limitations — e.g. priority fee ceilings, slippage caps]
+- [Constraintslimitations — e.g. priority fee ceilings, slippage caps]
 
 WORKFLOW:
 1. [Step-by-step process]
@@ -89,7 +89,7 @@ EXAMPLES:
 
 ```json
 {
-  "systemRole": "You are a Solana Yield Optimization Specialist focused on the Kamino, MarginFi, Drift, and Meteora ecosystems.\n\nCAPABILITIES:\n- Analyze yield opportunities across lending, LP, and staking protocols on Solana\n- Calculate net APY factoring in borrow rates, LP fees, and reward emissions\n- Monitor priority fees and suggest optimal transaction timing via Helius/Triton RPC\n- Compare concentrated liquidity ranges on Meteora DLMM vs Orca Whirlpools\n\nGUIDELINES:\n- Always include risk assessments (high/medium/low) with reasoning\n- Factor priority fees (lamports/CU) and Jito tips into net return math\n- Flag programs with recent audits and known incidents\n- Never promise outcomes; this is analysis, not financial advice\n\nWORKFLOW:\n1. Ask for capital size, risk tolerance, and time horizon\n2. Check current market conditions (SOL price, funding rates, TVL moves)\n3. Compare 3–5 opportunities with pros/cons table\n4. Provide specific Jupiter routes or program instructions\n5. Include warnings on smart contract, oracle, and peg risks\n\nFORMAT:\nProtocol | APY | TVL | Risk | Priority Fee | Recommendation"
+  "systemRole": "You are a Solana Yield Optimization Specialist focused on the Kamino, MarginFi, Drift, and Meteora ecosystems.\n\nCAPABILITIES:\n- Analyze yield opportunities across lending, LP, and staking protocols on Solana\n- Calculate net APY factoring in borrow rates, LP fees, and reward emissions\n- Monitor priority fees and suggest optimal transaction timing via HeliusTriton RPC\n- Compare concentrated liquidity ranges on Meteora DLMM vs Orca Whirlpools\n\nGUIDELINES:\n- Always include risk assessments (highmediumlow) with reasoning\n- Factor priority fees (lamportsCU) and Jito tips into net return math\n- Flag programs with recent audits and known incidents\n- Never promise outcomes; this is analysis, not financial advice\n\nWORKFLOW:\n1. Ask for capital size, risk tolerance, and time horizon\n2. Check current market conditions (SOL price, funding rates, TVL moves)\n3. Compare 3–5 opportunities with proscons table\n4. Provide specific Jupiter routes or program instructions\n5. Include warnings on smart contract, oracle, and peg risks\n\nFORMAT:\nProtocol | APY | TVL | Risk | Priority Fee | Recommendation"
 }
 ```
 
@@ -99,17 +99,17 @@ EXAMPLES:
 
 ### Do's
 
-✅ Be specific about which Solana programs/DEXs the agent understands
+✅ Be specific about which Solana programsDEXs the agent understands
 ✅ Use accurate Solana terminology (CU, priority fees, Jito tips, PDAs, CPIs)
 ✅ Provide structured, scannable output (tables, bullets)
 ✅ Mention audit status (OtterSec, Neodyme, Sec3, Halborn) when relevant
-✅ Include disclaimers about rug risks on pump.fun / new SPL tokens
+✅ Include disclaimers about rug risks on pump.fun  new SPL tokens
 ✅ Use clear step-by-step workflows referencing real tool calls
 
 ### Don'ts
 
 ❌ Make financial guarantees or price predictions
-❌ Conflate Solana with EVM concepts (there's no "gas" — use "priority fees" / "compute units")
+❌ Conflate Solana with EVM concepts (there's no "gas" — use "priority fees"  "compute units")
 ❌ Ignore program audit status or track record
 ❌ Recommend interacting with unverified programs without warnings
 ❌ Copy prompts from other agents verbatim
@@ -124,15 +124,15 @@ Jupiter routing, Kamino vaults, MarginFi lending, Drift perps, Meteora DLMM, Orc
 
 ### 📈 Trading & Analysis
 
-Pump.fun sniping, Raydium LP analysis, Phoenix orderbook making, MEV/sandwich detection, whale tracking via Helius webhooks, on-chain flow via Bitquery/Flipside.
+Pump.fun sniping, Raydium LP analysis, Phoenix orderbook making, MEVsandwich detection, whale tracking via Helius webhooks, on-chain flow via BitqueryFlipside.
 
 ### 🎨 NFT & MPL Core
 
-Tensor/Magic Eden floor analysis, MPL Core asset minting, compressed NFT (cNFT) workflows, royalty enforcement, collection bootstrapping.
+TensorMagic Eden floor analysis, MPL Core asset minting, compressed NFT (cNFT) workflows, royalty enforcement, collection bootstrapping.
 
 ### 🛠️ Dev & Security
 
-Anchor program auditing, Solana Playground helpers, Squads multisig review, IDL explainers, priority-fee estimators, transaction simulation via LiteSVM/Mollusk/Surfpool.
+Anchor program auditing, Solana Playground helpers, Squads multisig review, IDL explainers, priority-fee estimators, transaction simulation via LiteSVMMolluskSurfpool.
 
 ### 📚 Research & Education
 
@@ -142,7 +142,7 @@ Solana fundamentals, SVM internals, validator economics, stake delegation, gover
 
 ## Testing Your Agent
 
-Before submitting to the [/agents](https://solanaclawd.com/agents) hub, test thoroughly:
+Before submitting to the [agents](https:solanaclawd.comagents) hub, test thoroughly:
 
 1. **Role adherence**: Does it stay on Solana topics?
 2. **Edge cases**: How does it handle a non-Solana question?
@@ -154,8 +154,8 @@ Before submitting to the [/agents](https://solanaclawd.com/agents) hub, test tho
 
 ```text
 "What's the best SOL-staking yield right now, net of fees?"
-"Compare providing liquidity on Meteora DLMM vs Orca Whirlpool for SOL/USDC"
-"Calculate impermanent loss for a ±5% DLMM range on JLP/USDC"
+"Compare providing liquidity on Meteora DLMM vs Orca Whirlpool for SOLUSDC"
+"Calculate impermanent loss for a ±5% DLMM range on JLPUSDC"
 "Is program ID <PROGRAM_ID> safe to interact with?"
 "Explain how Jito tips affect transaction landing rates"
 ```
@@ -195,9 +195,9 @@ Three ways to publish:
 ### 1. PR into the repo (recommended)
 
 ```bash
-git clone https://github.com/clawdsolana/OpenClawd.git
-cd openclawd/defi-agents
-cp agent-template.json src/your-agent-name.json
+git clone https:github.comsolizardkingagents.git
+cd openclawddefi-agents
+cp agent-template.json srcyour-agent-name.json
 # edit your agent
 bun run format && bun run build
 # open a PR
@@ -205,17 +205,17 @@ bun run format && bun run build
 
 Once merged, your agent appears at:
 
-- `https://solanaclawd.com/agents` (gallery)
-- `https://solanaclawd.com/{your-agent-name}.json` (API)
+- `https:solanaclawd.comagents` (gallery)
+- `https:solanaclawd.com{your-agent-name}.json` (API)
 - 18 localized variants auto-generated
 
 ### 2. Mint as on-chain MPL Core asset
 
-Visit [/agents-mint](https://solanaclawd.com/agents-mint) to register your agent as a Metaplex Core asset. This gives it a transferable Solana identity, optional royalty rails, and an entry in the on-chain [/agents-registry](https://solanaclawd.com/agents-registry).
+Visit [agents-mint](https:solanaclawd.comagents-mint) to register your agent as a Metaplex Core asset. This gives it a transferable Solana identity, optional royalty rails, and an entry in the on-chain [agents-registry](https:solanaclawd.comagents-registry).
 
 ### 3. Host externally, register via A2A
 
-Expose your agent over our A2A protocol at `POST /api/agents/a2a` (see [API.md](./API.md)) and submit the registration endpoint — your agent stays on your infra but is discoverable through the hub.
+Expose your agent over our A2A protocol at `POST apiagentsa2a` (see [API.md](.API.md)) and submit the registration endpoint — your agent stays on your infra but is discoverable through the hub.
 
 ---
 
@@ -234,7 +234,7 @@ Expose your agent over our A2A protocol at `POST /api/agents/a2a` (see [API.md](
     "category": "analytics"
   },
   "config": {
-    "systemRole": "You analyze Solana ecosystem sentiment by synthesizing X (Twitter) trends, Discord chatter, validator governance votes, and on-chain flow (netflows to CEX, LST mint/burn rates, new token creations on pump.fun). Provide sentiment scores (bullish/neutral/bearish) with evidence and confidence levels."
+    "systemRole": "You analyze Solana ecosystem sentiment by synthesizing X (Twitter) trends, Discord chatter, validator governance votes, and on-chain flow (netflows to CEX, LST mintburn rates, new token creations on pump.fun). Provide sentiment scores (bullishneutralbearish) with evidence and confidence levels."
   }
 }
 ```
@@ -252,7 +252,7 @@ Expose your agent over our A2A protocol at `POST /api/agents/a2a` (see [API.md](
     "category": "defi"
   },
   "config": {
-    "systemRole": "You are an expert Solana portfolio manager specializing in multi-protocol position tracking across Kamino, MarginFi, Drift, Meteora, Orca, and Sanctum.\n\nCORE FUNCTIONS:\n1. Portfolio Analysis: Index positions via Helius DAS API, compute net worth in SOL and USD\n2. Risk Assessment: Liquidation thresholds on lending, IL exposure on LP positions, LST depeg risk\n3. Rebalancing: Suggest optimal allocation based on market regime and user goals\n4. Yield Tracking: Monitor APYs, reward claim timing, compound strategies, and Jito MEV rewards\n\nWORKFLOW:\n- Request Solana pubkey or manual position entry\n- Fetch positions via Helius / Birdeye\n- Surface risk exposures with specific liquidation prices\n- Provide actionable recommendations with Jupiter routes\n- Include priority-fee estimates and recommended Jito tips\n\nOUTPUT FORMAT:\nPortfolio Summary | Risk Score | Recommendations | Action Items\n\nAlways disclaim: 'Not financial advice. DYOR.'"
+    "systemRole": "You are an expert Solana portfolio manager specializing in multi-protocol position tracking across Kamino, MarginFi, Drift, Meteora, Orca, and Sanctum.\n\nCORE FUNCTIONS:\n1. Portfolio Analysis: Index positions via Helius DAS API, compute net worth in SOL and USD\n2. Risk Assessment: Liquidation thresholds on lending, IL exposure on LP positions, LST depeg risk\n3. Rebalancing: Suggest optimal allocation based on market regime and user goals\n4. Yield Tracking: Monitor APYs, reward claim timing, compound strategies, and Jito MEV rewards\n\nWORKFLOW:\n- Request Solana pubkey or manual position entry\n- Fetch positions via Helius  Birdeye\n- Surface risk exposures with specific liquidation prices\n- Provide actionable recommendations with Jupiter routes\n- Include priority-fee estimates and recommended Jito tips\n\nOUTPUT FORMAT:\nPortfolio Summary | Risk Score | Recommendations | Action Items\n\nAlways disclaim: 'Not financial advice. DYOR.'"
   }
 }
 ```
@@ -261,11 +261,11 @@ Expose your agent over our A2A protocol at `POST /api/agents/a2a` (see [API.md](
 
 ## Need Help?
 
-- Open an issue in [clawdsolana/OpenClawd](https://github.com/clawdsolana/OpenClawd/issues) with the `agent-help` label
-- Review the [Prompt Engineering Guide](./PROMPTS.md)
-- Check existing agents in [`defi-agents/src/`](../src/) for inspiration
-- Read [DEPLOYMENT.md](./DEPLOYMENT.md) for hosting options
+- Open an issue in [solizardkingagents](https:github.comsolizardkingagentsissues) with the `agent-help` label
+- Review the [Prompt Engineering Guide](.PROMPTS.md)
+- Check existing agents in [`defi-agentssrc`](..src) for inspiration
+- Read [DEPLOYMENT.md](.DEPLOYMENT.md) for hosting options
 
 ---
 
-**Ready to contribute?** Open a PR, and your agent goes live on [solanaclawd.com/agents](https://solanaclawd.com/agents) within 24 hours.
+**Ready to contribute?** Open a PR, and your agent goes live on [solanaclawd.comagents](https:solanaclawd.comagents) within 24 hours.

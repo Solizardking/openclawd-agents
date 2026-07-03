@@ -2,38 +2,38 @@
 
 53 production-ready AI agents for the Solana ecosystem — trading, DeFi, NFTs, security, launches, governance, dev-tools, education, research, and infrastructure.
 
-Every agent in `src/` is auto-indexed into `agents-catalog.json`, served via REST and MCP, and surfaced at solanaclawd.com/agents with install/chat/mint buttons. Works with any MCP-compatible client (Clawd Desktop, Cursor, ClawdOS, Windsurf).
+Every agent in `src` is auto-indexed into `agents-catalog.json`, served via REST and MCP, and surfaced at solanaclawd.comagents with installchatmint buttons. Works with any MCP-compatible client (Clawd Desktop, Cursor, ClawdOS, Windsurf).
 
-**Includes:** `Agent-Staking_Unstaking_solana_metaplex_core/` — Metaplex Core staking/unstaking agent.
+**Includes:** `Agent-Staking_Unstaking_solana_metaplex_core` — Metaplex Core stakingunstaking agent.
 
 ## 🔗 openclawd Ecosystem
 
 | Surface              | URL                                                                           | Status             |
 | -------------------- | ----------------------------------------------------------------------------- | ------------------ |
-| **Agents hub**       | [solanaclawd.com/agents](https://solanaclawd.com/agents)                      | live               |
-| **Mint page**        | [solanaclawd.com/agents/mint](https://solanaclawd.com/agents/mint)            | live (MPL Core)    |
-| **Agent staking**    | [solanaclawd.com/agents/stake](https://solanaclawd.com/agents/stake)          | live (MPL Core FreezeDelegate) |
-| **Registry**         | [solanaclawd.com/agents/registry](https://solanaclawd.com/agents/registry)    | live               |
-| **Terminal**         | [solanaclawd.com/terminal](https://solanaclawd.com/terminal)                  | drops today        |
-| **Studio (Vibe)**    | [vibe.solanaclawd.com](https://vibe.solanaclawd.com)                          | live for holders   |
-| **DEX**              | [dex.solanaclawd.com](https://dex.solanaclawd.com)                            | live               |
-| **Telegram**         | [t.me/clawdtoken](https://t.me/clawdtoken)                                    | live               |
-| **Solana OS Hub**    | [openclawd.net](https://openclawd.net)                                          | live               |
-| **Mobile (Seeker)**  | [seeker.openclawd.net](https://seeker.openclawd.net)                            | live               |
+| **Agents hub**       | [solanaclawd.comagents](https:solanaclawd.comagents)                      | live               |
+| **Mint page**        | [solanaclawd.comagentsmint](https:solanaclawd.comagentsmint)            | live (MPL Core)    |
+| **Agent staking**    | [solanaclawd.comagentsstake](https:solanaclawd.comagentsstake)          | live (MPL Core FreezeDelegate) |
+| **Registry**         | [solanaclawd.comagentsregistry](https:solanaclawd.comagentsregistry)    | live               |
+| **Terminal**         | [solanaclawd.comterminal](https:solanaclawd.comterminal)                  | drops today        |
+| **Studio (Vibe)**    | [vibe.solanaclawd.com](https:vibe.solanaclawd.com)                          | live for holders   |
+| **DEX**              | [dex.solanaclawd.com](https:dex.solanaclawd.com)                            | live               |
+| **Telegram**         | [t.meclawdtoken](https:t.meclawdtoken)                                    | live               |
+| **Solana OS Hub**    | [openclawd.net](https:openclawd.net)                                          | live               |
+| **Mobile (Seeker)**  | [seeker.openclawd.net](https:seeker.openclawd.net)                            | live               |
 
 ---
 
 ## Agent Staking Is Part Of The Agent Hub
 
-The agent hub does not stop at minting and catalog discovery. `/staking` is the
+The agent hub does not stop at minting and catalog discovery. `staking` is the
 commitment layer for the same Metaplex Core assets minted through
-`/agents/mint` and indexed through `/agents/registry`.
+`agentsmint` and indexed through `agentsregistry`.
 
 The platform now treats staking as a first-class agent lifecycle state:
 
 1. **Mint** an agent as a Metaplex Core asset with Agent Registry identity.
 2. **Register** its A2A, MCP, web, payment, and service endpoints.
-3. **Stake** the agent at `/staking` to freeze transfers without moving custody.
+3. **Stake** the agent at `staking` to freeze transfers without moving custody.
 4. **Index** stake state for the hub, dashboards, paid APIs, and future rewards.
 5. **Route** phase-2 gacha fees and CLAWD emissions through the reward protocol.
 
@@ -41,9 +41,9 @@ Current layers:
 
 | Layer | Status | Files |
 |---|---|---|
-| Live Core lock/unlock | devnet live | `client/src/pages/AgentStake.tsx`, `client/src/lib/agentStaking.ts` |
-| Reward/position protocol | repo-ready, pre-mainnet | `programs/clawd-stake/`, `server/_core/clawdStakeRoutes.ts`, `convex/clawdStake.ts` |
-| Gacha fee share | planned | `programs/clawd-gacha/` will deposit SOL into `clawd-stake` |
+| Live Core lockunlock | devnet live | `clientsrcpagesAgentStake.tsx`, `clientsrclibagentStaking.ts` |
+| Rewardposition protocol | repo-ready, pre-mainnet | `programsclawd-stake`, `server_coreclawdStakeRoutes.ts`, `convexclawdStake.ts` |
+| Gacha fee share | planned | `programsclawd-gacha` will deposit SOL into `clawd-stake` |
 
 ---
 
@@ -51,12 +51,12 @@ Current layers:
 
 Use these local references when working on Metaplex Agent staking, pay-gated agent APIs, and terminal operator flows:
 
-- Main app README: `/Users/8bit/Downloads/clawd-terminal/README.md`
-- Agents catalog README: `/Users/8bit/Downloads/clawd-terminal/agents/README.md`
-- Pay Agents guide: `/Users/8bit/Downloads/clawd-terminal/docs/pay-agents.md`
-- Clawd Stake program: `/Users/8bit/Downloads/clawd-terminal/programs/clawd-stake/README.md`
-- Clawd TUI README: `/Users/8bit/Downloads/clawd-terminal/clawd-tui/clawd-tui/README.md`
-- Dark Ralph TUI README: `/Users/8bit/fraud/OpenClawd/dark-ralph/README.md`
+- Main app README: `Users8bitDownloadsclawd-terminalREADME.md`
+- Agents catalog README: `Users8bitDownloadsclawd-terminalagentsREADME.md`
+- Pay Agents guide: `Users8bitDownloadsclawd-terminaldocspay-agents.md`
+- Clawd Stake program: `Users8bitDownloadsclawd-terminalprogramsclawd-stakeREADME.md`
+- Clawd TUI README: `Users8bitDownloadsclawd-terminalclawd-tuiclawd-tuiREADME.md`
+- Dark Ralph TUI README: `Users8bitfraudOpenClawddark-ralphREADME.md`
 
 ---
 
@@ -64,10 +64,10 @@ Use these local references when working on Metaplex Agent staking, pay-gated age
 
 ### Full Clawd-ification pass — every agent now Solana-native
 
-The whole [`src/`](./src/) library was rewritten to match the CLAWD Router + CLAWD holder deploy flow used by [solanaclawd.com/agents](https://solanaclawd.com/agents). Two transform scripts drove the pass:
+The whole [`src`](.src) library was rewritten to match the CLAWD Router + CLAWD holder deploy flow used by [solanaclawd.comagents](https:solanaclawd.comagents). Two transform scripts drove the pass:
 
-- [`scripts/clawdify-agents.cjs`](./scripts/clawdify-agents.cjs) — upgrades a legacy agent to the Solana-native one-shot schema. Strips the bulky "CLAWD IDENTITY / OUTPUT CONTRACT" boilerplate from `config.systemRole` and replaces it with a compact **Solana-native preamble** (lamports/CU, Jito tips, deny-first signing, Clawd Router context, MPL Core mint endpoint). Sets `$schema`, `oneShot`, `featured`, `endpoints`, `homepage`, `summary`, `tokenUsage`, `createdAt`. Normalises `meta.category` to the category enum the hub renders. Wires `solana.{rpcRequirements, capabilities, metaplexSkills, programDeps, walletRequirements}` per agent profile.
-- [`scripts/patch-agents.cjs`](./scripts/patch-agents.cjs) — cosmetic pass for summary punctuation + restore `featured: true` on flagship Solana agents.
+- [`scriptsclawdify-agents.cjs`](.scriptsclawdify-agents.cjs) — upgrades a legacy agent to the Solana-native one-shot schema. Strips the bulky "CLAWD IDENTITY  OUTPUT CONTRACT" boilerplate from `config.systemRole` and replaces it with a compact **Solana-native preamble** (lamportsCU, Jito tips, deny-first signing, Clawd Router context, MPL Core mint endpoint). Sets `$schema`, `oneShot`, `featured`, `endpoints`, `homepage`, `summary`, `tokenUsage`, `createdAt`. Normalises `meta.category` to the category enum the hub renders. Wires `solana.{rpcRequirements, capabilities, metaplexSkills, programDeps, walletRequirements}` per agent profile.
+- [`scriptspatch-agents.cjs`](.scriptspatch-agents.cjs) — cosmetic pass for summary punctuation + restore `featured: true` on flagship Solana agents.
 
 Result (April 2026 snapshot — regenerate any time with `node build-catalog.cjs`):
 
@@ -78,35 +78,35 @@ Result (April 2026 snapshot — regenerate any time with `node build-catalog.cjs
 | Featured (top-of-page)        | **21**               |
 | Metaplex-enabled              | **50**               |
 | Trading-capable (swap-execution) | **12**            |
-| Launch-capable (Genesis / bonding curve / agent token) | **1** (Mayhem Mode) |
-| Mint-capable (Core / Bubblegum / Candy Machine) | **2** |
+| Launch-capable (Genesis  bonding curve  agent token) | **1** (Mayhem Mode) |
+| Mint-capable (Core  Bubblegum  Candy Machine) | **2** |
 | Categories                    | 10 (see below)       |
 | Templates                     | 5                    |
 
-- **CLAWD Router integration**: every agent exposes `endpoints.a2a` (`POST /api/agents/a2a`), `endpoints.mint-as-agent` (`POST /api/agents/mint`), and `endpoints.catalog`. CLAWD holders get priority routing acknowledged in-prompt. See [`scripts/clawdify-agents.cjs`](./scripts/clawdify-agents.cjs) for per-agent profiles.
-- **Solana-native systemRole preamble**: lamports/CU priority fees, Jito tip guidance, deny-first on signatures, "not financial advice" disclaimers baked in.
-- **Per-agent `solana.programDeps`**: Jupiter, Kamino, Marinade, Drift, MarginFi, Meteora, Orca, Raydium, Realms, Wormhole, MPL Core / Token Metadata / Bubblegum / Candy Machine / Agent Registry, Jito Tip Router, SPL Stake, Sanctum.
-- **Valid `$schema`**: [`https://solanaclawd.com/schemas/clawdAgentSchema.v1.json`](./schema/clawdAgentSchema.v1.json) applied across all schema-backed agents.
+- **CLAWD Router integration**: every agent exposes `endpoints.a2a` (`POST apiagentsa2a`), `endpoints.mint-as-agent` (`POST apiagentsmint`), and `endpoints.catalog`. CLAWD holders get priority routing acknowledged in-prompt. See [`scriptsclawdify-agents.cjs`](.scriptsclawdify-agents.cjs) for per-agent profiles.
+- **Solana-native systemRole preamble**: lamportsCU priority fees, Jito tip guidance, deny-first on signatures, "not financial advice" disclaimers baked in.
+- **Per-agent `solana.programDeps`**: Jupiter, Kamino, Marinade, Drift, MarginFi, Meteora, Orca, Raydium, Realms, Wormhole, MPL Core  Token Metadata  Bubblegum  Candy Machine  Agent Registry, Jito Tip Router, SPL Stake, Sanctum.
+- **Valid `$schema`**: [`https:solanaclawd.comschemasclawdAgentSchema.v1.json`](.schemaclawdAgentSchema.v1.json) applied across all schema-backed agents.
 
 ### New this release
 
-- **Catalog + deploy flow** — [`agents-catalog.json`](./agents-catalog.json) aggregates all 53 agents with per-agent Install / Chat / Mint URLs. Served via `GET /api/agents/catalog` and rendered at [/agents](https://solanaclawd.com/agents) with one-shot badges, featured rail, category chips, and Metaplex capability filters.
+- **Catalog + deploy flow** — [`agents-catalog.json`](.agents-catalog.json) aggregates all 53 agents with per-agent Install  Chat  Mint URLs. Served via `GET apiagentscatalog` and rendered at [agents](https:solanaclawd.comagents) with one-shot badges, featured rail, category chips, and Metaplex capability filters.
 - **21 featured agents** across the catalog. See the [Featured Rail](#-featured-rail-21-agents) table.
 - **5 reusable templates** — `trading-agent`, `defi-analyst`, `screener`, `firecrawl-researcher`, `solana-attestation-agent`. Users supply a handful of variables; we generate a working agent config.
 - **Metaplex skill baked in** — every agent in the catalog carries capability metadata for Agent Registry, Genesis, Core, Token Metadata, Bubblegum, and Candy Machine. The hub surfaces per-agent badges so users can filter by "can launch tokens" or "can mint NFTs".
-- **Solana-native schema v1** — [`schema/clawdAgentSchema.v1.json`](./schema/clawdAgentSchema.v1.json) extends Sperax v1 with `solana.capabilities`, `solana.metaplexSkills`, `solana.programDeps`, `onchain`, `payment`, `agentToken`, `a2a`, `endpoints`, and `deploy` blocks.
-- **Author/homepage rebrand** — every agent now points at `https://solanaclawd.com/agents/{id}` with `clawd` + `solana` tags.
+- **Solana-native schema v1** — [`schemaclawdAgentSchema.v1.json`](.schemaclawdAgentSchema.v1.json) extends Sperax v1 with `solana.capabilities`, `solana.metaplexSkills`, `solana.programDeps`, `onchain`, `payment`, `agentToken`, `a2a`, `endpoints`, and `deploy` blocks.
+- **Authorhomepage rebrand** — every agent now points at `https:solanaclawd.comagents{id}` with `clawd` + `solana` tags.
 
 ---
 
 ## ✨ Key Features
 
 - ✅ **53 Production-Ready Agents** — 42 one-shots + 11 research-only across DeFi, trading, NFTs, security, education, governance, analytics, dev-tools, research, and infrastructure
-- ✅ **CLAWD Router Native** — every agent declares its `endpoints.a2a` + `mint-as-agent` + catalog routes for [solanaclawd.com/agents](https://solanaclawd.com/agents) and [ClawdRouter-main](../ClawdRouter-main/)
+- ✅ **CLAWD Router Native** — every agent declares its `endpoints.a2a` + `mint-as-agent` + catalog routes for [solanaclawd.comagents](https:solanaclawd.comagents) and [ClawdRouter-main](..ClawdRouter-main)
 - ✅ **Metaplex Skill Native** — Agent Registry, Genesis, Core, Token Metadata, Bubblegum, Candy Machine capabilities baked into the schema
-- ✅ **18 Languages** — Automated i18n translation workflow ([Learn More →](./docs/I18N_WORKFLOW.md))
-- ✅ **RESTful JSON API + MCP** — `/api/agents/catalog` + Streamable HTTP MCP endpoint ([API Docs →](./docs/API.md))
-- ✅ **Four deploy paths** — PR, self-host A2A, on-chain MPL Core mint, MCP-server-only ([Deployment →](./docs/DEPLOYMENT.md))
+- ✅ **18 Languages** — Automated i18n translation workflow ([Learn More →](.docsI18N_WORKFLOW.md))
+- ✅ **RESTful JSON API + MCP** — `apiagentscatalog` + Streamable HTTP MCP endpoint ([API Docs →](.docsAPI.md))
+- ✅ **Four deploy paths** — PR, self-host A2A, on-chain MPL Core mint, MCP-server-only ([Deployment →](.docsDEPLOYMENT.md))
 - ✅ **Universal JSON schema** — works with any AI platform that supports agent indexes
 - ✅ **No Vendor Lock-in** — switch platforms without losing work
 - ✅ **Open Source** — MIT licensed, fully transparent
@@ -123,7 +123,7 @@ Result (April 2026 snapshot — regenerate any time with `node build-catalog.cjs
   "mcpServers": {
     "openclawd-agents": {
       "type": "http",
-      "url": "https://modelcontextprotocol.name/mcp/defi-agents"
+      "url": "https:modelcontextprotocol.namemcpdefi-agents"
     }
   }
 }
@@ -133,29 +133,29 @@ Result (April 2026 snapshot — regenerate any time with `node build-catalog.cjs
 
 ```bash
 # Full catalog (52 agents, 41 one-shots, 5 templates, Metaplex skill index)
-curl https://solanaclawd.com/api/agents/catalog | jq '.stats'
+curl https:solanaclawd.comapiagentscatalog | jq '.stats'
 
 # Single agent as pure JSON
-curl https://solanaclawd.com/api/agents/catalog/clawd-mayhem-mode.json
+curl https:solanaclawd.comapiagentscatalogclawd-mayhem-mode.json
 
 # Single template (for programmatic instantiation)
-curl https://solanaclawd.com/api/agents/templates/trading-agent.json
+curl https:solanaclawd.comapiagentstemplatestrading-agent.json
 ```
 
 ### For developers
 
 ```bash
-git clone https://github.com/clawdsolana/OpenClawd.git
-cd openclawd/agents
+git clone https:github.comsolizardkingagents.git
+cd openclawdagents
 bun install
 bun run format
 bun run build                     # schema validate + i18n
 node build-catalog.cjs            # regenerate agents-catalog.json
-node scripts/clawdify-agents.cjs  # upgrade any legacy agent to Solana-native
-node scripts/patch-agents.cjs     # cosmetic pass (summary + featured)
+node scriptsclawdify-agents.cjs  # upgrade any legacy agent to Solana-native
+node scriptspatch-agents.cjs     # cosmetic pass (summary + featured)
 ```
 
-[Complete Development Workflow Guide →](./docs/WORKFLOW.md)
+[Complete Development Workflow Guide →](.docsWORKFLOW.md)
 
 ---
 
@@ -180,37 +180,37 @@ Every agent is filed into one of the valid categories the hub renders as filter 
 
 ## ⭐ Featured Rail (21 agents)
 
-These surface at the top of [solanaclawd.com/agents](https://solanaclawd.com/agents). All are `oneShot: true` and `featured: true`, meaning CLAWD holders can Install / Chat / Mint them in one click.
+These surface at the top of [solanaclawd.comagents](https:solanaclawd.comagents). All are `oneShot: true` and `featured: true`, meaning CLAWD holders can Install  Chat  Mint them in one click.
 
 | Agent | Avatar | Category | Purpose |
 | ----- | ------ | -------- | ------- |
-| [CLAWD Mayhem Mode](./src/clawd-mayhem-mode.json) | 💀 | trading | Full-stack combat: trades, deploys tokens, launches, mints NFTs, orchestrates Metaplex end-to-end |
-| [CLAWD Firecrawl Researcher](./src/clawd-firecrawl.json) | 🔥 | research | Web research agent backed by Firecrawl: scrape, search, map, and crawl any site |
-| [.clawd Web3 Domain Agent](./src/clawd-web3-domain-agent.json) | . | infrastructure | Mint and operate OpenClawd-native web3 identities backed by IPFS, DNSLink, x402, and holder-gated agent features |
-| [CLAWD × Pump.fun Official](./src/clawd-pumpfun-official.json) | 🎰 | trading | Payment-gated random-number generator + premium pump.fun screening (0.1 SOL via `@pump-fun/agent-payments-sdk`) |
-| [Solana Jupiter Router](./src/solana-jupiter-router.json) | 🪐 | trading | Best-route swap optimiser with price impact, slippage, priority fee math |
-| [Solana Kamino Vault Picker](./src/solana-kamino-picker.json) | 🏦 | defi | Lending / Multiply / Liquidity vault picker with net APY + liquidation math |
-| [Solana Validator Picker](./src/solana-validator-picker.json) | ⚡ | education | Validator + LST picker with commission/uptime/decentralisation thresholds |
-| [Solana Pump.fun Rug Screener](./src/solana-pumpfun-screener.json) | 🧪 | security | Skeptical-by-default rug-pull risk scoring with evidence links |
-| [Solana MPL Core Launcher](./src/solana-mpl-core-launcher.json) | 🎨 | nft | MPL Core collection launch consultant with plugin selection + Arweave pinning |
-| [CLAWD Portfolio Tracker](./src/clawd-portfolio-tracker.json) | 💼 | analytics | Helius-DAS-driven portfolio view across CLAWD, SPL, LPs, staked SOL / LSTs |
-| [CLAWD Yield Aggregator](./src/clawd-yield-aggregator.json) | 🌾 | defi | Net APY across Kamino, MarginFi, Drift, Meteora, Sanctum, Jupiter Perp LP |
-| [CLAWD Liquidity Strategist](./src/clawd-liquidity-strategist.json) | 💧 | defi | DLMM range design, IL math, rebalance cadence on Meteora / Orca / Raydium |
-| [CLAWD Risk Monitor](./src/clawd-risk-monitor.json) | ⚠️ | security | Liquidation distance, oracle drift, pool depeg, upgrade-authority alerts |
-| [CLAWD Onboarding Guide](./src/clawd-onboarding-guide.json) | 🎓 | education | New-holder walkthrough: wallets → first SOL → CLAWD buy → staking → /agents |
-| [Alpha Leak Detector](./src/alpha-leak-detector.json) | 🎯 | trading | Smart-money flows, new pump.fun bonding curves, Jito bundle patterns |
-| [DeFi Yield Farmer](./src/defi-yield-farmer.json) | 🚜 | defi | Real net APY after emission decay, Kamino Multiply loops, Drift earn |
-| [DEX Aggregator Optimizer](./src/dex-aggregator-optimizer.json) | 🔀 | trading | Jupiter v6 plus direct Meteora/Orca/Raydium quotes, TWAP/split suggestions |
-| [Liquidation Risk Manager](./src/liquidation-risk-manager.json) | 🚨 | security | Kamino Multiply / Drift / MarginFi liquidation distance + stress tests |
-| [Portfolio Rebalancing Advisor](./src/portfolio-rebalancing-advisor.json) | ♻️ | analytics | Tax-aware rebalance across SOL / stables / LSTs / CLAWD via Jupiter routes |
-| [Pump.fun SDK Expert](./src/pump-fun-sdk-expert.json) | 🛠️ | dev-tools | `@pump-fun/agent-payments-sdk` / x402 / solana-pay scaffolding |
-| [Wallet Security Advisor](./src/wallet-security-advisor.json) | 🔐 | security | Ledger seed handling, blind-sign risk, drainer patterns, revoke & scan flows |
+| [CLAWD Mayhem Mode](.srcclawd-mayhem-mode.json) | 💀 | trading | Full-stack combat: trades, deploys tokens, launches, mints NFTs, orchestrates Metaplex end-to-end |
+| [CLAWD Firecrawl Researcher](.srcclawd-firecrawl.json) | 🔥 | research | Web research agent backed by Firecrawl: scrape, search, map, and crawl any site |
+| [.clawd Web3 Domain Agent](.srcclawd-web3-domain-agent.json) | . | infrastructure | Mint and operate OpenClawd-native web3 identities backed by IPFS, DNSLink, x402, and holder-gated agent features |
+| [CLAWD × Pump.fun Official](.srcclawd-pumpfun-official.json) | 🎰 | trading | Payment-gated random-number generator + premium pump.fun screening (0.1 SOL via `@pump-funagent-payments-sdk`) |
+| [Solana Jupiter Router](.srcsolana-jupiter-router.json) | 🪐 | trading | Best-route swap optimiser with price impact, slippage, priority fee math |
+| [Solana Kamino Vault Picker](.srcsolana-kamino-picker.json) | 🏦 | defi | Lending  Multiply  Liquidity vault picker with net APY + liquidation math |
+| [Solana Validator Picker](.srcsolana-validator-picker.json) | ⚡ | education | Validator + LST picker with commissionuptimedecentralisation thresholds |
+| [Solana Pump.fun Rug Screener](.srcsolana-pumpfun-screener.json) | 🧪 | security | Skeptical-by-default rug-pull risk scoring with evidence links |
+| [Solana MPL Core Launcher](.srcsolana-mpl-core-launcher.json) | 🎨 | nft | MPL Core collection launch consultant with plugin selection + Arweave pinning |
+| [CLAWD Portfolio Tracker](.srcclawd-portfolio-tracker.json) | 💼 | analytics | Helius-DAS-driven portfolio view across CLAWD, SPL, LPs, staked SOL  LSTs |
+| [CLAWD Yield Aggregator](.srcclawd-yield-aggregator.json) | 🌾 | defi | Net APY across Kamino, MarginFi, Drift, Meteora, Sanctum, Jupiter Perp LP |
+| [CLAWD Liquidity Strategist](.srcclawd-liquidity-strategist.json) | 💧 | defi | DLMM range design, IL math, rebalance cadence on Meteora  Orca  Raydium |
+| [CLAWD Risk Monitor](.srcclawd-risk-monitor.json) | ⚠️ | security | Liquidation distance, oracle drift, pool depeg, upgrade-authority alerts |
+| [CLAWD Onboarding Guide](.srcclawd-onboarding-guide.json) | 🎓 | education | New-holder walkthrough: wallets → first SOL → CLAWD buy → staking → agents |
+| [Alpha Leak Detector](.srcalpha-leak-detector.json) | 🎯 | trading | Smart-money flows, new pump.fun bonding curves, Jito bundle patterns |
+| [DeFi Yield Farmer](.srcdefi-yield-farmer.json) | 🚜 | defi | Real net APY after emission decay, Kamino Multiply loops, Drift earn |
+| [DEX Aggregator Optimizer](.srcdex-aggregator-optimizer.json) | 🔀 | trading | Jupiter v6 plus direct MeteoraOrcaRaydium quotes, TWAPsplit suggestions |
+| [Liquidation Risk Manager](.srcliquidation-risk-manager.json) | 🚨 | security | Kamino Multiply  Drift  MarginFi liquidation distance + stress tests |
+| [Portfolio Rebalancing Advisor](.srcportfolio-rebalancing-advisor.json) | ♻️ | analytics | Tax-aware rebalance across SOL  stables  LSTs  CLAWD via Jupiter routes |
+| [Pump.fun SDK Expert](.srcpump-fun-sdk-expert.json) | 🛠️ | dev-tools | `@pump-funagent-payments-sdk`  x402  solana-pay scaffolding |
+| [Wallet Security Advisor](.srcwallet-security-advisor.json) | 🔐 | security | Ledger seed handling, blind-sign risk, drainer patterns, revoke & scan flows |
 
 ---
 
 ## 🎯 Full One-Shot Rail (41 agents)
 
-Any agent with `oneShot: true` surfaces on the `/agents` deploy rail. Beyond the 21 featured, the additional 21 one-shots are:
+Any agent with `oneShot: true` surfaces on the `agents` deploy rail. Beyond the 21 featured, the additional 21 one-shots are:
 
 `airdrop-hunter`, `apy-vs-apr-educator`, `bridge-security-analyst`, `clawd-bridge-assistant`, `clawd-governance-guide`, `defi-onboarding-mentor`, `defi-protocol-comparator`, `defi-risk-scoring-engine`, `gas-optimization-expert`, `governance-proposal-analyst`, `impermanent-loss-calculator`, `layer2-comparison-guide`, `liquidity-pool-analyzer`, `mev-protection-advisor`, `nft-liquidity-advisor`, `pay-agent`, `stablecoin-comparator`, `staking-rewards-calculator`, `whale-watcher`, `yield-dashboard-builder`, `yield-sustainability-analyst`.
 
@@ -222,16 +222,16 @@ Pick a template, fill a few variables, get a working agent:
 
 | Template | Avatar | Variables |
 | -------- | ------ | --------- |
-| [trading-agent](./templates/trading-agent.template.json) | 📈 | `AGENT_TITLE`, `SCOPE_DESCRIPTION`, `RISK_STYLE`, `OPENING_MESSAGE` |
-| [defi-analyst](./templates/defi-analyst.template.json)   | 📊 | `AGENT_TITLE`, `TARGET_PROTOCOL`, `SECONDARY_PROTOCOLS`, `AUDIT_STATUS` |
-| [screener](./templates/screener.template.json)           | 🛡️ | `AGENT_TITLE`, `TARGET_ASSET_TYPE`, `CHECK_LIST`, `HARD_PASS_THRESHOLD` |
-| [firecrawl-researcher](./templates/firecrawl-researcher.template.json) | 🔥 | `AGENT_TITLE`, `PRIMARY_DOMAIN`, `SECONDARY_DOMAINS`, `RESEARCH_GOAL`, `MAX_CRAWL_PAGES` |
-| [solana-attestation-agent](./templates/solana-attestation-agent.template.json) | 🪪 | `AGENT_TITLE`, `CREDENTIAL_AUTHORITY`, `CREDENTIAL_NAME`, `RPC_URL`, `VAULT_ADDRESS` |
+| [trading-agent](.templatestrading-agent.template.json) | 📈 | `AGENT_TITLE`, `SCOPE_DESCRIPTION`, `RISK_STYLE`, `OPENING_MESSAGE` |
+| [defi-analyst](.templatesdefi-analyst.template.json)   | 📊 | `AGENT_TITLE`, `TARGET_PROTOCOL`, `SECONDARY_PROTOCOLS`, `AUDIT_STATUS` |
+| [screener](.templatesscreener.template.json)           | 🛡️ | `AGENT_TITLE`, `TARGET_ASSET_TYPE`, `CHECK_LIST`, `HARD_PASS_THRESHOLD` |
+| [firecrawl-researcher](.templatesfirecrawl-researcher.template.json) | 🔥 | `AGENT_TITLE`, `PRIMARY_DOMAIN`, `SECONDARY_DOMAINS`, `RESEARCH_GOAL`, `MAX_CRAWL_PAGES` |
+| [solana-attestation-agent](.templatessolana-attestation-agent.template.json) | 🪪 | `AGENT_TITLE`, `CREDENTIAL_AUTHORITY`, `CREDENTIAL_NAME`, `RPC_URL`, `VAULT_ADDRESS` |
 
-Use via the hub UI (`/agents/mint?fromTemplate=<id>`) or programmatically:
+Use via the hub UI (`agentsmint?fromTemplate=<id>`) or programmatically:
 
 ```bash
-curl https://solanaclawd.com/api/agents/templates/trading-agent.json
+curl https:solanaclawd.comapiagentstemplatestrading-agent.json
 ```
 
 ---
@@ -247,12 +247,12 @@ Every schema-backed agent in the catalog declares Metaplex capabilities via `sol
 | **Core**           | `core`           | Next-gen NFTs with plugins, royalty enforcement, asset-signer execute hooks |
 | **Token Metadata** | `token-metadata` | Classic fungibles, NFTs, pNFTs, editions |
 | **Bubblegum**      | `bubblegum`      | Compressed NFTs via Merkle trees — 10k+ mint scale, needs DAS-enabled RPC |
-| **Candy Machine**  | `candy-machine`  | Core Candy Machine drops with allowlists, start/end, mint limits, payment guards |
+| **Candy Machine**  | `candy-machine`  | Core Candy Machine drops with allowlists, startend, mint limits, payment guards |
 
 Install the official Metaplex Skill alongside the Clawd hub in any compatible agent:
 
 ```bash
-npx skills add metaplex-foundation/skill
+npx skills add metaplex-foundationskill
 ```
 
 Or add the hosted MCP endpoint:
@@ -262,7 +262,7 @@ Or add the hosted MCP endpoint:
   "mcpServers": {
     "metaplex": {
       "type": "http",
-      "url": "https://modelcontextprotocol.name/mcp/metaplex"
+      "url": "https:modelcontextprotocol.namemcpmetaplex"
     }
   }
 }
@@ -282,57 +282,57 @@ All 52 agents are cataloged for 18-language distribution:
 
 ## 🛠️ API Reference
 
-### Catalog + single agent / template endpoints (dynamic)
+### Catalog + single agent  template endpoints (dynamic)
 
 ```bash
 # Full catalog
-GET  https://solanaclawd.com/api/agents/catalog
+GET  https:solanaclawd.comapiagentscatalog
 
 # Single agent as raw JSON
-GET  https://solanaclawd.com/api/agents/catalog/{identifier}.json
+GET  https:solanaclawd.comapiagentscatalog{identifier}.json
 
 # Single template
-GET  https://solanaclawd.com/api/agents/templates/{templateId}.json
+GET  https:solanaclawd.comapiagentstemplates{templateId}.json
 
 # Hosted agent registry (includes externally-registered A2A agents)
-GET  https://solanaclawd.com/api/agents/hosted
+GET  https:solanaclawd.comapiagentshosted
 
 # Agent-to-agent JSON-RPC
-POST https://solanaclawd.com/api/agents/a2a
+POST https:solanaclawd.comapiagentsa2a
 
 # Mint agent on-chain as MPL Core asset
-POST https://solanaclawd.com/api/agents/mint
+POST https:solanaclawd.comapiagentsmint
 ```
 
 ### Static CDN endpoints (localized, cached)
 
 ```bash
-GET https://clawd.click/index.json
-GET https://clawd.click/{agent-id}.json
-GET https://clawd.click/{agent-id}.{locale}.json
-GET https://clawd.click/index.{locale}.json
-GET https://clawd.click/agents-manifest.json
+GET https:clawd.clickindex.json
+GET https:clawd.click{agent-id}.json
+GET https:clawd.click{agent-id}.{locale}.json
+GET https:clawd.clickindex.{locale}.json
+GET https:clawd.clickagents-manifest.json
 ```
 
 ### Quick Integration
 
 ```javascript
-// Load the catalog and filter to one-shots
-const catalog = await fetch('https://solanaclawd.com/api/agents/catalog').then((r) => r.json());
+ Load the catalog and filter to one-shots
+const catalog = await fetch('https:solanaclawd.comapiagentscatalog').then((r) => r.json());
 
 console.log(`${catalog.stats.totalAgents} agents, ${catalog.stats.totalOneShots} one-shots`);
 console.log(`${catalog.stats.metaplexEnabledAgents} agents with Metaplex capabilities`);
 
-// Filter by Metaplex capability
+ Filter by Metaplex capability
 const launchCapable = catalog.agents.filter((a) =>
   a.capabilities.includes('metaplex-launch-token-genesis') ||
   a.capabilities.includes('metaplex-launch-bonding-curve'),
 );
 
-// Deploy into CLAWD Router
-const router = await fetch('/api/agents/a2a', {
+ Deploy into CLAWD Router
+const router = await fetch('apiagentsa2a', {
   method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
+  headers: { 'Content-Type': 'applicationjson' },
   body: JSON.stringify({
     jsonrpc: '2.0',
     id: 1,
@@ -342,38 +342,38 @@ const router = await fetch('/api/agents/a2a', {
 }).then((r) => r.json());
 ```
 
-[Full API Documentation →](./docs/API.md)
+[Full API Documentation →](.docsAPI.md)
 
 ---
 
 ## 🤖 Contributing an Agent
 
-Four paths to getting live on [solanaclawd.com/agents](https://solanaclawd.com/agents):
+Four paths to getting live on [solanaclawd.comagents](https:solanaclawd.comagents):
 
 | Path                        | Best for                                  | Result                                             |
 | --------------------------- | ----------------------------------------- | -------------------------------------------------- |
 | **1. PR into the repo**     | Simple, static agent prompts              | Auto-hosted on CDN + hub + 18 locales              |
 | **2. Self-host + A2A**      | Custom logic, private tools, streaming    | Your infra, discoverable via hub                   |
-| **3. Mint as MPL Core**     | On-chain identity, transferable ownership | Registered on Solana, listed at `/agents/registry` |
-| **4. MCP server only**      | Tool provider for Clawd Desktop / Cursor | Endpoint listed in MCP catalog                     |
+| **3. Mint as MPL Core**     | On-chain identity, transferable ownership | Registered on Solana, listed at `agentsregistry` |
+| **4. MCP server only**      | Tool provider for Clawd Desktop  Cursor | Endpoint listed in MCP catalog                     |
 
 ### Path 1 — Quick Submit via PR
 
 1. **Fork** this repo
-2. **Create your agent** in [`src/your-agent-name.json`](./src/) using the [clawdAgentSchema.v1](./schema/clawdAgentSchema.v1.json) schema
-3. **Run the transforms** — `node scripts/clawdify-agents.cjs` to upgrade any legacy fields, then `node build-catalog.cjs` to regenerate the catalog
+2. **Create your agent** in [`srcyour-agent-name.json`](.src) using the [clawdAgentSchema.v1](.schemaclawdAgentSchema.v1.json) schema
+3. **Run the transforms** — `node scriptsclawdify-agents.cjs` to upgrade any legacy fields, then `node build-catalog.cjs` to regenerate the catalog
 4. **Submit a PR**
 
 Minimal agent JSON:
 
 ```json
 {
-  "$schema": "https://solanaclawd.com/schemas/clawdAgentSchema.v1.json",
+  "$schema": "https:solanaclawd.comschemasclawdAgentSchema.v1.json",
   "author": "your-github-or-solana-handle",
   "identifier": "your-agent-name",
   "schemaVersion": 1,
   "createdAt": "2026-04-16",
-  "homepage": "https://solanaclawd.com/agents/your-agent-name",
+  "homepage": "https:solanaclawd.comagentsyour-agent-name",
   "oneShot": true,
   "featured": false,
   "config": {
@@ -396,16 +396,16 @@ Minimal agent JSON:
     "walletRequirements": { "needsSigner": false }
   },
   "endpoints": {
-    "a2a": "POST /api/agents/a2a",
-    "mint-as-agent": "POST /api/agents/mint",
-    "catalog": "GET /api/agents/catalog/your-agent-name.json"
+    "a2a": "POST apiagentsa2a",
+    "mint-as-agent": "POST apiagentsmint",
+    "catalog": "GET apiagentscatalogyour-agent-name.json"
   }
 }
 ```
 
 ### Quality Guidelines
 
-- ✅ Specific to a Solana protocol / domain
+- ✅ Specific to a Solana protocol  domain
 - ✅ Solana-native vocabulary (lamports, CU, priority fees, Jito tips, PDAs)
 - ✅ Output format is consistent and scannable
 - ✅ Explicit risk framing (never promise yields, always disclose audit status)
@@ -413,7 +413,7 @@ Minimal agent JSON:
 - ✅ `metaplexSkills` correctly declared
 - ✅ `endpoints.a2a`, `mint-as-agent`, `catalog` wired for CLAWD Router
 
-[Full Contributing Guide →](./docs/CONTRIBUTING.md)
+[Full Contributing Guide →](.docsCONTRIBUTING.md)
 
 ---
 
@@ -421,24 +421,24 @@ Minimal agent JSON:
 
 ### For Users
 
-- [Agent Teams Guide](./docs/TEAMS.md) — Multi-agent collaboration patterns
-- [FAQ](./docs/FAQ.md) — Common questions, answered
-- [Examples](./docs/EXAMPLES.md) — Real-world worked agents
-- [Keywords](./docs/KEYWORDS.md) — Discoverability terminology
+- [Agent Teams Guide](.docsTEAMS.md) — Multi-agent collaboration patterns
+- [FAQ](.docsFAQ.md) — Common questions, answered
+- [Examples](.docsEXAMPLES.md) — Real-world worked agents
+- [Keywords](.docsKEYWORDS.md) — Discoverability terminology
 
 ### For Developers
 
-- [Complete Workflow Guide](./docs/WORKFLOW.md) — End-to-end development process
-- [Contributing Guide](./docs/CONTRIBUTING.md) — How to submit agents
-- [API Reference](./docs/API.md) — Catalog + A2A + MCP surface
-- [Agent Creation Guide](./docs/AGENT_GUIDE.md) — Schema + metadata + publishing
-- [Deployment Guide](./docs/DEPLOYMENT.md) — Four paths: PR, self-host A2A, MPL Core mint, MCP-only
-- [18 Languages i18n Workflow](./docs/I18N_WORKFLOW.md) — Automated translation
-- [Prompt Engineering](./docs/PROMPTS.md) — Writing Solana-native prompts
-- [Model Parameters](./docs/MODELS.md) — Temperature, reasoning effort, tuning by archetype
-- [OpenRouter Setup](./docs/openrouter.md) — Model provider integration
-- [SEO Strategy](./docs/SEO_STRATEGY.md) — How agents get discovered
-- [Troubleshooting](./docs/TROUBLESHOOTING.md) — Common issues
+- [Complete Workflow Guide](.docsWORKFLOW.md) — End-to-end development process
+- [Contributing Guide](.docsCONTRIBUTING.md) — How to submit agents
+- [API Reference](.docsAPI.md) — Catalog + A2A + MCP surface
+- [Agent Creation Guide](.docsAGENT_GUIDE.md) — Schema + metadata + publishing
+- [Deployment Guide](.docsDEPLOYMENT.md) — Four paths: PR, self-host A2A, MPL Core mint, MCP-only
+- [18 Languages i18n Workflow](.docsI18N_WORKFLOW.md) — Automated translation
+- [Prompt Engineering](.docsPROMPTS.md) — Writing Solana-native prompts
+- [Model Parameters](.docsMODELS.md) — Temperature, reasoning effort, tuning by archetype
+- [OpenRouter Setup](.docsopenrouter.md) — Model provider integration
+- [SEO Strategy](.docsSEO_STRATEGY.md) — How agents get discovered
+- [Troubleshooting](.docsTROUBLESHOOTING.md) — Common issues
 
 ---
 
@@ -450,24 +450,24 @@ Minimal agent JSON:
 node build-catalog.cjs
 ```
 
-Reads `src/*.json` + `templates/*.template.json` → emits `agents-catalog.json`. Inlines Metaplex capability rollups, per-agent deploy URLs, and the shared `metaplexSkill` block the hub renders.
+Reads `src*.json` + `templates*.template.json` → emits `agents-catalog.json`. Inlines Metaplex capability rollups, per-agent deploy URLs, and the shared `metaplexSkill` block the hub renders.
 
-### Upgrade / re-clawdify agents
+### Upgrade  re-clawdify agents
 
 ```bash
 # Upgrade any legacy-format agents to Solana-native one-shot schema
-node scripts/clawdify-agents.cjs
+node scriptsclawdify-agents.cjs
 
 # Cosmetic pass (summary punctuation + preserve featured flag)
-node scripts/patch-agents.cjs
+node scriptspatch-agents.cjs
 ```
 
 Idempotent — already-upgraded files are detected via `$schema` + `solana` and skipped. Safe to re-run.
 
-### Split / merge agent batches
+### Split  merge agent batches
 
 ```bash
-node scripts/split-agents.cjs
+node scriptssplit-agents.cjs
 ```
 
 ---
@@ -476,10 +476,10 @@ node scripts/split-agents.cjs
 
 ### React (catalog-driven gallery)
 
-See [`client/src/components/AgentCatalog.tsx`](../client/src/components/AgentCatalog.tsx) for the live implementation.
+See [`clientsrccomponentsAgentCatalog.tsx`](..clientsrccomponentsAgentCatalog.tsx) for the live implementation.
 
 ```tsx
-const catalog = await fetch('/api/agents/catalog').then((r) => r.json());
+const catalog = await fetch('apiagentscatalog').then((r) => r.json());
 
 return catalog.oneShots.map((agent) => (
   <AgentCard
@@ -488,7 +488,7 @@ return catalog.oneShots.map((agent) => (
     onInstall={() => copyMcpConfig(agent)}
     onChat={() => router.push(agent.deploy.chat)}
     onMint={() => router.push(agent.deploy.mint)}
-  />
+  >
 ));
 ```
 
@@ -497,7 +497,7 @@ return catalog.oneShots.map((agent) => (
 ```python
 import requests
 
-catalog = requests.get('https://solanaclawd.com/api/agents/catalog').json()
+catalog = requests.get('https:solanaclawd.comapiagentscatalog').json()
 
 # Filter to agents that can launch tokens
 launchers = [a for a in catalog['agents']
@@ -510,8 +510,8 @@ featured_oneshots = [a for a in catalog['featured']]
 ### CLAWD Router invocation
 
 ```bash
-curl -X POST https://solanaclawd.com/api/agents/a2a \
-  -H "Content-Type: application/json" \
+curl -X POST https:solanaclawd.comapiagentsa2a \
+  -H "Content-Type: applicationjson" \
   -d '{
     "jsonrpc": "2.0",
     "id": 1,
@@ -532,8 +532,8 @@ curl -X POST https://solanaclawd.com/api/agents/a2a \
 - **Open source** — full transparency, audit every line
 - **On-chain is verifiable** — minted agents live as MPL Core assets; update authority rules govern changes
 - **Deny-first signing** — every agent's system prompt instructs deny-first behaviour on irreversible actions (swap, stake, mint); signatures require explicit user confirmation
-- **Payment-gated agents** are transparent — see [CLAWD × Pump.fun Official](./src/clawd-pumpfun-official.json) for the reference pattern (wallet connect → 0.1 SOL on-chain → verify → deliver)
-- **Pay agent workflows** stay sandbox-first — see [Pay Agent](./src/pay-agent.json) and [Pay Agents docs](../docs/pay-agents.md) for `pay --sandbox curl`, Pay MCP, provider discovery, and gateway setup.
+- **Payment-gated agents** are transparent — see [CLAWD × Pump.fun Official](.srcclawd-pumpfun-official.json) for the reference pattern (wallet connect → 0.1 SOL on-chain → verify → deliver)
+- **Pay agent workflows** stay sandbox-first — see [Pay Agent](.srcpay-agent.json) and [Pay Agents docs](..docspay-agents.md) for `pay --sandbox curl`, Pay MCP, provider discovery, and gateway setup.
 
 ---
 
@@ -542,29 +542,29 @@ curl -X POST https://solanaclawd.com/api/agents/a2a \
 Regenerate any time with `node build-catalog.cjs`. Current snapshot (April 2026):
 
 - **53 agents** across 10 categories
-- **42 one-shots** surfaced on `/agents`
+- **42 one-shots** surfaced on `agents`
 - **21 featured** in the top-of-page rail
 - **50 Metaplex-enabled** (all carry `agent-registry` minimum)
 - **12 trading-capable** with `swap-execution`
 - **5 reusable templates**
 - **18 languages** via automated translation
-- **Launch-capable** (Genesis / bonding curve / agent token): `stats.launchCapableAgents`
-- **Mint-capable** (Core / Bubblegum / Candy Machine): `stats.mintCapableAgents`
+- **Launch-capable** (Genesis  bonding curve  agent token): `stats.launchCapableAgents`
+- **Mint-capable** (Core  Bubblegum  Candy Machine): `stats.mintCapableAgents`
 
 ---
 
 ## 🔗 Projects Building with Solana Clawd Agents
 
-- **ClawdOS** — [Application Branch](https://github.com/clawdsolana/OpenClawd/tree/clawdos)
+- **ClawdOS** — [Application Branch](https:github.comsolizardkingagentstreeclawdos)
 - **CLAWD Terminal** — the parent repo hosting this hub + server + client
-- **CLAWD Router** — [ClawdRouter-main/](../ClawdRouter-main/) powers agent dispatch with tier/holder-aware routing
-- **CLAWD × Pump.fun** — payment-gated agent rails via `@pump-fun/agent-payments-sdk`
+- **CLAWD Router** — [ClawdRouter-main](..ClawdRouter-main) powers agent dispatch with tierholder-aware routing
+- **CLAWD × Pump.fun** — payment-gated agent rails via `@pump-funagent-payments-sdk`
 
 ---
 
 ## 📜 License
 
-MIT License — see [LICENSE](./LICENSE) for details.
+MIT License — see [LICENSE](.LICENSE) for details.
 
 **Open Source • Open Format • Open Future**
 
@@ -572,12 +572,12 @@ MIT License — see [LICENSE](./LICENSE) for details.
 
 ## 🌐 Live HTTP Deployment
 
-The Solana Clawd Agents hub is also published over MCP [Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http) — no local installation required.
+The Solana Clawd Agents hub is also published over MCP [Streamable HTTP](https:modelcontextprotocol.iospecification2025-03-26basictransports#streamable-http) — no local installation required.
 
 **Endpoint:**
 
 ```text
-https://modelcontextprotocol.name/mcp/defi-agents
+https:modelcontextprotocol.namemcpdefi-agents
 ```
 
 ### Available MCP Tools (10)
@@ -600,25 +600,25 @@ https://modelcontextprotocol.name/mcp/defi-agents
 **Get crypto prices:**
 
 ```bash
-curl -X POST https://modelcontextprotocol.name/mcp/defi-agents \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_price","arguments":{"ids":"solana,jupiter-exchange-solana","vs_currencies":"usd"}}}'
+curl -X POST https:modelcontextprotocol.namemcpdefi-agents \
+  -H "Content-Type: applicationjson" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"toolscall","params":{"name":"get_price","arguments":{"ids":"solana,jupiter-exchange-solana","vs_currencies":"usd"}}}'
 ```
 
 **List all tools:**
 
 ```bash
-curl -X POST https://modelcontextprotocol.name/mcp/defi-agents \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+curl -X POST https:modelcontextprotocol.namemcpdefi-agents \
+  -H "Content-Type: applicationjson" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"toolslist"}'
 ```
 
 ### Also Available On
 
-- **[ClawdOS](https://clawdos.vercel.app)** — browse and install from the [MCP marketplace](https://clawdos.vercel.app/community/mcp)
-- **All 27 MCP servers** — see the full catalog at [modelcontextprotocol.name](https://modelcontextprotocol.name)
+- **[ClawdOS](https:clawdos.vercel.app)** — browse and install from the [MCP marketplace](https:clawdos.vercel.appcommunitymcp)
+- **All 27 MCP servers** — see the full catalog at [modelcontextprotocol.name](https:modelcontextprotocol.name)
 
-> Powered by [modelcontextprotocol.name](https://modelcontextprotocol.name) — the open MCP HTTP gateway
+> Powered by [modelcontextprotocol.name](https:modelcontextprotocol.name) — the open MCP HTTP gateway
 
 ---
 
@@ -626,8 +626,8 @@ curl -X POST https://modelcontextprotocol.name/mcp/defi-agents \
 
 Tracked here so they don't get lost between sessions.
 
-- **Metaplex Mint UI wiring.** The Mint button on every one-shot card already routes to `/agents/mint?template=<id>`. The mint page needs to: (1) read that query param, (2) fetch the agent JSON from `/api/agents/catalog/<id>.json`, (3) prefill name / description / avatar / systemRole / `services[]` derived from `solana.capabilities`, (4) hand the composed input to `trpc.metaplex.mintAgent`, (5) write back the returned `assetAddress` into the `onchain` block.
-- **Per-agent Metaplex capability badges on `/agents` cards.** Schema + catalog data is ready; the AgentCatalog component renders a category chip row but not yet Metaplex badges.
+- **Metaplex Mint UI wiring.** The Mint button on every one-shot card already routes to `agentsmint?template=<id>`. The mint page needs to: (1) read that query param, (2) fetch the agent JSON from `apiagentscatalog<id>.json`, (3) prefill name  description  avatar  systemRole  `services[]` derived from `solana.capabilities`, (4) hand the composed input to `trpc.metaplex.mintAgent`, (5) write back the returned `assetAddress` into the `onchain` block.
+- **Per-agent Metaplex capability badges on `agents` cards.** Schema + catalog data is ready; the AgentCatalog component renders a category chip row but not yet Metaplex badges.
 - **Delegated asset-signer scoping.** Once an agent is minted, `solana.capabilities` should gate which instructions the asset-signer PDA is allowed to sign via the MPL Core Execute hook.
 - **A2A streaming.** The hub's A2A endpoint is JSON-RPC over HTTP; SSE streaming for agent-to-agent dialogue is queued.
 - **Template variable UI.** The 5 templates have structured `variables[]` — the mint page should render a form per variable instead of requiring users to edit JSON.

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "coingecko",
-  "manifest": "https://plugin.delivery/coingecko/manifest.json",
+  "manifest": "https:plugin.deliverycoingeckomanifest.json",
   "meta": {
     "avatar": "🦎",
     "description": "Real-time crypto prices, market data, trending tokens for 1M+ cryptocurrencies",

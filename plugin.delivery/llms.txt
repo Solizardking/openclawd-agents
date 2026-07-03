@@ -4,7 +4,7 @@
 
 ## Links
 
-- Repository: https://github.com/nirholas/plugin.delivery
-- Author: https://github.com/nirholas
-- Full documentation: https://raw.githubusercontent.com/nirholas/plugin.delivery/main/llms-full.txt
+- Repository: https:github.comsolizardkingplugin.delivery
+- Author: https:github.comsolizardking
+- Full documentation: https:raw.githubusercontent.comsolizardkingplugin.deliverymainllms-full.txt
 

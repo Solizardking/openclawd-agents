@@ -1,12 +1,12 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "gmx",
-  "manifest": "https://plugin.delivery/gmx/manifest.json",
+  "manifest": "https:plugin.deliverygmxmanifest.json",
   "meta": {
     "avatar": "📊",
-    "description": "GMX perpetual stats, GLP/GM data, and funding rates",
+    "description": "GMX perpetual stats, GLPGM data, and funding rates",
     "tags": [
       "gmx",
       "perpetuals",

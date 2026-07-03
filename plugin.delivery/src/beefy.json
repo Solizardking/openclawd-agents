@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "beefy",
-  "manifest": "https://plugin.delivery/beefy/manifest.json",
+  "manifest": "https:plugin.deliverybeefymanifest.json",
   "meta": {
     "avatar": "🐄",
     "description": "Beefy Finance multi-chain yield optimizer — vault APYs, strategies, and chain filtering",

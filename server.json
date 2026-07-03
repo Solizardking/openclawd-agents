@@ -1,35 +1,35 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "biz.openclawd/agents",
-  "title": "OpenClawd Agents Registry",
+  "name": "io.github.solizardking/agents-registry",
+  "title": "Solizard Agents Registry",
   "description": "Solana-native financial AI agent registry with catalog JSON, ACP discovery, and Metaplex Agent Registry registration documents.",
   "license": "MIT",
   "authors": [
     {
-      "name": "OpenClawd",
-      "url": "https://openclawd.biz"
+      "name": "Solizard King",
+      "url": "https://github.com/solizardking"
     }
   ],
   "repository": {
-    "url": "https://github.com/clawdsolana/OpenClawd/tree/main/agents",
+    "url": "https://github.com/solizardking/agents",
     "source": "github"
   },
   "version": "1.42.0",
   "links": {
-    "homepage": "https://agents.openclawd.biz",
-    "bugs": "https://github.com/clawdsolana/OpenClawd/issues",
-    "npm": "https://www.npmjs.com/package/@openclawdsolana/agents-registry"
+    "homepage": "https://github.com/solizardking/agents",
+    "bugs": "https://github.com/solizardking/agents/issues",
+    "npm": "https://www.npmjs.com/package/@solizardking%2Fagents-registry"
   },
   "icons": [
     {
-      "url": "https://agents.openclawd.biz/nich.jpg",
+      "url": "https://github.com/solizardking.png",
       "type": "image/jpeg"
     }
   ],
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@openclawdsolana/agents-registry",
+      "identifier": "@solizardking/agents-registry",
       "version": "1.42.0",
       "runtimeHint": "npx",
       "transport": {
@@ -60,4 +60,3 @@
     }
   }
 }
-

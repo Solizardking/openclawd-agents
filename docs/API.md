@@ -4,13 +4,13 @@
 
 The **Solana Clawd Agents API** is a RESTful JSON + MCP + A2A surface providing access to production-ready AI agent definitions for Solana DeFi, trading, NFT, and on-chain workflows. All agents are auto-translated to 18 languages.
 
-This is the data layer behind the [/agents](https://solanaclawd.com/agents) hub — anything you see there (install buttons, agent cards, localized prompts, on-chain registration) is driven by these endpoints.
+This is the data layer behind the [agents](https:solanaclawd.comagents) hub — anything you see there (install buttons, agent cards, localized prompts, on-chain registration) is driven by these endpoints.
 
 ### Base URLs
 
-- Static JSON API (CDN): `https://clawd.click`
-- Hub + dynamic endpoints: `https://solanaclawd.com`
-- MCP Streamable HTTP: `https://modelcontextprotocol.name/mcp/defi-agents`
+- Static JSON API (CDN): `https:clawd.click`
+- Hub + dynamic endpoints: `https:solanaclawd.com`
+- MCP Streamable HTTP: `https:modelcontextprotocol.namemcpdefi-agents`
 
 ---
 
@@ -21,13 +21,13 @@ This is the data layer behind the [/agents](https://solanaclawd.com/agents) hub 
 Retrieve the complete index of all Solana Clawd agents in English.
 
 ```text
-GET /index.json
+GET index.json
 ```
 
 **Response**: Array of agent objects with full definitions.
 
 ```bash
-curl https://clawd.click/index.json | jq '.[] | {id: .identifier, name: .meta.title}'
+curl https:clawd.clickindex.json | jq '.[] | {id: .identifier, name: .meta.title}'
 ```
 
 ---
@@ -35,13 +35,13 @@ curl https://clawd.click/index.json | jq '.[] | {id: .identifier, name: .meta.ti
 ### 2. Get Agents in Specific Language
 
 ```text
-GET /index.{locale}.json
+GET index.{locale}.json
 ```
 
 **Supported locales**: `en-US`, `ar`, `bg-BG`, `zh-CN`, `zh-TW`, `de-DE`, `es-ES`, `fa-IR`, `fr-FR`, `it-IT`, `ja-JP`, `ko-KR`, `nl-NL`, `pl-PL`, `pt-BR`, `ru-RU`, `tr-TR`, `vi-VN`.
 
 ```bash
-curl https://clawd.click/index.zh-CN.json
+curl https:clawd.clickindex.zh-CN.json
 ```
 
 ---
@@ -49,11 +49,11 @@ curl https://clawd.click/index.zh-CN.json
 ### 3. Get Single Agent
 
 ```text
-GET /{agent-id}.json
+GET {agent-id}.json
 ```
 
 ```bash
-curl https://clawd.click/solana-portfolio-manager.json
+curl https:clawd.clicksolana-portfolio-manager.json
 ```
 
 ---
@@ -61,11 +61,11 @@ curl https://clawd.click/solana-portfolio-manager.json
 ### 4. Get Single Agent in Specific Language
 
 ```text
-GET /{agent-id}.{locale}.json
+GET {agent-id}.{locale}.json
 ```
 
 ```bash
-curl https://clawd.click/solana-portfolio-manager.fr-FR.json
+curl https:clawd.clicksolana-portfolio-manager.fr-FR.json
 ```
 
 ---
@@ -75,11 +75,11 @@ curl https://clawd.click/solana-portfolio-manager.fr-FR.json
 Structured metadata for AI crawlers, MCP clients, and indexers. Includes stats, categories, install URLs, and on-chain registration pointers.
 
 ```text
-GET /agents-manifest.json
+GET agents-manifest.json
 ```
 
 ```bash
-curl https://clawd.click/agents-manifest.json | jq '.stats'
+curl https:clawd.clickagents-manifest.json | jq '.stats'
 ```
 
 ---
@@ -89,7 +89,7 @@ curl https://clawd.click/agents-manifest.json | jq '.stats'
 List all agents registered at the hub, including externally-hosted agents discovered via A2A and agents minted as MPL Core assets on Solana.
 
 ```text
-GET https://solanaclawd.com/api/agents/hosted
+GET https:solanaclawd.comapiagentshosted
 ```
 
 Returns:
@@ -99,15 +99,15 @@ Returns:
   "agents": [
     {
       "identifier": "solana-portfolio-manager",
-      "homepage": "https://solanaclawd.com/agents/solana-portfolio-manager",
-      "a2a": "https://solanaclawd.com/api/agents/a2a",
+      "homepage": "https:solanaclawd.comagentssolana-portfolio-manager",
+      "a2a": "https:solanaclawd.comapiagentsa2a",
       "source": "repo",
       "onchainAddress": null
     },
     {
       "identifier": "external-pumpfun-sniper",
-      "homepage": "https://example.com/sniper",
-      "a2a": "https://example.com/a2a",
+      "homepage": "https:example.comsniper",
+      "a2a": "https:example.coma2a",
       "source": "external",
       "onchainAddress": "AgentAsSet1111..."
     }
@@ -122,16 +122,16 @@ Returns:
 Send a message to any hub agent. Supports JSON-RPC over HTTP.
 
 ```text
-POST https://solanaclawd.com/api/agents/a2a
+POST https:solanaclawd.comapiagentsa2a
 ```
 
 ```bash
-curl -X POST https://solanaclawd.com/api/agents/a2a \
-  -H "Content-Type: application/json" \
+curl -X POST https:solanaclawd.comapiagentsa2a \
+  -H "Content-Type: applicationjson" \
   -d '{
     "jsonrpc": "2.0",
     "id": 1,
-    "method": "message/send",
+    "method": "messagesend",
     "params": {
       "agent": "solana-portfolio-manager",
       "message": { "role": "user", "content": "Review pubkey 7xKX... and flag liquidation risks" }
@@ -146,11 +146,11 @@ curl -X POST https://solanaclawd.com/api/agents/a2a \
 Fetch the canonical metadata template for minting your agent as an on-chain MPL Core asset.
 
 ```text
-GET https://solanaclawd.com/api/agents/registration-template.json
-GET https://solanaclawd.com/api/agents/nft-metadata.json?identifier=<agent-id>
+GET https:solanaclawd.comapiagentsregistration-template.json
+GET https:solanaclawd.comapiagentsnft-metadata.json?identifier=<agent-id>
 ```
 
-Use at [/agents-mint](https://solanaclawd.com/agents-mint) — see [DEPLOYMENT.md](./DEPLOYMENT.md) for the full mint flow.
+Use at [agents-mint](https:solanaclawd.comagents-mint) — see [DEPLOYMENT.md](.DEPLOYMENT.md) for the full mint flow.
 
 ---
 
@@ -158,13 +158,13 @@ Use at [/agents-mint](https://solanaclawd.com/agents-mint) — see [DEPLOYMENT.m
 
 ```typescript
 interface Agent {
-  author: string;                 // GitHub handle or Solana pubkey
-  identifier: string;             // Unique ID, URL-safe
+  author: string;                  GitHub handle or Solana pubkey
+  identifier: string;              Unique ID, URL-safe
   meta: {
     title: string;
     description: string;
-    avatar: string;               // Single emoji
-    tags: string[];               // 3–8 Solana-focused keywords
+    avatar: string;                Single emoji
+    tags: string[];                3–8 Solana-focused keywords
     category:
       | "defi" | "trading" | "nft" | "analytics"
       | "security" | "dev-tools" | "education" | "governance";
@@ -177,14 +177,14 @@ interface Agent {
   };
   examples?: Array<{ role: "user" | "assistant"; content: string }>;
   homepage?: string;
-  createdAt: string;              // ISO date
+  createdAt: string;               ISO date
   knowledgeCount?: number;
   pluginCount?: number;
   tokenUsage?: number;
   summary?: string;
   onchain?: {
-    assetAddress?: string;        // MPL Core asset pubkey (if minted)
-    collection?: string;          // Optional collection address
+    assetAddress?: string;         MPL Core asset pubkey (if minted)
+    collection?: string;           Optional collection address
     updateAuthority?: string;
   };
 }
@@ -195,9 +195,9 @@ interface Agent {
 ## Response Format
 
 - **Encoding**: UTF-8
-- **Content-Type**: `application/json`
+- **Content-Type**: `applicationjson`
 - **Status Codes**: `200` success, `404` not found, `500` server error
-- **CORS**: Enabled for all origins on static endpoints; hub endpoints honor an allow-list (see [DEPLOYMENT.md](./DEPLOYMENT.md))
+- **CORS**: Enabled for all origins on static endpoints; hub endpoints honor an allow-list (see [DEPLOYMENT.md](.DEPLOYMENT.md))
 
 ---
 
@@ -209,31 +209,31 @@ interface Agent {
 import requests
 
 # List Solana DeFi agents
-agents = requests.get("https://clawd.click/index.json").json()
+agents = requests.get("https:clawd.clickindex.json").json()
 defi = [a for a in agents if a["meta"]["category"] == "defi"]
 print(f"Found {len(defi)} Solana DeFi agents")
 
 # Load a localized agent
-agent = requests.get("https://clawd.click/solana-portfolio-manager.es-ES.json").json()
+agent = requests.get("https:clawd.clicksolana-portfolio-manager.es-ES.json").json()
 ```
 
-### TypeScript / Node.js
+### TypeScript  Node.js
 
 ```typescript
-// Fetch all agents
-const agents = await fetch("https://clawd.click/index.json").then(r => r.json());
+ Fetch all agents
+const agents = await fetch("https:clawd.clickindex.json").then(r => r.json());
 
-// Filter by Solana-native tag
+ Filter by Solana-native tag
 const jupiterAgents = agents.filter(a => a.meta.tags.includes("jupiter"));
 
-// Send an A2A message
-const res = await fetch("https://solanaclawd.com/api/agents/a2a", {
+ Send an A2A message
+const res = await fetch("https:solanaclawd.comapiagentsa2a", {
   method: "POST",
-  headers: { "Content-Type": "application/json" },
+  headers: { "Content-Type": "applicationjson" },
   body: JSON.stringify({
     jsonrpc: "2.0",
     id: 1,
-    method: "message/send",
+    method: "messagesend",
     params: {
       agent: "solana-sentiment-analyzer",
       message: { role: "user", content: "What's the mood on $JUP today?" },
@@ -246,16 +246,16 @@ const res = await fetch("https://solanaclawd.com/api/agents/a2a", {
 
 ```bash
 # All agents
-curl https://clawd.click/index.json
+curl https:clawd.clickindex.json
 
 # Single agent in Chinese
-curl https://clawd.click/solana-portfolio-manager.zh-CN.json
+curl https:clawd.clicksolana-portfolio-manager.zh-CN.json
 
 # Count total agents
-curl https://clawd.click/index.json | jq 'length'
+curl https:clawd.clickindex.json | jq 'length'
 
 # Live registry (including externally-hosted)
-curl https://solanaclawd.com/api/agents/hosted | jq '.agents[].identifier'
+curl https:solanaclawd.comapiagentshosted | jq '.agents[].identifier'
 ```
 
 ---
@@ -268,7 +268,7 @@ import { useEffect, useState } from "react";
 export function AgentGallery({ category }: { category?: string }) {
   const [agents, setAgents] = useState<any[]>([]);
   useEffect(() => {
-    fetch("https://clawd.click/index.json")
+    fetch("https:clawd.clickindex.json")
       .then(r => r.json())
       .then(all => setAgents(category ? all.filter(a => a.meta.category === category) : all));
   }, [category]);
@@ -276,15 +276,15 @@ export function AgentGallery({ category }: { category?: string }) {
   return (
     <div className="grid grid-cols-3 gap-4">
       {agents.map(a => (
-        <a key={a.identifier} href={`https://solanaclawd.com/agents/${a.identifier}`}>
+        <a key={a.identifier} href={`https:solanaclawd.comagents${a.identifier}`}>
           <div className="p-4 rounded-xl border">
-            <div className="text-3xl">{a.meta.avatar}</div>
-            <h3>{a.meta.title}</h3>
-            <p className="text-sm opacity-70">{a.meta.description}</p>
-          </div>
-        </a>
+            <div className="text-3xl">{a.meta.avatar}<div>
+            <h3>{a.meta.title}<h3>
+            <p className="text-sm opacity-70">{a.meta.description}<p>
+          <div>
+        <a>
       ))}
-    </div>
+    <div>
   );
 }
 ```
@@ -300,7 +300,7 @@ Plug the hub into Clawd Desktop, Cursor, or ClawdOS via Streamable HTTP:
   "mcpServers": {
     "openclawd-agents": {
       "type": "http",
-      "url": "https://modelcontextprotocol.name/mcp/defi-agents"
+      "url": "https:modelcontextprotocol.namemcpdefi-agents"
     }
   }
 }
@@ -312,8 +312,8 @@ Exposed tools (subset): `get_price`, `get_market_overview`, `get_trending`, `get
 
 ## Rate Limits
 
-- **Static CDN** (`clawd.click`): No rate limit. Cached via GitHub Pages / Cloudflare.
-- **Dynamic hub** (`solanaclawd.com`): 60 req/min per IP on public endpoints; higher for authenticated clients.
+- **Static CDN** (`clawd.click`): No rate limit. Cached via GitHub Pages  Cloudflare.
+- **Dynamic hub** (`solanaclawd.com`): 60 reqmin per IP on public endpoints; higher for authenticated clients.
 
 Recommended caching header for consumers:
 
@@ -326,13 +326,13 @@ Cache-Control: public, max-age=3600
 ## CORS
 
 ```javascript
-// Works from any origin
-fetch("https://clawd.click/index.json")
+ Works from any origin
+fetch("https:clawd.clickindex.json")
   .then(r => r.json())
   .then(console.log);
 ```
 
-Hub endpoints (`/api/agents/*`) require `Origin` to be in the allow-list — add yours via PR to `vercel.json` or use the MCP endpoint as a proxy.
+Hub endpoints (`apiagents*`) require `Origin` to be in the allow-list — add yours via PR to `vercel.json` or use the MCP endpoint as a proxy.
 
 ---
 
@@ -341,7 +341,7 @@ Hub endpoints (`/api/agents/*`) require `Origin` to be in the allow-list — add
 ```javascript
 async function safeLoadAgent(identifier) {
   try {
-    const res = await fetch(`https://clawd.click/${identifier}.json`);
+    const res = await fetch(`https:clawd.click${identifier}.json`);
     if (!res.ok) throw new Error(`Agent not found: ${identifier}`);
     return await res.json();
   } catch (err) {
@@ -361,7 +361,7 @@ Jupiter routing, Kamino vaults, MarginFi lending, Drift perps, Meteora DLMM, Orc
 
 ### 📈 Trading & Memecoins
 
-Pump.fun screening, Raydium CPMM analysis, Phoenix orderbook, Birdeye flow tracking, Dexscreener alerts, MEV/sandwich detection.
+Pump.fun screening, Raydium CPMM analysis, Phoenix orderbook, Birdeye flow tracking, Dexscreener alerts, MEVsandwich detection.
 
 ### 🎨 NFT & MPL Core
 
@@ -369,7 +369,7 @@ Tensor and Magic Eden floor analysis, MPL Core asset minting, cNFT workflows, ro
 
 ### 🛠️ Dev & Security
 
-Anchor program auditing, IDL explainers, Squads multisig workflows, priority-fee estimators, transaction simulation (LiteSVM / Mollusk / Surfpool).
+Anchor program auditing, IDL explainers, Squads multisig workflows, priority-fee estimators, transaction simulation (LiteSVM  Mollusk  Surfpool).
 
 ### 📚 Research & Education
 
@@ -379,21 +379,21 @@ SVM internals, validator economics, stake delegation, Realms governance, SPL lau
 
 ## Changelog
 
-See [CHANGELOG.md](../CHANGELOG.md) for version history, new agents, and schema changes.
+See [CHANGELOG.md](..CHANGELOG.md) for version history, new agents, and schema changes.
 
 ---
 
 ## Support
 
-- **Repo**: <https://github.com/clawdsolana/OpenClawd>
-- **Issues**: <https://github.com/clawdsolana/OpenClawd/issues>
-- **Hub**: <https://solanaclawd.com/agents>
-- **Registry**: <https://solanaclawd.com/agents-registry>
-- **Mint**: <https://solanaclawd.com/agents-mint>
-- **Contributing**: see [CONTRIBUTING.md](./CONTRIBUTING.md)
+- **Repo**: <https:github.comsolizardkingagents>
+- **Issues**: <https:github.comsolizardkingagentsissues>
+- **Hub**: <https:solanaclawd.comagents>
+- **Registry**: <https:solanaclawd.comagents-registry>
+- **Mint**: <https:solanaclawd.comagents-mint>
+- **Contributing**: see [CONTRIBUTING.md](.CONTRIBUTING.md)
 
 ---
 
 ## License
 
-MIT — see [LICENSE](../LICENSE) for details. Free for commercial and personal use.
+MIT — see [LICENSE](..LICENSE) for details. Free for commercial and personal use.

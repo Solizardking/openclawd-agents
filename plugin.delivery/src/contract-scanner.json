@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "contract-scanner",
-  "manifest": "https://plugin.delivery/contract-scanner/manifest.json",
+  "manifest": "https:plugin.deliverycontract-scannermanifest.json",
   "meta": {
     "avatar": "🔒",
     "description": "Aggregates GoPlus, De.Fi, and custom security checks",

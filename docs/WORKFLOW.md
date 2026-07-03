@@ -11,7 +11,7 @@
 - [Architecture](#architecture)
 - [Full Workflow](#full-workflow)
 - [Local Development](#local-development)
-- [CI/CD Pipeline](#cicd-pipeline)
+- [CICD Pipeline](#cicd-pipeline)
 - [Domain Management](#domain-management)
 - [For Contributors](#for-contributors)
 - [For Fork Maintainers](#for-fork-maintainers)
@@ -37,10 +37,10 @@ This repository uses an automated workflow that takes agent definitions and:
 
 ```bash
 # 1. Create agent
-echo '{ ... }' > src/my-agent.json
+echo '{ ... }' > srcmy-agent.json
 
 # 2. Submit PR
-git add src/my-agent.json
+git add srcmy-agent.json
 git commit -m "feat: Add My Agent"
 git push
 
@@ -51,7 +51,7 @@ git push
 
 ```bash
 # Setup
-git clone https://github.com/yourusername/defi-agents
+git clone https:github.comyourusernamedefi-agents
 cd defi-agents
 bun install
 echo "OPENAI_API_KEY=sk-xxx" > .env
@@ -72,42 +72,42 @@ git push origin main
 ### Directory Structure
 
 ```
-defi-agents/
+defi-agents
 ├── CNAME                          # Your custom domain (optional)
 ├── .env                           # Local environment variables (gitignored)
 │   └── OPENAI_API_KEY=sk-xxx
 │
-├── src/                           # 📝 Agent source files (English only)
+├── src                           # 📝 Agent source files (English only)
 │   ├── agent-1.json
 │   ├── agent-2.json
 │   └── clawd-dashboard.json
 │
-├── locales/                       # 🌍 18-language translations (auto-generated)
-│   ├── agent-1/
+├── locales                       # 🌍 18-language translations (auto-generated)
+│   ├── agent-1
 │   │   ├── index.json             # en-US (default)
 │   │   ├── index.zh-CN.json       # Chinese
 │   │   ├── index.es-ES.json       # Spanish
 │   │   └── ... (18 total)
-│   └── agent-2/
+│   └── agent-2
 │       └── ... (18 files)
 │
-├── public/                        # 🚀 Build output (gitignored, generated)
+├── public                        # 🚀 Build output (gitignored, generated)
 │   ├── CNAME                      # Copied from root during build
 │   ├── index.json                 # Main agent index
 │   ├── index.zh-CN.json           # Localized indexes
 │   ├── agent-1.json               # Individual agents
 │   ├── agent-1.zh-CN.json         # Localized agents
-│   └── schema/
+│   └── schema
 │       └── clawdAgentSchema_v1.json
 │
-├── .github/workflows/
-│   └── release.yml                # CI/CD automation
+├── .githubworkflows
+│   └── release.yml                # CICD automation
 │
-└── scripts/
-    ├── commands/
+└── scripts
+    ├── commands
     │   ├── format.ts              # Translation engine
     │   └── build.ts               # Build engine
-    └── builders/
+    └── builders
         └── agent-builder.ts       # Includes CNAME copy logic
 ```
 
@@ -119,31 +119,31 @@ defi-agents/
 └─────────────────────────────────────────────────────────────┘
 
 1. CREATE AGENT
-   └─ Write src/agent-name.json (English only)
+   └─ Write srcagent-name.json (English only)
 
 2. TRANSLATE (bun run format)
    ├─ Validate JSON schema
    ├─ Generate missing fields (category, examples)
    ├─ Call OpenAI API (GPT-4)
    ├─ Translate to 18 languages
-   └─ Create locales/agent-name/*.json (18 files)
+   └─ Create localesagent-name*.json (18 files)
 
 3. BUILD (bun run build)
    ├─ Merge src + locales
    ├─ Generate public index files
-   ├─ Copy CNAME to public/ (if exists)
+   ├─ Copy CNAME to public (if exists)
    └─ Create CDN-ready distribution
 
 4. DEPLOY (automatic on push)
    ├─ GitHub Actions triggers
    ├─ Runs format → build
-   ├─ Deploys public/ to gh-pages branch
+   ├─ Deploys public to gh-pages branch
    └─ GitHub Pages serves at your domain
 
 ┌─────────────────────────────────────────────────────────────┐
 │                      LIVE WEBSITE                            │
 └─────────────────────────────────────────────────────────────┘
-   https://yourdomain.com/index.json
+   https:yourdomain.comindex.json
    └─ Agents available in 18 languages
 ```
 
@@ -153,11 +153,11 @@ defi-agents/
 
 ### Step 1: Create Agent Source
 
-Create a new agent in `src/`:
+Create a new agent in `src`:
 
 ```bash
 # Create agent file
-touch src/my-defi-agent.json
+touch srcmy-defi-agent.json
 ```
 
 ```json
@@ -179,7 +179,7 @@ touch src/my-defi-agent.json
       "content": "Yield farming is..."
     }
   ],
-  "homepage": "https://github.com/nirholas/AI-Agents-Library",
+  "homepage": "https:github.comsolizardkingagents",
   "identifier": "my-defi-agent",
   "meta": {
     "title": "My DeFi Agent",
@@ -206,14 +206,14 @@ bun run format
 
 - ✅ Validates JSON structure
 - ✅ Calls OpenAI GPT-4 for translation
-- ✅ Creates `locales/my-defi-agent/` with 18 files
+- ✅ Creates `localesmy-defi-agent` with 18 files
 - ✅ Takes \~2-5 minutes depending on agent complexity
 
 **Output:**
 
 ```
-locales/
-  my-defi-agent/
+locales
+  my-defi-agent
     ├── index.json        # en-US (default)
     ├── index.ar.json     # Arabic
     ├── index.zh-CN.json  # Simplified Chinese
@@ -228,16 +228,16 @@ bun run build
 
 **What happens:**
 
-- ✅ Merges `src/` + `locales/`
-- ✅ Generates `public/index.json` with all agents
+- ✅ Merges `src` + `locales`
+- ✅ Generates `publicindex.json` with all agents
 - ✅ Creates localized indexes (index.zh-CN.json, etc.)
-- ✅ Copies CNAME from root to public/ (if exists)
+- ✅ Copies CNAME from root to public (if exists)
 - ✅ Generates schema files
 
 **Output:**
 
 ```
-public/
+public
   ├── CNAME                    # Your custom domain
   ├── index.json               # Main index (en-US)
   ├── index.zh-CN.json         # Chinese index
@@ -252,19 +252,19 @@ public/
 # Serve locally to test
 npx serve public
 
-# Open http://localhost:3000/index.json
+# Open http:localhost:3000index.json
 ```
 
 ### Step 5: Commit and Push
 
 ```bash
 # Add source + translations
-git add src/ locales/
+git add src locales
 
-# Commit (do NOT add public/ - it's gitignored)
+# Commit (do NOT add public - it's gitignored)
 git commit -m "feat: Add My DeFi Agent"
 
-# Push to trigger CI/CD
+# Push to trigger CICD
 git push origin main
 ```
 
@@ -274,13 +274,13 @@ GitHub Actions automatically:
 
 1. ✅ Runs `bun run format` (translates)
 2. ✅ Runs `bun run build` (builds)
-3. ✅ Deploys `public/` to `gh-pages` branch
+3. ✅ Deploys `public` to `gh-pages` branch
 4. ✅ GitHub Pages serves your site
 
 **Live in \~5 minutes at:**
 
-- Default: `https://yourusername.github.io/defi-agents/index.json`
-- Custom: `https://yourdomain.com/index.json`
+- Default: `https:yourusername.github.iodefi-agentsindex.json`
+- Custom: `https:yourdomain.comindex.json`
 
 ---
 
@@ -290,7 +290,7 @@ GitHub Actions automatically:
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/yourusername/defi-agents
+git clone https:github.comyourusernamedefi-agents
 cd defi-agents
 
 # 2. Install dependencies
@@ -332,7 +332,7 @@ bun run awesome
 
 ```bash
 # 1. Create or edit agent
-vim src/my-agent.json
+vim srcmy-agent.json
 
 # 2. Translate
 bun run format
@@ -344,20 +344,20 @@ bun run build
 bun run test
 
 # 5. Commit
-git add src/ locales/
+git add src locales
 git commit -m "feat: Add my agent"
 
-# 6. Push (triggers CI/CD)
+# 6. Push (triggers CICD)
 git push origin main
 ```
 
 ---
 
-## CI/CD Pipeline
+## CICD Pipeline
 
 ### GitHub Actions Workflow
 
-**File:** `.github/workflows/release.yml`
+**File:** `.githubworkflowsrelease.yml`
 
 **Triggers:** Every push to `main` branch
 
@@ -371,7 +371,7 @@ git push origin main
 6. **Update README** - `bun run awesome`
 7. **Lint & Prettier** - Code formatting
 8. **Commit Changes** - Auto-commit translations
-9. **Deploy to GitHub Pages** - Deploy `public/` to `gh-pages` branch
+9. **Deploy to GitHub Pages** - Deploy `public` to `gh-pages` branch
 
 ### Required Secrets
 
@@ -387,32 +387,32 @@ The build step (`bun run build`) calls `agent-builder.ts` which:
 
 1. **Builds Schema**
    - Generates JSON schema from Zod definitions
-   - Writes to `schema/` and `public/schema/`
+   - Writes to `schema` and `publicschema`
 
 2. **Builds Agents** (for each of 18 languages)
-   - Reads `src/*.json` (English source)
-   - Reads `locales/agent-name/index.[locale].json`
+   - Reads `src*.json` (English source)
+   - Reads `localesagent-nameindex.[locale].json`
    - Merges source + translation
-   - Writes to `public/agent-name.[locale].json`
+   - Writes to `publicagent-name.[locale].json`
 
 3. **Generates Indexes** (for each of 18 languages)
    - Collects all agents
    - Extracts metadata
    - Calculates tag frequencies
-   - Writes to `public/index.[locale].json`
+   - Writes to `publicindex.[locale].json`
 
 4. **Copies CNAME**
    - Checks if `CNAME` exists in root
-   - Copies to `public/CNAME` (if exists)
+   - Copies to `publicCNAME` (if exists)
    - Ensures custom domain persists
 
-**Code Reference:** `scripts/builders/agent-builder.ts`
+**Code Reference:** `scriptsbuildersagent-builder.ts`
 
 ```typescript
 run = async () => {
-  this.buildSchema(); // Generate schema
-  await this.buildFullLocaleAgents(); // Build all languages
-  this.copyCNAME(); // Copy CNAME
+  this.buildSchema();  Generate schema
+  await this.buildFullLocaleAgents();  Build all languages
+  this.copyCNAME();  Copy CNAME
 };
 ```
 
@@ -432,7 +432,7 @@ git commit -m "Use default GitHub Pages domain"
 git push
 ```
 
-**Your site:** `https://username.github.io/defi-agents/`
+**Your site:** `https:username.github.iodefi-agents`
 
 ### Option 2: Use Custom Domain
 
@@ -452,15 +452,15 @@ git push
 # Settings → Pages → Enforce HTTPS (after DNS propagates)
 ```
 
-**Your site:** `https://yourdomain.com/`
+**Your site:** `https:yourdomain.com`
 
 ### CNAME Handling Details
 
 **Why it works:**
 
 1. CNAME file is stored in repository root
-2. Build process (`agent-builder.ts`) copies it to `public/CNAME`
-3. GitHub Actions deploys `public/` directory (including CNAME)
+2. Build process (`agent-builder.ts`) copies it to `publicCNAME`
+3. GitHub Actions deploys `public` directory (including CNAME)
 4. GitHub Pages reads `CNAME` and serves site at custom domain
 
 **For forks:**
@@ -470,7 +470,7 @@ git push
 - Build automatically copies their CNAME
 - Their domain works without any code changes
 
-**Implementation:** `scripts/builders/agent-builder.ts`
+**Implementation:** `scriptsbuildersagent-builder.ts`
 
 ```typescript
 copyCNAME = () => {
@@ -491,7 +491,7 @@ copyCNAME = () => {
 ### Submitting a New Agent
 
 1. **Fork the repository**
-2. **Create agent:** `src/your-agent.json`
+2. **Create agent:** `srcyour-agent.json`
 3. **Submit PR** (translation happens in CI)
 
 **You do NOT need to:**
@@ -509,7 +509,7 @@ copyCNAME = () => {
 
 ### PR Review Process
 
-1. Maintainer reviews `src/your-agent.json`
+1. Maintainer reviews `srcyour-agent.json`
 2. If approved, PR is merged to main
 3. CI runs format + build + deploy
 4. Agent appears at marketplace within 5 minutes
@@ -525,7 +525,7 @@ copyCNAME = () => {
 # Click "Fork" button
 
 # 2. Clone your fork
-git clone https://github.com/yourusername/defi-agents
+git clone https:github.comyourusernamedefi-agents
 cd defi-agents
 
 # 3. Set up custom domain (optional)
@@ -551,11 +551,11 @@ git push origin main
 
 ```bash
 # Add upstream remote
-git remote add upstream https://github.com/nirholas/defi-agents
+git remote add upstream https:github.comsolizardkingagents
 
 # Sync with upstream
 git fetch upstream
-git merge upstream/main
+git merge upstreammain
 
 # Rebuild with your agents
 bun run format
@@ -569,10 +569,10 @@ git push origin main
 
 ```bash
 # Create agent
-vim src/my-custom-agent.json
+vim srcmy-custom-agent.json
 
 # Commit and push (CI handles rest)
-git add src/my-custom-agent.json
+git add srcmy-custom-agent.json
 git commit -m "feat: Add my custom agent"
 git push origin main
 ```
@@ -586,7 +586,7 @@ git push origin main
 ```
 Developer → Create agent.json → Push to GitHub
                 ↓
-         GitHub Actions CI/CD
+         GitHub Actions CICD
                 ↓
     format (translate to 18 languages)
                 ↓
@@ -601,12 +601,12 @@ Developer → Create agent.json → Push to GitHub
 
 **Key Files:**
 
-- `src/*.json` - Source agents (English)
-- `locales/*/index.*.json` - Translations (18 languages)
-- `public/` - Build output (gitignored, generated)
+- `src*.json` - Source agents (English)
+- `locales*index.*.json` - Translations (18 languages)
+- `public` - Build output (gitignored, generated)
 - `CNAME` - Custom domain (optional)
-- `.github/workflows/release.yml` - CI/CD automation
-- `scripts/builders/agent-builder.ts` - Build logic
+- `.githubworkflowsrelease.yml` - CICD automation
+- `scriptsbuildersagent-builder.ts` - Build logic
 
 **Key Commands:**
 
@@ -619,16 +619,16 @@ Developer → Create agent.json → Push to GitHub
 
 ## Related Documentation
 
-- **[I18N Workflow](./I18N_WORKFLOW.md)** - Translation system details
-- **[Deployment Guide](./DEPLOYMENT.md)** - Domain setup, DNS config
-- **[Contributing](./CONTRIBUTING.md)** - Agent submission guidelines
-- **[Agent Guide](./AGENT_GUIDE.md)** - Writing effective agents
-- **[API Reference](./API.md)** - Using the agent index
-- **[Troubleshooting](./TROUBLESHOOTING.md)** - Common issues
+- **[I18N Workflow](.I18N_WORKFLOW.md)** - Translation system details
+- **[Deployment Guide](.DEPLOYMENT.md)** - Domain setup, DNS config
+- **[Contributing](.CONTRIBUTING.md)** - Agent submission guidelines
+- **[Agent Guide](.AGENT_GUIDE.md)** - Writing effective agents
+- **[API Reference](.API.md)** - Using the agent index
+- **[Troubleshooting](.TROUBLESHOOTING.md)** - Common issues
 
 ---
 
-**Questions?** Open an issue or check the [FAQ](./FAQ.md).
+**Questions?** Open an issue or check the [FAQ](.FAQ.md).
 
 ---
 
@@ -638,7 +638,7 @@ If GitHub Actions are disabled or you prefer Vercel's features (CORS control, an
 
 ### Quick Setup
 
-1. **Import to Vercel:** [vercel.com/new](https://vercel.com/new)
+1. **Import to Vercel:** [vercel.comnew](https:vercel.comnew)
 2. **Configure build:**
    - Build Command: `bun run build`
    - Output Directory: `public`
@@ -659,7 +659,7 @@ bun run format
 bun run build
 
 # Or use the convenience script
-./scripts/local-release.sh
+.scriptslocal-release.sh
 ```
 
 ### When to Use Vercel vs GitHub Pages
@@ -673,6 +673,6 @@ bun run build
 | Need analytics | Vercel |
 | Simple, free hosting | Either works |
 
-See [Deployment Guide](./DEPLOYMENT.md) for complete details.
+See [Deployment Guide](.DEPLOYMENT.md) for complete details.
 
 

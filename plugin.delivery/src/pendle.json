@@ -1,12 +1,12 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "pendle",
-  "manifest": "https://plugin.delivery/pendle/manifest.json",
+  "manifest": "https:plugin.deliverypendlemanifest.json",
   "meta": {
     "avatar": "⏳",
-    "description": "Pendle yield markets, PT/YT rates, and fixed yields",
+    "description": "Pendle yield markets, PTYT rates, and fixed yields",
     "tags": [
       "pendle",
       "yield",

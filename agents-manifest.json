@@ -1,10 +1,10 @@
 {
   "accessPatterns": {
-    "getAllAgents": "GET /index.json",
-    "getAgentsByLanguage": "GET /index.{locale}.json",
-    "getSingleAgent": "GET /{agent-id}.json",
-    "getSingleAgentLocalized": "GET /{agent-id}.{locale}.json",
-    "getManifest": "GET /agents-manifest.json"
+    "getAllAgents": "GET index.json",
+    "getAgentsByLanguage": "GET index.{locale}.json",
+    "getSingleAgent": "GET {agent-id}.json",
+    "getSingleAgentLocalized": "GET {agent-id}.{locale}.json",
+    "getManifest": "GET agents-manifest.json"
   },
   "agents": {
     "clawd": {
@@ -248,14 +248,14 @@
   "apiVersion": "1.0",
   "categories": ["trading", "defi", "portfolio", "security", "education"],
   "description": "Production-ready AI agent definitions API - 59 specialized agents for DeFi, portfolio management, trading, and Web3 workflows",
-  "documentation": "https://clawd.click/docs/API.md",
+  "documentation": "https:clawd.clickdocsAPI.md",
   "endpoints": {
-    "allAgentsEnglish": "https://clawd.click/index.json",
-    "allAgentsByLanguage": "https://clawd.click/index.{locale}.json",
-    "singleAgent": "https://clawd.click/{agent-id}.json",
-    "singleAgentByLanguage": "https://clawd.click/{agent-id}.{locale}.json",
-    "manifest": "https://clawd.click/agents-manifest.json",
-    "schema": "https://clawd.click/schema/clawdAgentSchema_v1.json"
+    "allAgentsEnglish": "https:clawd.clickindex.json",
+    "allAgentsByLanguage": "https:clawd.clickindex.{locale}.json",
+    "singleAgent": "https:clawd.click{agent-id}.json",
+    "singleAgentByLanguage": "https:clawd.click{agent-id}.{locale}.json",
+    "manifest": "https:clawd.clickagents-manifest.json",
+    "schema": "https:clawd.clickschemaclawdAgentSchema_v1.json"
   },
   "features": [
     "59 specialized AI agents",
@@ -269,12 +269,12 @@
     "Machine-readable indexes",
     "Automated i18n workflow"
   ],
-  "homepage": "https://github.com/nirholas/defi-agents",
+  "homepage": "https:github.comsolizardkingagents",
   "license": "MIT",
   "name": "DeFi Agents API",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nirholas/defi-agents.git"
+    "url": "https:github.comsolizardkingagents.git"
   },
   "schemaVersion": 1,
   "stats": {
@@ -306,10 +306,10 @@
   ],
   "updated": "2025-12-21",
   "usage": {
-    "curl": "curl https://clawd.click/index.json",
-    "python": "import requests; agents = requests.get('https://clawd.click/index.json').json()",
-    "javascript": "const agents = await fetch('https://clawd.click/index.json').then(r => r.json())",
-    "documentation": "https://github.com/nirholas/defi-agents/blob/main/docs/API.md"
+    "curl": "curl https:clawd.clickindex.json",
+    "python": "import requests; agents = requests.get('https:clawd.clickindex.json').json()",
+    "javascript": "const agents = await fetch('https:clawd.clickindex.json').then(r => r.json())",
+    "documentation": "https:github.comsolizardkingagentsblobmaindocsAPI.md"
   },
   "version": "1.0.0"
 }

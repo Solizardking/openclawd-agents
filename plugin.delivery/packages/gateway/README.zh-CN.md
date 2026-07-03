@@ -1,18 +1,18 @@
-<a name="readme-top"></a>
+<a name="readme-top"><a>
 
 <div align="center">
 
 
-<h1>SperaxOS 插件网关</h1>
+<h1>SperaxOS 插件网关<h1>
 
 SperaxOS Plugin Delivery 是一个为 SperaxOS 和 Sperax 提供 Chat 插件网关的后端服务。
 
 
-[English](./README.md) · **简体中文** ·
-</div>
+[English](.README.md) · **简体中文** ·
+<div>
 
 <details>
-<summary><kbd>目录</kbd></summary>
+<summary><kbd>目录<kbd><summary>
 
 #### TOC
 
@@ -29,32 +29,32 @@ SperaxOS Plugin Delivery 是一个为 SperaxOS 和 Sperax 提供 Chat 插件网�
 
 ####
 
-</details>
+<details>
 
 ## 👋 简介
 
-SperaxOS 插件网关是一个后端服务，为 SperaxOS 插件提供网关。我们使用 [vercel](https://vercel.com/) 来部署此服务。主要 API `POST /api/v1/runner` 部署为[Edge Function](https://vercel.com/docs/functions/edge-functions)。
+SperaxOS 插件网关是一个后端服务，为 SperaxOS 插件提供网关。我们使用 [vercel](https:vercel.com) 来部署此服务。主要 API `POST apiv1runner` 部署为[Edge Function](https:vercel.comdocsfunctionsedge-functions)。
 
-网关服务从 [SperaxOS 插件](https://github.com/nirholas/plugin.delivery) 获取 Sperax 插件索引，如果您想将您的插件添加到索引中，请在 SperaxOS 插件仓库中[提交 PR](https://github.com/nirholas/plugin.delivery/pulls)。
+网关服务从 [SperaxOS 插件](https:github.comsolizardkingplugin.delivery) 获取 Sperax 插件索引，如果您想将您的插件添加到索引中，请在 SperaxOS 插件仓库中[提交 PR](https:github.comsolizardkingplugin.deliverypulls)。
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 
 ### 基本 URL
 
 | 环境   | URL                                            |
 | ------ | ---------------------------------------------- |
-| `PROD` | <https://plugin.delivery>     |
-| `DEV`  | <https://plugin.delivery> |
+| `PROD` | <https:plugin.delivery>     |
+| `DEV`  | <https:plugin.delivery> |
 
 ### POST 插件网关
 
 > **Note**\
-> **POST** `/api/v1/runner`\
+> **POST** `apiv1runner`\
 > 与 SperaxOS 插件进行通信的接口。此接口描述了如何使用 SperaxOS 插件网关 API 发送请求和获取响应。
 
 #### Body Request Parameters 请求体参数
@@ -137,13 +137,13 @@ SperaxOS 插件网关是一个后端服务，为 SperaxOS 插件提供网关。�
 ]
 ```
 
-更多信息请参见[API 文档](https://apifox.com/apidoc/shared-c574e77f-4230-4727-9c05-c5c9988eed06)。
+更多信息请参见[API 文档](https:apifox.comapidocshared-c574e77f-4230-4727-9c05-c5c9988eed06)。
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 🛳 自托管
 
@@ -153,7 +153,7 @@ SperaxOS 插件网关是一个后端服务，为 SperaxOS 插件提供网关。�
 
 点击下方按钮来部署您的私有插件网关。
 
-[![使用 Vercel 部署](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fplugin.delivery&project-name=chat-plugins-gateway&repository-name=chat-plugins-gateway)
+[![使用 Vercel 部署](https:vercel.combutton)](https:vercel.comnewclone?repository-url=https%3A%2F%2Fgithub.com%2Fsolizardking%2Fplugin.delivery&project-name=chat-plugins-gateway&repository-name=chat-plugins-gateway)
 
 如果您想进行一些自定义设置，可以在部署时添加环境变量（Environment Variable）：
 
@@ -163,22 +163,22 @@ SperaxOS 插件网关是一个后端服务，为 SperaxOS 插件提供网关。�
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 📦 插件生态
 
-插件提供了扩展 SperaxOS Function Calling 能力的方法。可以用于引入新的 Function Calling，甚至是新的消息结果渲染方式。如果你对插件开发感兴趣，请在 Wiki 中查阅我们的 [📘 插件开发指引](https://github.com/nirholas/SperaxOS/wiki/Plugin-Development.zh-CN) 。
+插件提供了扩展 SperaxOS Function Calling 能力的方法。可以用于引入新的 Function Calling，甚至是新的消息结果渲染方式。如果你对插件开发感兴趣，请在 Wiki 中查阅我们的 [📘 插件开发指引](https:github.comsolizardkingSperaxOSwikiPlugin-Development.zh-CN) 。
 
 - [sperax-plugins][sperax-plugins]：这是 SperaxOS 的插件索引。它从该仓库的 index.json 中获取插件列表并显示给用户。
 - [chat-plugin-template][chat-plugin-template]: Chat Plugin 插件开发模版，你可以通过项目模版快速新建插件项目。
-- [@sperax/plugin-sdk][chat-plugin-sdk]：SperaxOS 插件 SDK 可帮助您创建出色的 SperaxOS 插件。
-- [@sperax/chat-plugins-gateway][chat-plugins-gateway]：SperaxOS 插件网关是一个后端服务，作为 SperaxOS 插件的网关。我们使用 Vercel 部署此服务。主要的 API POST /api/v1/runner 被部署为 Edge Function。
+- [@speraxplugin-sdk][chat-plugin-sdk]：SperaxOS 插件 SDK 可帮助您创建出色的 SperaxOS 插件。
+- [@speraxchat-plugins-gateway][chat-plugins-gateway]：SperaxOS 插件网关是一个后端服务，作为 SperaxOS 插件的网关。我们使用 Vercel 部署此服务。主要的 API POST apiv1runner 被部署为 Edge Function。
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## ⌨️ Local Development
 
@@ -190,7 +190,7 @@ SperaxOS 插件网关是一个后端服务，为 SperaxOS 插件提供网关。�
 
 
 ```bash
-$ git clone https://github.com/nirholas/plugin.delivery.git
+$ git clone https:github.comsolizardkingplugin.delivery.git
 $ cd chat-plugins-gateway
 $ bun install
 $ bun dev
@@ -200,31 +200,31 @@ $ bun dev
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 🔗 Links
 
-- **[🤖 SperaxOS](https://github.com/nirholas/SperaxOS)** - An open-source, extensible (Function Calling), high-performance chatbot framework. It supports one-click free deployment of your private ChatGPT/LLM web application.
-- **[Plugin Delivery](https://github.com/nirholas/plugin.delivery)** - This is the plugin index for SperaxOS. It accesses index.json from this repository to display a list of available plugins for Function Calling to the user.
+- **[🤖 SperaxOS](https:github.comsolizardkingSperaxOS)** - An open-source, extensible (Function Calling), high-performance chatbot framework. It supports one-click free deployment of your private ChatGPTLLM web application.
+- **[Plugin Delivery](https:github.comsolizardkingplugin.delivery)** - This is the plugin index for SperaxOS. It accesses index.json from this repository to display a list of available plugins for Function Calling to the user.
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ---
 
 #### 📝 License
 
-Copyright © 2026 [Plugin Delivery][profile-link]. <br />
-This project is [MIT](./LICENSE) licensed.
+Copyright © 2026 [Plugin Delivery][profile-link]. <br >
+This project is [MIT](.LICENSE) licensed.
 
 ---

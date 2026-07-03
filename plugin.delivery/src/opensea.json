@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "opensea",
-  "manifest": "https://plugin.delivery/opensea/manifest.json",
+  "manifest": "https:plugin.deliveryopenseamanifest.json",
   "meta": {
     "avatar": "🌊",
     "description": "NFT collection data, floor prices, and listings",

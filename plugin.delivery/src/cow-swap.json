@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "cow-swap",
-  "manifest": "https://plugin.delivery/cow-swap/manifest.json",
+  "manifest": "https:plugin.deliverycow-swapmanifest.json",
   "meta": {
     "avatar": "🐮",
     "description": "MEV-protected trades via batch auctions",

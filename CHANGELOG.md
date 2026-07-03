@@ -2,8 +2,8 @@
 
 All notable changes to the DeFi Agents API are documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https:keepachangelog.comen1.0.0),
+and this project adheres to [Semantic Versioning](https:semver.orgspecv2.0.0.html).
 
 ---
 
@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Maintains conversation context across all features
   - Perfect for 80%+ of users - install once, access everything
   - Recommended as primary CLAWD agent for most use cases
-  - **Note:** Currently supports read-only portfolio features; automated trading/bots planned for future ClawdOS releases
+  - **Note:** Currently supports read-only portfolio features; automated tradingbots planned for future ClawdOS releases
 
 ### Changed
 
@@ -55,7 +55,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 #### Documentation
 
-- Comprehensive API documentation ([docs/API.md](docs/API.md))
+- Comprehensive API documentation ([docsAPI.md](docsAPI.md))
 - Agent manifest for machine-readable indexing ([agents-manifest.json](agents-manifest.json))
 - robots.txt for SEO and AI crawler access
 - Expanded README with 57 total agents
@@ -74,7 +74,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Agent schema validation
 - Translation quality checks
 - Build optimization
-- GitHub Actions CI/CD automation
+- GitHub Actions CICD automation
 
 ### Changed
 
@@ -228,9 +228,9 @@ No vulnerabilities have been reported in the JSON API format. All agent definiti
 
 For questions, issues, or feedback:
 
-- **GitHub Issues**: <https://github.com/nirholas/defi-agents/issues>
-- **Documentation**: [docs/API.md](docs/API.md)
-- **Contributing**: [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)
+- **GitHub Issues**: <https:github.comsolizardkingagentsissues>
+- **Documentation**: [docsAPI.md](docsAPI.md)
+- **Contributing**: [docsCONTRIBUTING.md](docsCONTRIBUTING.md)
 
 ---
 

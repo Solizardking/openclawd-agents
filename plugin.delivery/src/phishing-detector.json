@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "phishing-detector",
-  "manifest": "https://plugin.delivery/phishing-detector/manifest.json",
+  "manifest": "https:plugin.deliveryphishing-detectormanifest.json",
   "meta": {
     "avatar": "🎣",
     "description": "Detect phishing URLs, typosquatting domains, and malicious smart contracts targeting DeFi users",

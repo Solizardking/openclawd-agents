@@ -1,34 +1,33 @@
 {
-  "name": "@openclawdsolana/agents-registry",
+  "name": "@solizardking/agents-registry",
   "version": "1.42.0",
-  "description": "OpenClawd Solana-native financial AI agent registry, catalog API, ACP discovery document, and Metaplex Agent Registry registration documents.",
-  "homepage": "https://agents.openclawd.biz",
+  "description": "Solizard-maintained Solana-native financial AI agent registry, catalog API, ACP discovery document, and Metaplex Agent Registry registration documents.",
+  "homepage": "https://github.com/solizardking/agents",
   "repository": {
     "type": "git",
-    "url": "https://github.com/x402agent/openclawd-agents.git"
+    "url": "https://github.com/solizardking/agents.git"
   },
   "license": "MIT",
-  "author": "OpenClawd",
+  "author": "Solizard King <solizardking@users.noreply.github.com>",
   "type": "module",
   "main": "public/index.json",
   "files": [
-    "public"
+    "agents-catalog.json",
+    "public",
+    "schema",
+    "src",
+    "templates",
+    "server.json",
+    "robots.txt",
+    "humans.txt"
   ],
   "scripts": {
-    "awesome": "bun scripts/commands/build.ts && bun scripts/commands/update-awesome.ts",
-    "build": "bun scripts/commands/build.ts && node build-catalog.cjs",
-    "format": "bun scripts/commands/format.ts",
-    "i18n:clean": "bun scripts/commands/validate-language.ts --delete",
-    "i18n:fix": "bun scripts/commands/validate-language.ts --fix",
-    "i18n:validate": "bun scripts/commands/validate-language.ts",
-    "lint": "eslint \"scripts/**/*.ts\" --fix",
-    "lint:i18n": "bun scripts/commands/validate-language.ts",
+    "build": "node build-catalog.cjs",
     "lint:md": "remark . --quiet --output",
+    "prepack": "npm run build",
     "prettier": "prettier -c --write \"**/*.{json,ts,md}\"",
     "release": "semantic-release",
-    "submit": "bun scripts/commands/auto-submit.ts",
-    "test": "bun scripts/commands/test.ts",
-    "test:locale": "bun scripts/commands/test-locale.ts",
+    "test": "node build-catalog.cjs",
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {

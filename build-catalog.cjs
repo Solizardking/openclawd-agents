@@ -18,7 +18,7 @@ const PUBLIC_CATALOG_DIR = path.join(PUBLIC_API_DIR, "catalog");
 const PUBLIC_TEMPLATES_DIR = path.join(PUBLIC_API_DIR, "templates");
 const PUBLIC_REGISTRY_DIR = path.join(PUBLIC_API_DIR, "registry");
 const WELL_KNOWN_DIR = path.join(PUBLIC_DIR, ".well-known");
-const HOST = "https://agents.openclawd.biz";
+const HOST = "https://solanaclawd.com";
 const CLAWD_MINT = "8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump";
 
 const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -233,7 +233,7 @@ function build() {
 function buildRegistrationDocs(agents, generatedAt) {
   return agents.map((agent) => {
     const encodedId = encodeURIComponent(agent.identifier);
-    const registrationId = `openclawd:${agent.identifier}`;
+    const registrationId = `solizard:${agent.identifier}`;
 
     return {
       schemaVersion: "erc-8004-agent-registration-v1",
@@ -248,8 +248,8 @@ function buildRegistrationDocs(agents, generatedAt) {
       tags: agent.tags,
       categories: [agent.category],
       owner: {
-        organization: "OpenClawd",
-        website: "https://openclawd.biz",
+        organization: "Solizard King",
+        website: "https://github.com/solizardking",
         token: {
           symbol: "CLAWD",
           chain: "solana",
@@ -300,7 +300,7 @@ function buildRegistrationDocs(agents, generatedAt) {
           "delegate execution only after operator review",
         ],
       },
-      openclawd: {
+      solizard: {
         identifier: agent.identifier,
         capabilities: agent.capabilities,
         payment: agent.payment,
@@ -312,7 +312,7 @@ function buildRegistrationDocs(agents, generatedAt) {
 
 function buildAcpRegistry(agents, templates, catalog, registrationDocs) {
   return {
-    schemaVersion: "openclawd.acp.registry.v1",
+    schemaVersion: "solizard.acp.registry.v1",
     protocol: "Agent Commerce Protocol",
     generatedAt: catalog.generatedAt,
     host: HOST,
@@ -335,7 +335,7 @@ function buildAcpRegistry(agents, templates, catalog, registrationDocs) {
     stats: catalog.stats,
     agents: agents.map((agent) => {
       const encodedId = encodeURIComponent(agent.identifier);
-      const registration = registrationDocs.find((doc) => doc.openclawd.identifier === agent.identifier);
+      const registration = registrationDocs.find((doc) => doc.solizard.identifier === agent.identifier);
       return {
         id: agent.identifier,
         title: agent.title,
@@ -363,7 +363,7 @@ function buildAcpRegistry(agents, templates, catalog, registrationDocs) {
 
 function writeStaticApi(catalog, agents, templates, registrationDocs, acpRegistry) {
   writeJson(path.join(PUBLIC_API_DIR, "index.json"), {
-    name: "OpenClawd Agents API",
+    name: "Solizard Agents API",
     version: catalog.apiVersion,
     generatedAt: catalog.generatedAt,
     endpoints: {
@@ -389,13 +389,13 @@ function writeStaticApi(catalog, agents, templates, registrationDocs, acpRegistr
   }
 
   writeJson(path.join(PUBLIC_REGISTRY_DIR, "index.json"), {
-    schemaVersion: "openclawd.metaplex.registry.index.v1",
+    schemaVersion: "solizard.metaplex.registry.index.v1",
     generatedAt: catalog.generatedAt,
     registry: "metaplex-agent-registry",
     host: HOST,
     count: registrationDocs.length,
     agents: registrationDocs.map((doc) => ({
-      id: doc.openclawd.identifier,
+      id: doc.solizard.identifier,
       name: doc.name,
       registrationUri: doc.registrations[0].registrationUri,
       agentRegistry: doc.registrations[0].agentRegistry,
@@ -404,7 +404,7 @@ function writeStaticApi(catalog, agents, templates, registrationDocs, acpRegistr
   });
 
   for (const doc of registrationDocs) {
-    writeJson(path.join(PUBLIC_REGISTRY_DIR, `${doc.openclawd.identifier}.json`), doc);
+    writeJson(path.join(PUBLIC_REGISTRY_DIR, `${doc.solizard.identifier}.json`), doc);
   }
 
   for (const template of templates) {

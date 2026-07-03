@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "messari",
-  "manifest": "https://plugin.delivery/messari/manifest.json",
+  "manifest": "https:plugin.deliverymessarimanifest.json",
   "meta": {
     "avatar": "📑",
     "description": "Crypto research, asset profiles, and metrics",

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "address-labels",
-  "manifest": "https://plugin.delivery/address-labels/manifest.json",
+  "manifest": "https:plugin.deliveryaddress-labelsmanifest.json",
   "meta": {
     "avatar": "🏷️",
     "description": "Identify wallet owners using Arkham and other sources",

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "bitcoin-stats",
-  "manifest": "https://plugin.delivery/bitcoin-stats/manifest.json",
+  "manifest": "https:plugin.deliverybitcoin-statsmanifest.json",
   "meta": {
     "avatar": "₿",
     "description": "Bitcoin network stats, mempool, and fee estimates",

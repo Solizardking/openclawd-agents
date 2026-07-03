@@ -3,7 +3,7 @@
 > **Version:** 2.0.0  
 > **Last Updated:** December 27, 2025  
 > **Domain:** `plugin.delivery`  
-> **Repository:** `nirholas/plugins`
+> **Repository:** `solizardkingplugin.delivery`
 
 This comprehensive guide covers everything you need to know about developing, deploying, and maintaining plugins for SperaxOS.
 
@@ -36,7 +36,7 @@ Build and deploy your first plugin in 10 minutes.
 
 - Node.js 18+
 - Package manager: `pnpm`, `npm`, `yarn`, or `bun`
-- Basic knowledge of TypeScript/JavaScript
+- Basic knowledge of TypeScriptJavaScript
 
 ### Option 1: Use a Template
 
@@ -44,7 +44,7 @@ The fastest way to start:
 
 ```bash
 # Copy the OpenAPI template
-cp -r templates/openapi my-plugin
+cp -r templatesopenapi my-plugin
 cd my-plugin
 
 # Install dependencies
@@ -54,7 +54,7 @@ pnpm install
 pnpm dev
 ```
 
-Server runs at `http://localhost:3400`
+Server runs at `http:localhost:3400`
 
 ### Option 2: Build from Scratch
 
@@ -63,19 +63,19 @@ Initialize your project:
 ```bash
 mkdir my-plugin && cd my-plugin
 pnpm init
-pnpm add @sperax/plugin-sdk @sperax/chat-plugins-gateway
-pnpm add -D typescript @types/node
+pnpm add @speraxplugin-sdk @speraxchat-plugins-gateway
+pnpm add -D typescript @typesnode
 ```
 
-Create `public/manifest.json`:
+Create `publicmanifest.json`:
 
 ```json
 {
-  "$schema": "https://unpkg.com/@sperax/plugin-sdk/schema.json",
+  "$schema": "https:unpkg.com@speraxplugin-sdkschema.json",
   "identifier": "my-plugin",
   "api": [
     {
-      "url": "http://localhost:3000/api/hello",
+      "url": "http:localhost:3000apihello",
       "name": "sayHello",
       "description": "Say hello to someone",
       "parameters": {
@@ -90,7 +90,7 @@ Create `public/manifest.json`:
       }
     }
   ],
-  "gateway": "http://localhost:3000/api/gateway",
+  "gateway": "http:localhost:3000apigateway",
   "meta": {
     "avatar": "👋",
     "title": "Hello Plugin",
@@ -99,10 +99,10 @@ Create `public/manifest.json`:
 }
 ```
 
-Create `api/hello.ts`:
+Create `apihello.ts`:
 
 ```typescript
-import { PluginErrorType, createErrorResponse } from '@sperax/plugin-sdk';
+import { PluginErrorType, createErrorResponse } from '@speraxplugin-sdk';
 
 export const config = { runtime: 'edge' };
 
@@ -120,7 +120,7 @@ export default async (req: Request) => {
     const greeting = `Hello, ${name}! Welcome to my plugin.`;
 
     return new Response(JSON.stringify({ greeting }), {
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'applicationjson' },
     });
   } catch (error) {
     return createErrorResponse(PluginErrorType.PluginServerError, {
@@ -130,10 +130,10 @@ export default async (req: Request) => {
 };
 ```
 
-Create `api/gateway.ts`:
+Create `apigateway.ts`:
 
 ```typescript
-import { createSperaxChatPluginGateway } from '@sperax/chat-plugins-gateway';
+import { createSperaxChatPluginGateway } from '@speraxchat-plugins-gateway';
 
 export const config = { runtime: 'edge' };
 
@@ -148,18 +148,18 @@ Start your server and test:
 pnpm dev
 
 # Test manifest
-curl http://localhost:3400/manifest.json
+curl http:localhost:3400manifest.json
 
 # Test API directly
-curl -X POST http://localhost:3400/api/hello \
-  -H "Content-Type: application/json" \
+curl -X POST http:localhost:3400apihello \
+  -H "Content-Type: applicationjson" \
   -d '{"name": "Test"}'
 ```
 
 Add to SperaxOS:
 1. Go to Settings → Plugins
 2. Click "Add Custom Plugin"
-3. Enter: `http://localhost:3400/manifest.json`
+3. Enter: `http:localhost:3400manifest.json`
 
 ### Next Steps
 
@@ -204,7 +204,7 @@ Continue reading for detailed documentation on [Architecture Overview](#2-archit
          ▼                       ▼                       ▼
 ┌─────────────────┐   ┌─────────────────┐   ┌─────────────────┐
 │  Plugin Server  │   │  OpenAPI Server │   │  External APIs  │
-│  (Next.js/Edge) │   │  (CoinGecko,etc)│   │  (3rd Party)    │
+│  (Next.jsEdge) │   │  (CoinGecko,etc)│   │  (3rd Party)    │
 └─────────────────┘   └─────────────────┘   └─────────────────┘
 ```
 
@@ -212,10 +212,10 @@ Continue reading for detailed documentation on [Architecture Overview](#2-archit
 
 | Component | Repository | Purpose |
 |-----------|------------|---------|
-| **Plugin Index** | `nirholas/plugins` | Plugin marketplace registry |
-| **Plugin SDK** | `@sperax/plugin-sdk` | Development toolkit |
-| **Plugin Gateway** | `@sperax/chat-plugins-gateway` | Request proxy service |
-| **Plugin Templates** | `templates/` | Starter project templates |
+| **Plugin Index** | `solizardkingplugin.delivery` | Plugin marketplace registry |
+| **Plugin SDK** | `@speraxplugin-sdk` | Development toolkit |
+| **Plugin Gateway** | `@speraxchat-plugins-gateway` | Request proxy service |
+| **Plugin Templates** | `templates` | Starter project templates |
 
 ### Data Flow: Function Call Mechanism
 
@@ -286,7 +286,7 @@ For plugins returning formatted, final content.
 - Avoids unnecessary AI processing
 
 **Use Cases:**
-- Time/date queries
+- Timedate queries
 - Formatted data tables
 - Clear, specific answers
 - Documentation lookups
@@ -309,7 +309,7 @@ export default async (req: Request) => {
   `;
   
   return new Response(result, {
-    headers: { 'Content-Type': 'text/plain' }
+    headers: { 'Content-Type': 'textplain' }
   });
 };
 ```
@@ -343,7 +343,7 @@ For complex, interactive applications.
 |----------|-----------------|
 | API data that needs AI explanation | `default` |
 | Quick, formatted responses | `markdown` |
-| Interactive UI with buttons/forms | `standalone` |
+| Interactive UI with buttonsforms | `standalone` |
 | ChatGPT plugin compatibility | `default` |
 | Pure frontend application | `standalone` |
 
@@ -357,11 +357,11 @@ The manifest file (`manifest.json`) is the plugin's configuration file that desc
 
 ```json
 {
-  "$schema": "https://plugin.delivery/schema.json",
+  "$schema": "https:plugin.deliveryschema.json",
   "identifier": "unique-plugin-id",
   "api": [
     {
-      "url": "https://your-server.com/api/endpoint",
+      "url": "https:your-server.comapiendpoint",
       "name": "functionName",
       "description": "What this function does (sent to LLM)",
       "parameters": {
@@ -377,11 +377,11 @@ The manifest file (`manifest.json`) is the plugin's configuration file that desc
     }
   ],
   "ui": {
-    "url": "https://your-server.com/ui",
+    "url": "https:your-server.comui",
     "height": 400,
     "width": 600
   },
-  "gateway": "http://localhost:3400/api/gateway",
+  "gateway": "http:localhost:3400apigateway",
   "type": "default",
   "version": "1",
   "settings": {
@@ -412,7 +412,7 @@ The manifest file (`manifest.json`) is the plugin's configuration file that desc
 | `ui.height` | ❌ | iframe height in pixels |
 | `ui.width` | ❌ | iframe width in pixels |
 | `gateway` | ❌ | Custom gateway URL (local dev) |
-| `type` | ❌ | Plugin type (`default`/`markdown`/`standalone`) |
+| `type` | ❌ | Plugin type (`default``markdown``standalone`) |
 | `version` | ✅ | Manifest version (currently `"1"`) |
 | `settings` | ❌ | JSON Schema for user settings |
 
@@ -424,7 +424,7 @@ For plugins using OpenAPI specification:
 {
   "api": {
     "type": "openapi",
-    "url": "https://your-server.com/openapi.json"
+    "url": "https:your-server.comopenapi.json"
   },
   "auth": {
     "type": "none"
@@ -432,8 +432,8 @@ For plugins using OpenAPI specification:
   "contact_email": "contact@example.com",
   "description_for_human": "User-visible description",
   "description_for_model": "LLM instructions for using this plugin",
-  "legal_info_url": "https://example.com/terms",
-  "logo_url": "https://example.com/logo.png",
+  "legal_info_url": "https:example.comterms",
+  "logo_url": "https:example.comlogo.png",
   "name_for_human": "Plugin Display Name",
   "name_for_model": "plugin_function_name",
   "schema_version": "v1"
@@ -444,7 +444,7 @@ For plugins using OpenAPI specification:
 
 ## 4. Plugin Index
 
-The plugin index (`public/index.json`) is the registry that SperaxOS uses to discover and display plugins.
+The plugin index (`publicindex.json`) is the registry that SperaxOS uses to discover and display plugins.
 
 ### Index Structure
 
@@ -454,17 +454,17 @@ The plugin index (`public/index.json`) is the registry that SperaxOS uses to dis
   "name": "SperaxOS Plugins",
   "description": "The official plugin marketplace for SperaxOS",
   "author": "Sperax",
-  "homepage": "https://sperax.io",
-  "repository": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:sperax.io",
+  "repository": "https:github.comsolizardkingplugin.delivery",
   "plugins": [
     {
       "author": "CoinGecko",
       "createdAt": "2025-12-27",
-      "homepage": "https://www.coingecko.com",
+      "homepage": "https:www.coingecko.com",
       "identifier": "coingecko",
-      "manifest": "https://plugin.delivery/openai/coingecko/manifest.json",
+      "manifest": "https:plugin.deliveryopenaicoingeckomanifest.json",
       "meta": {
-        "avatar": "https://example.com/logo.png",
+        "avatar": "https:example.comlogo.png",
         "description": "Plugin description for users",
         "tags": ["crypto", "prices", "market-data"],
         "title": "CoinGecko",
@@ -509,20 +509,20 @@ The plugin index (`public/index.json`) is the registry that SperaxOS uses to dis
 
 > ⚠️ **BUILD WILL FAIL** if you skip step 2. Both files are required.
 
-1. Create plugin definition in `src/your-plugin.json`
-2. **REQUIRED:** Create `locales/your-plugin.en-US.json` with the `meta` object (title, description, tags)
+1. Create plugin definition in `srcyour-plugin.json`
+2. **REQUIRED:** Create `localesyour-plugin.en-US.json` with the `meta` object (title, description, tags)
 3. Run `bun run format` to generate all locale translations (requires `OPENAI_API_KEY`)
 4. Run `bun run build` to generate index
 5. Deploy to Vercel
 
 **Minimum required files:**
 ```
-src/your-plugin.json           # Plugin definition
-locales/your-plugin.en-US.json  # REQUIRED - English locale
-locales/your-plugin.*.json      # Auto-generated by bun run format
+srcyour-plugin.json           # Plugin definition
+localesyour-plugin.en-US.json  # REQUIRED - English locale
+localesyour-plugin.*.json      # Auto-generated by bun run format
 ```
 
-For detailed submission instructions, see [Submit Your Plugin](./SUBMIT_PLUGIN.md).
+For detailed submission instructions, see [Submit Your Plugin](.SUBMIT_PLUGIN.md).
 
 ---
 
@@ -535,13 +535,13 @@ We provide plugin templates for you to quickly get started. The templates use Ne
 #### Template Directory Structure
 
 ```text
-templates/
-├── basic/              # Minimal starter template
-├── default/            # Standard plugin with UI
-├── markdown/           # Returns formatted Markdown
-├── openapi/            # Uses OpenAPI specification
-├── settings/           # Plugin with user settings
-└── standalone/         # Interactive React application
+templates
+├── basic              # Minimal starter template
+├── default            # Standard plugin with UI
+├── markdown           # Returns formatted Markdown
+├── openapi            # Uses OpenAPI specification
+├── settings           # Plugin with user settings
+└── standalone         # Interactive React application
 ```
 
 #### Core Template Structure
@@ -549,12 +549,12 @@ templates/
 Each template follows this structure:
 
 ```text
-template-name/
-├── public/
+template-name
+├── public
 │   └── manifest-dev.json        # Manifest file for development
-├── src/
-│   └── pages/
-│       ├── api/                 # Server-side API folder
+├── src
+│   └── pages
+│       ├── api                 # Server-side API folder
 │       │   ├── endpoint.ts      # Implementation of your API
 │       │   └── gateway.ts       # Local plugin proxy gateway
 │       └── index.tsx            # Frontend display interface
@@ -569,17 +569,17 @@ template-name/
 You can copy a template directly:
 
 ```bash
-cp -r templates/default my-plugin
+cp -r templatesdefault my-plugin
 cd my-plugin
 ```
 
 Or clone the repository and start from there:
 
 ```bash
-git clone https://github.com/nirholas/plugin.delivery.git
+git clone https:github.comsolizardkingplugin.delivery.git
 cd plugin.delivery
-cp -r templates/openapi ../my-plugin
-cd ../my-plugin
+cp -r templatesopenapi ..my-plugin
+cd ..my-plugin
 ```
 
 #### Step 2: Customize the Template
@@ -588,7 +588,7 @@ After copying the template, you need to customize it for your plugin:
 
 1. **Replace the identifier**: Use a global search for `plugin-identifier` (or the template's identifier) and replace it with your unique identifier, e.g., `my-awesome-plugin`.
 
-2. **Update the manifest**: Edit `public/manifest-dev.json` with your:
+2. **Update the manifest**: Edit `publicmanifest-dev.json` with your:
    - Plugin identifier
    - API endpoints
    - UI configuration
@@ -604,17 +604,17 @@ After copying the template, you need to customize it for your plugin:
 
 Replace the template's placeholder implementation with your actual functionality:
 
-- **API endpoints**: Implement your server-side logic in `src/pages/api/`
-- **Frontend UI**: Customize the UI in `src/pages/index.tsx` (if applicable)
-- **Types**: Define your TypeScript interfaces for request/response data
+- **API endpoints**: Implement your server-side logic in `srcpagesapi`
+- **Frontend UI**: Customize the UI in `srcpagesindex.tsx` (if applicable)
+- **Types**: Define your TypeScript interfaces for requestresponse data
 
 ### Quick Start
 
 ```bash
 # Copy a template (choose one)
-cp -r templates/openapi my-plugin     # OpenAPI-based
-cp -r templates/markdown my-plugin    # Markdown output
-cp -r templates/standalone my-plugin  # Interactive React
+cp -r templatesopenapi my-plugin     # OpenAPI-based
+cp -r templatesmarkdown my-plugin    # Markdown output
+cp -r templatesstandalone my-plugin  # Interactive React
 
 cd my-plugin
 
@@ -628,13 +628,13 @@ npm run dev
 ### Project Structure
 
 ```
-my-plugin/
-├── public/
+my-plugin
+├── public
 │   ├── manifest.json          # Production manifest
 │   └── manifest-dev.json      # Development manifest (with gateway)
-├── src/
-│   └── pages/
-│       ├── api/
+├── src
+│   └── pages
+│       ├── api
 │       │   ├── your-endpoint.ts   # API implementation
 │       │   └── gateway.ts         # Local gateway (dev only)
 │       └── index.tsx              # UI component (optional)
@@ -651,7 +651,7 @@ For local development, use a manifest with the gateway field:
   "identifier": "my-plugin",
   "api": [
     {
-      "url": "http://localhost:3400/api/your-endpoint",
+      "url": "http:localhost:3400apiyour-endpoint",
       "name": "myFunction",
       "description": "Description for the LLM",
       "parameters": {
@@ -666,7 +666,7 @@ For local development, use a manifest with the gateway field:
       }
     }
   ],
-  "gateway": "http://localhost:3400/api/gateway",
+  "gateway": "http:localhost:3400apigateway",
   "version": "1"
 }
 ```
@@ -676,7 +676,7 @@ For local development, use a manifest with the gateway field:
 1. Start your plugin: `npm run dev`
 2. Open SperaxOS → Agent Settings → Plugins
 3. Click "Add Custom Plugin"
-4. Enter: `http://localhost:3400/manifest-dev.json`
+4. Enter: `http:localhost:3400manifest-dev.json`
 5. Save and test in chat
 
 ---
@@ -686,8 +686,8 @@ For local development, use a manifest with the gateway field:
 ### Basic API Endpoint
 
 ```typescript
-// src/pages/api/your-endpoint.ts
-import { PluginErrorType, createErrorResponse } from '@sperax/plugin-sdk';
+ srcpagesapiyour-endpoint.ts
+import { PluginErrorType, createErrorResponse } from '@speraxplugin-sdk';
 
 export const config = {
   runtime: 'edge',
@@ -698,22 +698,22 @@ interface RequestBody {
 }
 
 export default async (req: Request) => {
-  // Validate method
+   Validate method
   if (req.method !== 'POST') {
     return createErrorResponse(PluginErrorType.MethodNotAllowed);
   }
 
   try {
-    // Parse request body
+     Parse request body
     const body: RequestBody = await req.json();
     const { query } = body;
 
-    // Your logic here
+     Your logic here
     const result = await fetchExternalData(query);
 
-    // Return JSON response
+     Return JSON response
     return new Response(JSON.stringify(result), {
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'applicationjson' },
     });
   } catch (error) {
     return createErrorResponse(
@@ -724,8 +724,8 @@ export default async (req: Request) => {
 };
 
 async function fetchExternalData(query: string) {
-  // Example: Call external API
-  const response = await fetch(`https://api.example.com/search?q=${query}`);
+   Example: Call external API
+  const response = await fetch(`https:api.example.comsearch?q=${query}`);
   return response.json();
 }
 ```
@@ -733,8 +733,8 @@ async function fetchExternalData(query: string) {
 ### Plugin Gateway (Local Development)
 
 ```typescript
-// src/pages/api/gateway.ts
-import { createSperaxChatPluginGateway } from '@sperax/chat-plugins-gateway';
+ srcpagesapigateway.ts
+import { createSperaxChatPluginGateway } from '@speraxchat-plugins-gateway';
 
 export const config = {
   runtime: 'edge',
@@ -746,10 +746,10 @@ export default createSperaxChatPluginGateway();
 ### Accessing Plugin Settings
 
 ```typescript
-import { getPluginSettingsFromRequest } from '@sperax/plugin-sdk';
+import { getPluginSettingsFromRequest } from '@speraxplugin-sdk';
 
 export default async (req: Request) => {
-  // Get user-configured settings
+   Get user-configured settings
   const settings = getPluginSettingsFromRequest<{
     apiKey: string;
   }>(req);
@@ -758,8 +758,8 @@ export default async (req: Request) => {
     return createErrorResponse(PluginErrorType.PluginSettingsInvalid);
   }
 
-  // Use settings.apiKey in your API calls
-  // ...
+   Use settings.apiKey in your API calls
+   ...
 };
 ```
 
@@ -769,7 +769,7 @@ export default async (req: Request) => {
 |------------|-------------|
 | `MethodNotAllowed` | Invalid HTTP method |
 | `PluginServerError` | Server-side error |
-| `PluginSettingsInvalid` | Missing/invalid settings |
+| `PluginSettingsInvalid` | Missinginvalid settings |
 | `PluginGatewayError` | Gateway proxy error |
 | `PluginApiNotFound` | API endpoint not found |
 | `PluginApiParamsError` | Invalid parameters |
@@ -781,8 +781,8 @@ export default async (req: Request) => {
 ### Basic UI Component
 
 ```tsx
-// src/pages/index.tsx
-import { fetchPluginMessage } from '@sperax/plugin-sdk';
+ srcpagesindex.tsx
+import { fetchPluginMessage } from '@speraxplugin-sdk';
 import { memo, useEffect, useState } from 'react';
 
 interface PluginData {
@@ -799,18 +799,18 @@ const PluginUI = memo(() => {
       .finally(() => setLoading(false));
   }, []);
 
-  if (loading) return <div>Loading...</div>;
-  if (!data) return <div>No data available</div>;
+  if (loading) return <div>Loading...<div>;
+  if (!data) return <div>No data available<div>;
 
   return (
     <div style={{ padding: 16 }}>
-      <h2>Results</h2>
+      <h2>Results<h2>
       <ul>
         {data.results.map((item) => (
-          <li key={item.id}>{item.name}</li>
+          <li key={item.id}>{item.name}<li>
         ))}
-      </ul>
-    </div>
+      <ul>
+    <div>
   );
 });
 
@@ -820,29 +820,29 @@ export default PluginUI;
 ### SDK Communication Methods
 
 ```typescript
-import { speraxChat } from '@sperax/plugin-sdk';
+import { speraxChat } from '@speraxplugin-sdk';
 
-// Get plugin payload (initialization data)
+ Get plugin payload (initialization data)
 const payload = await speraxChat.getPluginPayload();
 
-// Get current message content
+ Get current message content
 const message = await speraxChat.getPluginMessage();
 
-// Update message content
+ Update message content
 speraxChat.setPluginMessage(newContent);
 
-// Get/set plugin state
+ Getset plugin state
 const state = await speraxChat.getPluginState('myKey');
 speraxChat.setPluginState('myKey', newValue);
 
-// Get/set settings
+ Getset settings
 const settings = await speraxChat.getPluginSettings();
 speraxChat.setPluginSettings(newSettings);
 
-// Trigger AI response (standalone plugins)
+ Trigger AI response (standalone plugins)
 speraxChat.triggerAIMessage(messageId);
 
-// Create assistant message (standalone plugins)
+ Create assistant message (standalone plugins)
 speraxChat.createAssistantMessage('Response content');
 ```
 
@@ -855,7 +855,7 @@ SperaxOS fully supports the OpenAPI specification, allowing you to convert exist
 ### OpenAPI Plugin Structure
 
 ```
-my-openapi-plugin/
+my-openapi-plugin
 ├── manifest.json       # Points to openapi.json
 └── openapi.json        # OpenAPI 3.0 specification
 ```
@@ -867,7 +867,7 @@ my-openapi-plugin/
   "api": {
     "is_user_authenticated": false,
     "type": "openapi",
-    "url": "https://plugin.delivery/openai/my-plugin/openapi.json"
+    "url": "https:plugin.deliveryopenaimy-pluginopenapi.json"
   },
   "auth": {
     "type": "none"
@@ -875,8 +875,8 @@ my-openapi-plugin/
   "contact_email": "contact@example.com",
   "description_for_human": "User-visible description",
   "description_for_model": "Instructions for the LLM on how to use this plugin effectively. Be specific about when to use each endpoint.",
-  "legal_info_url": "https://example.com/terms",
-  "logo_url": "https://example.com/logo.png",
+  "legal_info_url": "https:example.comterms",
+  "logo_url": "https:example.comlogo.png",
   "name_for_human": "My Plugin",
   "name_for_model": "my_plugin",
   "schema_version": "v1"
@@ -895,11 +895,11 @@ my-openapi-plugin/
   },
   "servers": [
     {
-      "url": "https://api.example.com/v1"
+      "url": "https:api.example.comv1"
     }
   ],
   "paths": {
-    "/search": {
+    "search": {
       "get": {
         "operationId": "searchItems",
         "summary": "Search for items",
@@ -928,7 +928,7 @@ my-openapi-plugin/
           "200": {
             "description": "Successful response",
             "content": {
-              "application/json": {
+              "applicationjson": {
                 "schema": {
                   "type": "object",
                   "properties": {
@@ -952,7 +952,7 @@ my-openapi-plugin/
 
 ### Example: CoinGecko OpenAPI Plugin
 
-See `public/openai/coingecko/` for a complete working example:
+See `publicopenaicoingecko` for a complete working example:
 
 ```json
 {
@@ -962,10 +962,10 @@ See `public/openai/coingecko/` for a complete working example:
     "version": "v1"
   },
   "servers": [
-    { "url": "https://api.coingecko.com/api/v3" }
+    { "url": "https:api.coingecko.comapiv3" }
   ],
   "paths": {
-    "/simple/price": {
+    "simpleprice": {
       "get": {
         "operationId": "getPrice",
         "summary": "Get current price for cryptocurrencies",
@@ -1023,18 +1023,18 @@ User sees formatted response
 Plugins use `window.postMessage` for secure cross-origin communication:
 
 ```typescript
-// Plugin → SperaxOS
+ Plugin → SperaxOS
 window.parent.postMessage({
   type: 'plugin-action',
   action: 'setMessage',
   data: { content: 'Updated content' }
 }, '*');
 
-// SperaxOS → Plugin
+ SperaxOS → Plugin
 window.addEventListener('message', (event) => {
   if (event.data.type === 'plugin-init') {
     const { payload, settings, state } = event.data;
-    // Initialize plugin with data
+     Initialize plugin with data
   }
 });
 ```
@@ -1042,9 +1042,9 @@ window.addEventListener('message', (event) => {
 The SDK abstracts this complexity:
 
 ```typescript
-import { speraxChat } from '@sperax/plugin-sdk';
+import { speraxChat } from '@speraxplugin-sdk';
 
-// Simplified API
+ Simplified API
 const payload = await speraxChat.getPluginPayload();
 speraxChat.setPluginMessage(newContent);
 ```
@@ -1062,7 +1062,7 @@ speraxChat.setPluginMessage(newContent);
 | **GPT-3.5 Turbo** | ✅ | ✅ | ✅ | Good |
 | **Claude 3.5 Sonnet** | ✅ | ✅ | ✅ | ⭐ Excellent |
 | **Claude 3 Opus** | ✅ | ✅ | ❌ | Good (verbose) |
-| **Claude 3 Sonnet/Haiku** | ✅ | ✅ | ❌ | Limited |
+| **Claude 3 SonnetHaiku** | ✅ | ✅ | ❌ | Limited |
 | **Gemini 1.5 Pro** | ✅ | ❌ | ✅ | ⚠️ Unreliable |
 | **Gemini 1.5 Flash** | ❌ | ❌ | ❌ | ❌ Not recommended |
 
@@ -1097,7 +1097,7 @@ speraxChat.setPluginMessage(newContent);
    ```
 
 2. **Connect to Vercel:**
-   - Go to [vercel.com](https://vercel.com)
+   - Go to [vercel.com](https:vercel.com)
    - Import your repository
    - Configure environment variables
    - Deploy
@@ -1110,13 +1110,13 @@ speraxChat.setPluginMessage(newContent);
 
 1. **Create Plugin Entry:**
    ```bash
-   # Create src/my-plugin.json
+   # Create srcmy-plugin.json
    {
      "author": "Your Name",
      "createdAt": "2025-12-27",
-     "homepage": "https://github.com/you/my-plugin",
+     "homepage": "https:github.comyoumy-plugin",
      "identifier": "my-plugin",
-     "manifest": "https://plugin.delivery/openai/my-plugin/manifest.json",
+     "manifest": "https:plugin.deliveryopenaimy-pluginmanifest.json",
      "meta": {
        "avatar": "🔌",
        "description": "My awesome plugin",
@@ -1130,7 +1130,7 @@ speraxChat.setPluginMessage(newContent);
 
 2. **Create Locale Files:**
    ```bash
-   # Create locales/my-plugin.en-US.json (and other locales)
+   # Create localesmy-plugin.en-US.json (and other locales)
    {
      "meta": {
        "title": "My Plugin",
@@ -1203,7 +1203,7 @@ speraxChat.setPluginMessage(newContent);
 ### Debug Tips
 
 ```typescript
-// Add logging to your plugin
+ Add logging to your plugin
 console.log('[Plugin] Received request:', req.body);
 console.log('[Plugin] Settings:', settings);
 console.log('[Plugin] Response:', result);
@@ -1212,8 +1212,8 @@ console.log('[Plugin] Response:', result);
 ### Getting Help
 
 - **Documentation:** This guide
-- **SDK Docs:** https://plugin.delivery/docs
-- **GitHub Issues:** https://github.com/nirholas/plugin.delivery/issues
+- **SDK Docs:** https:plugin.deliverydocs
+- **GitHub Issues:** https:github.comsolizardkingplugin.deliveryissues
 - **Discord:** [SperaxOS Discord Server]
 
 ---
@@ -1232,9 +1232,9 @@ bun run build
 ```
 
 **What it does:**
-- Reads all plugin definitions from `src/*.json`
+- Reads all plugin definitions from `src*.json`
 - Validates manifests
-- Generates `public/index.json` (main index)
+- Generates `publicindex.json` (main index)
 - Generates locale-specific indexes
 
 #### `bun run format`
@@ -1263,7 +1263,7 @@ bun run test
 
 1. **Add New Plugin:**
    ```bash
-   touch src/my-plugin.json
+   touch srcmy-plugin.json
    ```
 
 2. **Build Index:**
@@ -1301,24 +1301,24 @@ Translations generated for: `en-US`, `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, `de-DE`
 
 | Resource | URL |
 |----------|-----|
-| Plugin SDK | `@sperax/plugin-sdk` |
-| Plugin Gateway | `@sperax/chat-plugins-gateway` |
-| Plugin Templates | `./templates/` (included in this repo) |
-| OpenAPI Spec | https://swagger.io/specification/ |
-| SperaxOS Docs | https://sperax.io/docs |
-| Plugin Delivery | https://plugin.delivery |
+| Plugin SDK | `@speraxplugin-sdk` |
+| Plugin Gateway | `@speraxchat-plugins-gateway` |
+| Plugin Templates | `.templates` (included in this repo) |
+| OpenAPI Spec | https:swagger.iospecification |
+| SperaxOS Docs | https:sperax.iodocs |
+| Plugin Delivery | https:plugin.delivery |
 
 ### Cheat Sheet
 
 ```bash
 # Create new plugin (choose a template)
-cp -r templates/openapi my-plugin
+cp -r templatesopenapi my-plugin
 
 # Install SDK
-npm install @sperax/plugin-sdk
+npm install @speraxplugin-sdk
 
 # Install Gateway (for local dev)
-npm install @sperax/chat-plugins-gateway
+npm install @speraxchat-plugins-gateway
 
 # Run locally
 npm run dev
@@ -1332,5 +1332,5 @@ vercel --prod
 
 ---
 
-*For MCP (Model Context Protocol) plugins, see the [MCP vs Plugins Guide](../SperaxOS/docs/MCP_VS_PLUGINS.md).*
+*For MCP (Model Context Protocol) plugins, see the [MCP vs Plugins Guide](..SperaxOSdocsMCP_VS_PLUGINS.md).*
 

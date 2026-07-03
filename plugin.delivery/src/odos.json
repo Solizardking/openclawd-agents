@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "odos",
-  "manifest": "https://plugin.delivery/odos/manifest.json",
+  "manifest": "https:plugin.deliveryodosmanifest.json",
   "meta": {
     "avatar": "🛤️",
     "description": "Multi-path swap router for optimal trades",

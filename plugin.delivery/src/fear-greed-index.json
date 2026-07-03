@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "fear-greed-index",
-  "manifest": "https://plugin.delivery/fear-greed-index/manifest.json",
+  "manifest": "https:plugin.deliveryfear-greed-indexmanifest.json",
   "meta": {
     "avatar": "😱",
     "description": "Crypto market sentiment indicator from 0 (Extreme Fear) to 100 (Extreme Greed)",

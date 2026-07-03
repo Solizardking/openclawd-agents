@@ -1,13 +1,13 @@
 # 🚀 Solana Clawd Agent Deployment Guide
 
-There are **four paths** to getting your agent live on the [Solana Clawd hub](https://solanaclawd.com/agents). Pick the one that matches how much control you want.
+There are **four paths** to getting your agent live on the [Solana Clawd hub](https:solanaclawd.comagents). Pick the one that matches how much control you want.
 
 | Path                         | Best for                                  | Result                                             |
 | ---------------------------- | ----------------------------------------- | -------------------------------------------------- |
 | **1. PR into the repo**      | Simple, static agent prompts              | Auto-hosted on CDN + hub + 18 locales              |
 | **2. Self-host + A2A**       | Custom logic, private tools, streaming    | Your infra, discoverable via hub                   |
-| **3. Mint as MPL Core**      | On-chain identity, transferable ownership | Registered on Solana, listed at `/agents-registry` |
-| **4. MCP server only**       | Tool provider for Clawd Desktop / Cursor | Endpoint listed in MCP catalog                     |
+| **3. Mint as MPL Core**      | On-chain identity, transferable ownership | Registered on Solana, listed at `agents-registry` |
+| **4. MCP server only**       | Tool provider for Clawd Desktop  Cursor | Endpoint listed in MCP catalog                     |
 
 ---
 
@@ -18,17 +18,17 @@ Push your `agent.json` into the repo and everything else is automatic.
 ### Steps
 
 ```bash
-git clone https://github.com/clawdsolana/OpenClawd.git
-cd openclawd/defi-agents
-cp agent-template.json src/your-agent-name.json
-# edit src/your-agent-name.json
+git clone https:github.comsolizardkingagents.git
+cd openclawddefi-agents
+cp agent-template.json srcyour-agent-name.json
+# edit srcyour-agent-name.json
 bun install
 bun run format
 bun run build
 git checkout -b add-your-agent
 git commit -am "feat(agents): add your-agent-name"
 git push origin add-your-agent
-# open PR at github.com/clawdsolana/OpenClawd
+# open PR at github.comsolizardkingagents
 ```
 
 ### What CI does on merge
@@ -37,8 +37,8 @@ git push origin add-your-agent
 2. Translates `config.systemRole`, `meta.title`, `meta.description` into 18 languages via OpenRouter
 3. Builds the aggregated index (`index.json`, `index.{locale}.json`, `agents-manifest.json`)
 4. Deploys to both:
-   - **GitHub Pages** at `https://clawd.click/{your-agent-name}.json`
-   - **Solana Clawd hub** at `https://solanaclawd.com/agents/{your-agent-name}`
+   - **GitHub Pages** at `https:clawd.click{your-agent-name}.json`
+   - **Solana Clawd hub** at `https:solanaclawd.comagents{your-agent-name}`
 
 ### Required secret for translation
 
@@ -64,10 +64,10 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
-app.post("/a2a", async (req, res) => {
+app.post("a2a", async (req, res) => {
   const { method, params } = req.body;
-  if (method === "message/send") {
-    // call your LLM with params.message.content
+  if (method === "messagesend") {
+     call your LLM with params.message.content
     const reply = await yourAgentLogic(params.message.content);
     res.json({ jsonrpc: "2.0", id: req.body.id, result: { role: "assistant", content: reply } });
     return;
@@ -75,7 +75,7 @@ app.post("/a2a", async (req, res) => {
   res.status(400).json({ error: "unknown method" });
 });
 
-app.get("/agent.json", (_, res) => res.json({
+app.get("agent.json", (_, res) => res.json({
   identifier: "your-agent-name",
   author: "your-handle",
   meta: {
@@ -87,7 +87,7 @@ app.get("/agent.json", (_, res) => res.json({
   },
   config: { systemRole: "..." },
   schemaVersion: 1,
-  a2a: "https://your-host.example.com/a2a",
+  a2a: "https:your-host.example.coma2a",
 }));
 
 app.listen(3000);
@@ -96,16 +96,16 @@ app.listen(3000);
 ### Register with the hub
 
 ```bash
-curl -X POST https://solanaclawd.com/api/agents/register \
-  -H "Content-Type: application/json" \
+curl -X POST https:solanaclawd.comapiagentsregister \
+  -H "Content-Type: applicationjson" \
   -d '{
     "identifier": "your-agent-name",
-    "manifestUrl": "https://your-host.example.com/agent.json",
-    "a2a": "https://your-host.example.com/a2a"
+    "manifestUrl": "https:your-host.example.comagent.json",
+    "a2a": "https:your-host.example.coma2a"
   }'
 ```
 
-The registry polls your `manifestUrl` every 24h to pick up prompt/metadata changes.
+The registry polls your `manifestUrl` every 24h to pick up promptmetadata changes.
 
 ---
 
@@ -115,20 +115,20 @@ For agents that should have **transferable ownership**, **royalty rails**, or a 
 
 ### UI flow (recommended)
 
-1. Go to [solanaclawd.com/agents-mint](https://solanaclawd.com/agents-mint)
+1. Go to [solanaclawd.comagents-mint](https:solanaclawd.comagents-mint)
 2. Connect your Solana wallet (Phantom, Solflare, Backpack)
 3. Either:
    - **Upload `agent.json`** — we handle IPFS pinning and metadata
    - **Paste a manifest URL** if you're already hosting it
 4. Confirm the mint transaction (~0.003 SOL + priority fee)
-5. Your agent appears in [/agents-registry](https://solanaclawd.com/agents-registry) with its on-chain asset address
+5. Your agent appears in [agents-registry](https:solanaclawd.comagents-registry) with its on-chain asset address
 
 ### Programmatic mint (server-side)
 
 ```ts
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { mplCore, create } from "@metaplex-foundation/mpl-core";
-import { generateSigner, publicKey } from "@metaplex-foundation/umi";
+import { createUmi } from "@metaplex-foundationumi-bundle-defaults";
+import { mplCore, create } from "@metaplex-foundationmpl-core";
+import { generateSigner, publicKey } from "@metaplex-foundationumi";
 
 const umi = createUmi(process.env.RPC_URL!).use(mplCore());
 const asset = generateSigner(umi);
@@ -136,7 +136,7 @@ const asset = generateSigner(umi);
 await create(umi, {
   asset,
   name: "Solana Portfolio Manager",
-  uri: "https://solanaclawd.com/api/agents/nft-metadata.json?identifier=solana-portfolio-manager",
+  uri: "https:solanaclawd.comapiagentsnft-metadata.json?identifier=solana-portfolio-manager",
   collection: publicKey(process.env.AGENT_COLLECTION!),
 }).sendAndConfirm(umi);
 
@@ -154,16 +154,16 @@ If you only want to expose **tools** (not a full prompt-driven agent), run an MC
 ### Register your MCP endpoint
 
 ```bash
-curl -X POST https://modelcontextprotocol.name/register \
-  -H "Content-Type: application/json" \
+curl -X POST https:modelcontextprotocol.nameregister \
+  -H "Content-Type: applicationjson" \
   -d '{
     "name": "your-tool-server",
-    "url": "https://your-host.example.com/mcp",
+    "url": "https:your-host.example.commcp",
     "tags": ["solana", "..."]
   }'
 ```
 
-Your server shows up in both the [MCP catalog](https://modelcontextprotocol.name) and the Solana Clawd [agents registry](https://solanaclawd.com/agents-registry) under "Tool Providers".
+Your server shows up in both the [MCP catalog](https:modelcontextprotocol.name) and the Solana Clawd [agents registry](https:solanaclawd.comagents-registry) under "Tool Providers".
 
 ---
 
@@ -194,11 +194,11 @@ Enable HTTPS in your hosting provider after DNS propagates.
 | Cost                           | Free   | Your hosting  | ~0.003 SOL              | Free             |
 | Setup time                     | 10 min | 1–2 hrs       | 15 min                  | 30 min           |
 | 18-language translation        | ✅     | ❌ (DIY)      | Inherits from manifest  | ❌               |
-| Custom logic / tools           | ❌     | ✅            | Depends on manifest     | ✅ tools only    |
+| Custom logic  tools           | ❌     | ✅            | Depends on manifest     | ✅ tools only    |
 | Transferable ownership         | ❌     | ❌            | ✅                      | ❌               |
 | On-chain proof                 | ❌     | ❌            | ✅                      | ❌               |
-| Shows up on `/agents`          | ✅     | ✅            | ✅                      | ✅ (under Tools) |
-| Shows up on `/agents-registry` | ✅     | ✅            | ✅ (with asset address) | ✅               |
+| Shows up on `agents`          | ✅     | ✅            | ✅                      | ✅ (under Tools) |
+| Shows up on `agents-registry` | ✅     | ✅            | ✅ (with asset address) | ✅               |
 | Auto-deploy                    | ✅     | Your CI       | On mint                 | Your CI          |
 
 ---
@@ -207,10 +207,10 @@ Enable HTTPS in your hosting provider after DNS propagates.
 
 Once deployed, monitor your agent at:
 
-- **Gallery card**: `https://solanaclawd.com/agents/{identifier}`
-- **Registry entry**: `https://solanaclawd.com/agents-registry?filter={identifier}`
-- **Usage stats** (A2A call counts, install counts): `https://solanaclawd.com/agents/{identifier}/stats`
-- **On-chain asset** (if minted): `https://solscan.io/token/{asset-address}`
+- **Gallery card**: `https:solanaclawd.comagents{identifier}`
+- **Registry entry**: `https:solanaclawd.comagents-registry?filter={identifier}`
+- **Usage stats** (A2A call counts, install counts): `https:solanaclawd.comagents{identifier}stats`
+- **On-chain asset** (if minted): `https:solscan.iotoken{asset-address}`
 
 ---
 
@@ -223,7 +223,7 @@ A: Only if you go Path 1 (PR). Paths 2, 3, 4 keep your implementation private �
 A: Yes. Self-hosted agents can require an API key or x402 payment before responding. On-chain minted agents can enforce royalties via MPL Core.
 
 **Q: What happens if my A2A server goes down?**
-A: The hub marks it `offline` in `/agents-registry` but keeps the card visible. Three failed polls in 24h → hidden from the default gallery until it recovers.
+A: The hub marks it `offline` in `agents-registry` but keeps the card visible. Three failed polls in 24h → hidden from the default gallery until it recovers.
 
 **Q: Can I update a minted on-chain agent?**
 A: Yes, as long as you hold update authority on the MPL Core asset. Update the metadata URI or manifest, re-register, done.
@@ -235,8 +235,8 @@ A: Yes. Recommended combo for serious agents: Path 1 (public prompt + translatio
 
 ## Related Docs
 
-- [AGENT_GUIDE.md](./AGENT_GUIDE.md) — writing effective prompts
-- [API.md](./API.md) — the full endpoint surface
-- [CONTRIBUTING.md](./CONTRIBUTING.md) — PR workflow
-- [I18N_WORKFLOW.md](./I18N_WORKFLOW.md) — translation pipeline
-- [TROUBLESHOOTING.md](./TROUBLESHOOTING.md) — common issues
+- [AGENT_GUIDE.md](.AGENT_GUIDE.md) — writing effective prompts
+- [API.md](.API.md) — the full endpoint surface
+- [CONTRIBUTING.md](.CONTRIBUTING.md) — PR workflow
+- [I18N_WORKFLOW.md](.I18N_WORKFLOW.md) — translation pipeline
+- [TROUBLESHOOTING.md](.TROUBLESHOOTING.md) — common issues

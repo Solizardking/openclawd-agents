@@ -5,7 +5,7 @@ Thank you for contributing to the AI Agents Library Agent Marketplace! This guid
 ## Quick Start
 
 1. Fork the repository
-2. Create your agent in `/src/`
+2. Create your agent in `src`
 3. Test thoroughly
 4. Submit a Pull Request
 
@@ -27,14 +27,14 @@ Thank you for contributing to the AI Agents Library Agent Marketplace! This guid
 
 - Copyrighted content
 - Malicious or harmful prompts
-- Personal/private information
+- Personalprivate information
 - Spam or low-effort submissions
 - Duplicate agents (check existing first)
 
 ### File Structure
 
 ```
-src/
+src
   your-agent-name.json          # Main agent file (English)
   your-agent-name.zh-CN.json    # Optional: Chinese translation
 ```
@@ -43,7 +43,7 @@ If you only provide English, our automated i18n workflow will translate to 18 la
 
 ### Agent Template
 
-Create `/src/your-agent-name.json`:
+Create `srcyour-agent-name.json`:
 
 ```json
 {
@@ -110,7 +110,7 @@ Good prompts are:
 - **Bounded**: Define scope and limitations
 - **Tested**: Verified with real queries
 
-See [Prompt Engineering Guide](./PROMPTS.md) for detailed tips.
+See [Prompt Engineering Guide](.PROMPTS.md) for detailed tips.
 
 ### Testing Checklist
 
@@ -135,17 +135,17 @@ Before submitting, test with:
 
 ```bash
 # Fork and clone
-git clone https://github.com/YOUR_USERNAME/ai-agents-library.git
+git clone https:github.comYOUR_USERNAMEai-agents-library.git
 cd ai-agents-library
 
 # Create branch
 git checkout -b add-your-agent-name
 
 # Add your agent
-# Edit src/your-agent-name.json
+# Edit srcyour-agent-name.json
 
 # Commit
-git add src/your-agent-name.json
+git add srcyour-agent-name.json
 git commit -m "feat: add Your Agent Name"
 
 # Push
@@ -232,14 +232,14 @@ Once merged:
 
 To update an existing agent:
 
-1. Create PR with changes to `src/your-agent-name.json`
+1. Create PR with changes to `srcyour-agent-name.json`
 2. Title: `feat: update Your Agent Name`
 3. Explain what changed and why
 
 ## Need Help?
 
-- 📖 Read the [Agent Creation Guide](./AGENT_GUIDE.md)
-- 🐛 Open an [Issue](https://github.com/nirholas/AI-Agents-Library/issues)
+- 📖 Read the [Agent Creation Guide](.AGENT_GUIDE.md)
+- 🐛 Open an [Issue](https:github.comsolizardkingagentsissues)
 
 ## Recognition
 

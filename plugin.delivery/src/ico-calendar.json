@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "ico-calendar",
-  "manifest": "https://plugin.delivery/ico-calendar/manifest.json",
+  "manifest": "https:plugin.deliveryico-calendarmanifest.json",
   "meta": {
     "avatar": "📅",
     "description": "Upcoming token sales from ICODrops",

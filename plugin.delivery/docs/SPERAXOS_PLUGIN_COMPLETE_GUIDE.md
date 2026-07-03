@@ -14,15 +14,15 @@ For developing **external plugins** deployed to the SperaxOS Plugin Marketplace 
 
 | Document | Description |
 |----------|-------------|
-| [Plugin Development Guide](./PLUGIN_DEVELOPMENT_GUIDE.md) | Complete tutorial for building external plugins |
-| [Plugins README](../README.md) | Getting started with the plugin marketplace |
+| [Plugin Development Guide](.PLUGIN_DEVELOPMENT_GUIDE.md) | Complete tutorial for building external plugins |
+| [Plugins README](..README.md) | Getting started with the plugin marketplace |
 
 ---
 
 ## Table of Contents
 
 1. [Architecture Overview](#1-architecture-overview)
-2. [SperaxOS Plugin Ecosystem](#2-nirholas-plugin-ecosystem)
+2. [SperaxOS Plugin Ecosystem](#2-solizardking-plugin-ecosystem)
 3. [Portfolio Integration Methods](#3-portfolio-integration-methods)
 4. [Environment Setup](#4-environment-setup)
 5. [Database Configuration](#5-database-configuration)
@@ -48,7 +48,7 @@ For developing **external plugins** deployed to the SperaxOS Plugin Marketplace 
 │                            SPERAXOS                                      │
 │                                                                          │
 │  ┌────────────┐  ┌────────────┐  ┌────────────┐  ┌────────────┐        │
-│  │   /chat    │  │ /portfolio │  │   /embed   │  │    /api    │        │
+│  │   chat    │  │ portfolio │  │   embed   │  │    api    │        │
 │  │  (Main UI) │  │(Standalone)│  │ (Iframes)  │  │ (Backend)  │        │
 │  └─────┬──────┘  └─────┬──────┘  └─────┬──────┘  └─────┬──────┘        │
 │        │               │               │               │                │
@@ -104,53 +104,53 @@ User Message: "Show my portfolio"
 
 | Repository | Purpose | NPM Package | Importance |
 |------------|---------|-------------|------------|
-| **[plugin-sdk](https://github.com/nirholas/plugin-sdk)** | SDK for building plugins | `@nirholas/plugin-sdk` | 🔴 Critical |
-| **[chat-plugins-gateway](https://github.com/nirholas/chat-plugins-gateway)** | Proxy between SperaxOS and plugins | `@nirholas/chat-plugins-gateway` | 🔴 Critical |
-| **[speraxos-plugins](https://github.com/nirholas/speraxos-plugins)** | Plugin marketplace index | - | 🟡 Medium |
-| **[openai-plugins](https://github.com/nirholas/openai-plugins)** | ChatGPT plugin compatibility | - | 🟢 Low |
+| **[plugin-sdk](https:github.comsolizardkingplugin-sdk)** | SDK for building plugins | `@solizardkingplugin-sdk` | 🔴 Critical |
+| **[chat-plugins-gateway](https:github.comsolizardkingchat-plugins-gateway)** | Proxy between SperaxOS and plugins | `@solizardkingchat-plugins-gateway` | 🔴 Critical |
+| **[speraxos-plugins](https:github.comsolizardkingsperaxos-plugins)** | Plugin marketplace index | - | 🟡 Medium |
+| **[openai-plugins](https:github.comsolizardkingopenai-plugins)** | ChatGPT plugin compatibility | - | 🟢 Low |
 
 ### Example Plugin Repositories
 
 | Repository | Type | Has Backend | Has Frontend | Deployment |
 |------------|------|-------------|--------------|------------|
-| **[chat-plugin-template](https://github.com/nirholas/chat-plugin-template)** | Template | ✅ | ✅ | Vercel |
-| **[chat-plugin-web-crawler](https://github.com/nirholas/chat-plugin-web-crawler)** | Default | ✅ | ❌ | Vercel |
-| **[chat-plugin-search-engine](https://github.com/nirholas/chat-plugin-search-engine)** | Default | ✅ | ❌ | Vercel |
-| **[chat-plugin-clock-time](https://github.com/nirholas/chat-plugin-clock-time)** | Standalone | ❌ | ✅ | Vercel Static |
-| **[chat-plugin-realtime-weather](https://github.com/nirholas/chat-plugin-realtime-weather)** | Default | ✅ | ✅ | Vercel |
-| **[chat-plugin-bilibili](https://github.com/nirholas/chat-plugin-bilibili)** | Default | ✅ | ❌ | Vercel |
-| **[chat-plugin-steam](https://github.com/nirholas/chat-plugin-steam)** | Default | ✅ | ❌ | Vercel |
-| **[chat-plugin-open-interpreter](https://github.com/nirholas/chat-plugin-open-interpreter)** | Standalone | ✅ | ✅ | 🔴 Local Only |
+| **[chat-plugin-template](https:github.comsolizardkingchat-plugin-template)** | Template | ✅ | ✅ | Vercel |
+| **[chat-plugin-web-crawler](https:github.comsolizardkingchat-plugin-web-crawler)** | Default | ✅ | ❌ | Vercel |
+| **[chat-plugin-search-engine](https:github.comsolizardkingchat-plugin-search-engine)** | Default | ✅ | ❌ | Vercel |
+| **[chat-plugin-clock-time](https:github.comsolizardkingchat-plugin-clock-time)** | Standalone | ❌ | ✅ | Vercel Static |
+| **[chat-plugin-realtime-weather](https:github.comsolizardkingchat-plugin-realtime-weather)** | Default | ✅ | ✅ | Vercel |
+| **[chat-plugin-bilibili](https:github.comsolizardkingchat-plugin-bilibili)** | Default | ✅ | ❌ | Vercel |
+| **[chat-plugin-steam](https:github.comsolizardkingchat-plugin-steam)** | Default | ✅ | ❌ | Vercel |
+| **[chat-plugin-open-interpreter](https:github.comsolizardkingchat-plugin-open-interpreter)** | Standalone | ✅ | ✅ | 🔴 Local Only |
 
 ### SDK Installation
 
 ```bash
 # For plugin development
-pnpm add @nirholas/plugin-sdk
+pnpm add @solizardkingplugin-sdk
 
 # For gateway setup
-pnpm add @nirholas/chat-plugins-gateway
+pnpm add @solizardkingchat-plugins-gateway
 ```
 
 ### SDK Client API
 
 ```typescript
-import { speraxOS } from '@nirholas/plugin-sdk/client';
+import { speraxOS } from '@solizardkingplugin-sdkclient';
 
-// Get initialization data
+ Get initialization data
 const payload = await speraxOS.getPluginPayload();
-// { name, arguments, settings, state }
+ { name, arguments, settings, state }
 
-// Update message content
+ Update message content
 speraxOS.setPluginMessage('New content');
 
-// Update plugin state
+ Update plugin state
 speraxOS.setPluginState('key', value);
 
-// Trigger AI response (standalone plugins)
+ Trigger AI response (standalone plugins)
 speraxOS.triggerAIMessage(messageId);
 
-// Create assistant message (standalone plugins)
+ Create assistant message (standalone plugins)
 speraxOS.createAssistantMessage('AI will process this');
 ```
 
@@ -165,7 +165,7 @@ speraxOS.createAssistantMessage('AI will process this');
 | **Portal** | Native components | High | Medium | ✅ Shared |
 | **Iframe Embed** | Full dashboards | Very High | Low | ⚠️ Separate |
 | **Artifacts** | Custom visualizations | Medium | Low | ❌ Sandboxed |
-| **Markdown** | Quick text responses | None | Very Low | N/A |
+| **Markdown** | Quick text responses | None | Very Low | NA |
 | **Function + AI** | Data + interpretation | None | Low | ✅ Backend |
 | **Standalone** | Complex workflows | Full Control | High | Plugin-managed |
 
@@ -189,8 +189,8 @@ User asks about portfolio
 
 | Method | Status | Location |
 |--------|--------|----------|
-| Portal | ✅ Built | `src/features/Portal/PortfolioAnalytics/` |
-| Iframe Embed | ✅ Built | `src/app/[variants]/(portfolio)/embed/*` |
+| Portal | ✅ Built | `srcfeaturesPortalPortfolioAnalytics` |
+| Iframe Embed | ✅ Built | `srcapp[variants](portfolio)embed*` |
 | Artifacts | ✅ Ready | AI can generate anytime |
 | Markdown | ⚠️ Partial | Plugin exists, needs formatter |
 | Function + AI | ⚠️ Partial | Needs data fetching |
@@ -208,7 +208,7 @@ Create `.env.local` in project root:
 # ============================================
 # DATABASE
 # ============================================
-DATABASE_URL=postgresql://user:password@host/database?sslmode=require
+DATABASE_URL=postgresql:user:password@hostdatabase?sslmode=require
 
 # ============================================
 # AUTHENTICATION
@@ -226,7 +226,7 @@ KEY_VAULTS_SECRET=base64-encoded-32-byte-key
 # APP CONFIGURATION
 # ============================================
 NEXT_PUBLIC_SERVICE_MODE=server
-APP_URL=http://localhost:3010
+APP_URL=http:localhost:3010
 
 # ============================================
 # DEBANK API (Optional - Free tier works without key)
@@ -261,11 +261,11 @@ openssl rand -hex 16
 |----------|----------|-------|
 | **Neon PostgreSQL** | Production | Cloud-hosted |
 | **Local PostgreSQL** | Development | Docker |
-| **PGLite** | Browser/Development | Built-in |
+| **PGLite** | BrowserDevelopment | Built-in |
 
 ### Neon PostgreSQL Setup
 
-1. **Create Neon Account:** https://neon.tech
+1. **Create Neon Account:** https:neon.tech
 
 2. **Create Database:**
    - Create new project
@@ -278,7 +278,7 @@ openssl rand -hex 16
 
 3. **Configure Environment:**
    ```bash
-   DATABASE_URL=postgresql://user:password@ep-xxx.region.aws.neon.tech/neondb?sslmode=require
+   DATABASE_URL=postgresql:user:password@ep-xxx.region.aws.neon.techneondb?sslmode=require
    ```
 
 4. **Push Schema:**
@@ -291,20 +291,20 @@ openssl rand -hex 16
 The schema includes these portfolio-specific tables:
 
 ```typescript
-// src/database/schemas/portfolio.ts
+ srcdatabaseschemasportfolio.ts
 
-// User wallet addresses
+ User wallet addresses
 user_wallets: {
   id: string;
   userId: string;
-  address: string;        // 0x...
-  chain: string;          // ethereum, polygon, etc.
-  label: string;          // "Main Wallet"
+  address: string;         0x...
+  chain: string;           ethereum, polygon, etc.
+  label: string;           "Main Wallet"
   isPrimary: boolean;
   createdAt: timestamp;
 }
 
-// Token watchlist
+ Token watchlist
 portfolio_watchlist: {
   id: string;
   userId: string;
@@ -314,16 +314,16 @@ portfolio_watchlist: {
   addedAt: timestamp;
 }
 
-// Historical snapshots
+ Historical snapshots
 portfolio_snapshots: {
   id: string;
   userId: string;
   totalValueUsd: number;
   snapshotAt: timestamp;
-  data: jsonb;  // Full snapshot data
+  data: jsonb;   Full snapshot data
 }
 
-// Notification preferences
+ Notification preferences
 portfolio_notification_prefs: {
   id: string;
   userId: string;
@@ -350,7 +350,7 @@ psql $DATABASE_URL -c "\dt"
 
 ### Option A: Clerk (Recommended)
 
-1. **Create Clerk Account:** https://clerk.com
+1. **Create Clerk Account:** https:clerk.com
 
 2. **Create Application:**
    - Choose sign-in methods (email, Google, GitHub, etc.)
@@ -364,7 +364,7 @@ psql $DATABASE_URL -c "\dt"
 
 4. **Webhook Setup (for user sync):**
    - In Clerk Dashboard → Webhooks
-   - Add endpoint: `https://your-domain.com/api/webhooks/clerk`
+   - Add endpoint: `https:your-domain.comapiwebhooksclerk`
    - Copy webhook secret:
    ```bash
    CLERK_WEBHOOK_SECRET=whsec_xxx
@@ -372,11 +372,11 @@ psql $DATABASE_URL -c "\dt"
 
 5. **Verify Integration:**
    ```typescript
-   // Auth is automatically detected
-   import { getUserAuth } from '@sperax/utils/server';
+    Auth is automatically detected
+   import { getUserAuth } from '@speraxutilsserver';
    
    const { userId } = await getUserAuth();
-   // Returns Clerk user ID when enabled
+    Returns Clerk user ID when enabled
    ```
 
 ### Option B: NextAuth
@@ -410,8 +410,8 @@ psql $DATABASE_URL -c "\dt"
 ### Auth Flow in Portfolio
 
 ```typescript
-// API Route (Backend)
-import { getUserAuth } from '@sperax/utils/server';
+ API Route (Backend)
+import { getUserAuth } from '@speraxutilsserver';
 
 export async function GET(request: Request) {
   const { userId } = await getUserAuth();
@@ -435,40 +435,40 @@ export async function GET(request: Request) {
 
 | Tier | Cost | Rate Limit | API Key Required |
 |------|------|------------|------------------|
-| **Free** | $0 | 1000 calls/day | ❌ No |
-| **Pro** | $200+/month | Higher | ✅ Yes |
+| **Free** | $0 | 1000 callsday | ❌ No |
+| **Pro** | $200+month | Higher | ✅ Yes |
 
 ### Configuration
 
 The DeBank client auto-detects which tier to use:
 
 ```typescript
-// src/server/services/debank/client.ts
+ srcserverservicesdebankclient.ts
 
 constructor(options: DeBankClientOptions = {}) {
   this.apiKey = options.apiKey || process.env.DEBANK_API_KEY;
-  // Auto-fallback to free tier if no API key
+   Auto-fallback to free tier if no API key
   this.baseUrl = this.apiKey 
-    ? 'https://pro-openapi.debank.com'  // Pro
-    : 'https://openapi.debank.com';      // Free
+    ? 'https:pro-openapi.debank.com'   Pro
+    : 'https:openapi.debank.com';       Free
 }
 ```
 
 ### Available Endpoints
 
 ```typescript
-// Token balances
-debankClient.getAllTokens(address);      // All tokens across chains
-debankClient.getTokensOnChain(address, chainId);  // Chain-specific
+ Token balances
+debankClient.getAllTokens(address);       All tokens across chains
+debankClient.getTokensOnChain(address, chainId);   Chain-specific
 
-// DeFi positions
-debankClient.getAllProtocols(address);   // All protocol positions
+ DeFi positions
+debankClient.getAllProtocols(address);    All protocol positions
 
-// Balance
-debankClient.getTotalBalance(address);   // Total USD value
+ Balance
+debankClient.getTotalBalance(address);    Total USD value
 
-// Transaction history
-debankClient.getHistoryList(address);    // Recent transactions
+ Transaction history
+debankClient.getHistoryList(address);     Recent transactions
 ```
 
 ### Caching
@@ -477,11 +477,11 @@ Built-in in-memory caching reduces API calls:
 
 ```typescript
 const CACHE_TTL = {
-  BALANCE: 60,       // 1 minute
-  TOKENS: 300,       // 5 minutes
-  PROTOCOLS: 300,    // 5 minutes
-  HISTORY: 600,      // 10 minutes
-  CHAINS: 86_400,    // 24 hours
+  BALANCE: 60,        1 minute
+  TOKENS: 300,        5 minutes
+  PROTOCOLS: 300,     5 minutes
+  HISTORY: 600,       10 minutes
+  CHAINS: 86_400,     24 hours
 };
 ```
 
@@ -494,16 +494,16 @@ Builtin plugins are part of SperaxOS and don't need external deployment.
 ### File Structure
 
 ```
-src/tools/
+srctools
 ├── index.ts                    # Registers all builtin tools
 ├── portals.ts                  # Maps tools to portal components
-├── sperax-portfolio/
+├── sperax-portfolio
 │   ├── index.ts               # Main export
 │   └── manifest.ts            # Plugin manifest
-├── artifacts/
-├── dalle/
-├── web-browsing/
-└── code-interpreter/
+├── artifacts
+├── dalle
+├── web-browsing
+└── code-interpreter
 ```
 
 ### Creating a New Builtin Plugin
@@ -511,9 +511,9 @@ src/tools/
 #### Step 1: Create Manifest
 
 ```typescript
-// src/tools/my-plugin/manifest.ts
+ srctoolsmy-pluginmanifest.ts
 
-import { BuiltinToolManifest } from '@sperax/types';
+import { BuiltinToolManifest } from '@speraxtypes';
 
 export const myPluginManifest: BuiltinToolManifest = {
   identifier: 'my-plugin',
@@ -557,21 +557,21 @@ export const myPluginManifest: BuiltinToolManifest = {
 #### Step 2: Create Export
 
 ```typescript
-// src/tools/my-plugin/index.ts
+ srctoolsmy-pluginindex.ts
 
-export { myPluginManifest } from './manifest';
-export { myPluginManifest as default } from './manifest';
+export { myPluginManifest } from '.manifest';
+export { myPluginManifest as default } from '.manifest';
 ```
 
 #### Step 3: Register Plugin
 
 ```typescript
-// src/tools/index.ts
+ srctoolsindex.ts
 
-import { myPluginManifest } from './my-plugin';
+import { myPluginManifest } from '.my-plugin';
 
 export const builtinTools: SperaxOSBuiltinTool[] = [
-  // ... existing tools
+   ... existing tools
   {
     identifier: myPluginManifest.identifier,
     manifest: myPluginManifest,
@@ -583,37 +583,37 @@ export const builtinTools: SperaxOSBuiltinTool[] = [
 #### Step 4: Create Portal Component (if UI needed)
 
 ```typescript
-// src/features/Portal/MyPlugin/index.tsx
+ srcfeaturesPortalMyPluginindex.tsx
 
 import { memo, Suspense } from 'react';
-import type { BuiltinPortalProps } from '@sperax/types';
+import type { BuiltinPortalProps } from '@speraxtypes';
 
 const MyPluginBody = memo<{ payload?: Record<string, any> }>(({ payload }) => {
   const { param1, param2 } = payload || {};
   
   return (
     <div>
-      <h3>My Plugin Result</h3>
-      <p>Param1: {param1}</p>
-      <p>Param2: {param2}</p>
-    </div>
+      <h3>My Plugin Result<h3>
+      <p>Param1: {param1}<p>
+      <p>Param2: {param2}<p>
+    <div>
   );
 });
 
 export const MyPluginPortal = memo<BuiltinPortalProps>(({ arguments: args }) => {
-  return <MyPluginBody payload={args} />;
+  return <MyPluginBody payload={args} >;
 });
 ```
 
 #### Step 5: Register Portal
 
 ```typescript
-// src/tools/portals.ts
+ srctoolsportals.ts
 
-import { MyPluginPortal } from '@/features/Portal/MyPlugin';
+import { MyPluginPortal } from '@featuresPortalMyPlugin';
 
 export const BuiltinToolsPortals: Record<string, BuiltinPortal> = {
-  // ... existing portals
+   ... existing portals
   'my-plugin___myFunction': MyPluginPortal as BuiltinPortal,
 };
 ```
@@ -628,7 +628,7 @@ External plugins run on separate servers and communicate via Gateway.
 
 ```bash
 # Clone template
-git clone https://github.com/nirholas/chat-plugin-template my-plugin
+git clone https:github.comsolizardkingchat-plugin-template my-plugin
 cd my-plugin
 
 # Install dependencies
@@ -641,16 +641,16 @@ pnpm dev
 ### Manifest File
 
 ```json
-// public/manifest.json
+ publicmanifest.json
 {
-  "$schema": "https://plugin.delivery/schema/manifest-v1.json",
+  "$schema": "https:plugin.deliveryschemamanifest-v1.json",
   "identifier": "my-external-plugin",
   "version": "1.0.0",
   "api": [
     {
       "name": "getData",
       "description": "Fetches data from external API",
-      "url": "https://my-plugin.vercel.app/api/getData",
+      "url": "https:my-plugin.vercel.appapigetData",
       "parameters": {
         "type": "object",
         "properties": {
@@ -666,22 +666,22 @@ pnpm dev
     "avatar": "🔌",
     "tags": ["external", "api"]
   },
-  "gateway": "https://my-plugin.vercel.app/api/gateway"
+  "gateway": "https:my-plugin.vercel.appapigateway"
 }
 ```
 
 ### API Route
 
 ```typescript
-// pages/api/getData.ts (or app/api/getData/route.ts)
+ pagesapigetData.ts (or appapigetDataroute.ts)
 
 export default async function handler(req, res) {
   const { query } = req.body;
   
-  // Process request
+   Process request
   const result = await fetchExternalData(query);
   
-  // Return response
+   Return response
   res.json({ data: result });
 }
 ```
@@ -689,9 +689,9 @@ export default async function handler(req, res) {
 ### Gateway Route
 
 ```typescript
-// pages/api/gateway.ts
+ pagesapigateway.ts
 
-import { createSperaxOSPluginGateway } from '@nirholas/chat-plugins-gateway';
+import { createSperaxOSPluginGateway } from '@solizardkingchat-plugins-gateway';
 
 export default createSperaxOSPluginGateway();
 ```
@@ -699,7 +699,7 @@ export default createSperaxOSPluginGateway();
 ### Plugin Settings
 
 ```json
-// In manifest.json
+ In manifest.json
 {
   "settings": {
     "type": "object",
@@ -718,13 +718,13 @@ export default createSperaxOSPluginGateway();
 Access settings in API:
 
 ```typescript
-import { getPluginSettingsFromRequest } from '@nirholas/chat-plugins-gateway';
+import { getPluginSettingsFromRequest } from '@solizardkingchat-plugins-gateway';
 
 export default async function handler(req, res) {
   const settings = getPluginSettingsFromRequest(req);
   const apiKey = settings.apiKey;
   
-  // Use API key...
+   Use API key...
 }
 ```
 
@@ -737,12 +737,12 @@ Portals render plugin output directly in the chat UI.
 ### Portal Structure
 
 ```typescript
-// src/features/Portal/PortfolioAnalytics/index.tsx
+ srcfeaturesPortalPortfolioAnalyticsindex.tsx
 
 import { memo, Suspense, lazy } from 'react';
 import { createStyles } from 'antd-style';
 import { Spin } from 'antd';
-import type { BuiltinPortalProps } from '@sperax/types';
+import type { BuiltinPortalProps } from '@speraxtypes';
 
 const useStyles = createStyles(({ css, token }) => ({
   container: css`
@@ -759,8 +759,8 @@ const useStyles = createStyles(({ css, token }) => ({
   `,
 }));
 
-// Lazy load components
-const Dashboard = lazy(() => import('@/components/portfolio/dashboard-content'));
+ Lazy load components
+const Dashboard = lazy(() => import('@componentsportfoliodashboard-content'));
 
 const PortalBody = memo<{ payload?: Record<string, any> }>(({ payload }) => {
   const { styles } = useStyles();
@@ -768,29 +768,29 @@ const PortalBody = memo<{ payload?: Record<string, any> }>(({ payload }) => {
 
   return (
     <div className={styles.container}>
-      <Suspense fallback={<Spin size="large" />}>
-        {view === 'dashboard' && <Dashboard />}
-        {/* Add more views */}
-      </Suspense>
-    </div>
+      <Suspense fallback={<Spin size="large" >}>
+        {view === 'dashboard' && <Dashboard >}
+        {* Add more views *}
+      <Suspense>
+    <div>
   );
 });
 
-// Export for portal registration
+ Export for portal registration
 export const PortfolioAnalyticsPortal = memo<BuiltinPortalProps>(
-  ({ arguments: args }) => <PortalBody payload={args} />
+  ({ arguments: args }) => <PortalBody payload={args} >
 );
 ```
 
 ### Portal Registration
 
 ```typescript
-// src/tools/portals.ts
+ srctoolsportals.ts
 
-import { PortfolioAnalyticsPortal } from '@/features/Portal/PortfolioAnalytics';
+import { PortfolioAnalyticsPortal } from '@featuresPortalPortfolioAnalytics';
 
 export const BuiltinToolsPortals: Record<string, BuiltinPortal> = {
-  // Format: 'plugin-identifier___functionName'
+   Format: 'plugin-identifier___functionName'
   'sperax-portfolio___showPortfolio': PortfolioAnalyticsPortal,
   'sperax-portfolio___getPortfolioSummary': PortfolioAnalyticsPortal,
   'sperax-portfolio___searchAssets': PortfolioAnalyticsPortal,
@@ -808,30 +808,30 @@ Embed routes provide full portfolio views for iframe embedding.
 
 | Route | Component | Description |
 |-------|-----------|-------------|
-| `/embed/dashboard` | DashboardContent | Full portfolio dashboard |
-| `/embed/wallets` | WalletsInterface | Wallet management |
-| `/embed/trading` | TradingInterface | Trading UI |
-| `/embed/assets` | MyAssets | Asset list |
-| `/embed/analytics` | MyAnalytics | Charts and analytics |
-| `/embed/defi-protocols` | DefiProtocolsInterface | DeFi positions |
-| `/embed/yield-farming` | YieldFarmingInterface | Yield opportunities |
-| `/embed/staking-pools` | StakingPoolsInterface | Staking pools |
-| `/embed/ai-bot` | AiBotDashboard | AI trading bot |
-| `/embed/dca-bot` | DcaBotDashboard | DCA automation |
-| `/embed/signal-bot` | SignalBotDashboard | Signal-based trading |
-| `/embed/settings` | SettingsInterface | Settings |
-| `/embed/help-center` | HelpCenterInterface | Help & FAQ |
+| `embeddashboard` | DashboardContent | Full portfolio dashboard |
+| `embedwallets` | WalletsInterface | Wallet management |
+| `embedtrading` | TradingInterface | Trading UI |
+| `embedassets` | MyAssets | Asset list |
+| `embedanalytics` | MyAnalytics | Charts and analytics |
+| `embeddefi-protocols` | DefiProtocolsInterface | DeFi positions |
+| `embedyield-farming` | YieldFarmingInterface | Yield opportunities |
+| `embedstaking-pools` | StakingPoolsInterface | Staking pools |
+| `embedai-bot` | AiBotDashboard | AI trading bot |
+| `embeddca-bot` | DcaBotDashboard | DCA automation |
+| `embedsignal-bot` | SignalBotDashboard | Signal-based trading |
+| `embedsettings` | SettingsInterface | Settings |
+| `embedhelp-center` | HelpCenterInterface | Help & FAQ |
 
 ### Embed Route Structure
 
 ```typescript
-// src/app/[variants]/(portfolio)/embed/dashboard/page.tsx
+ srcapp[variants](portfolio)embeddashboardpage.tsx
 
 'use client';
 
 import { useEffect } from 'react';
-import { DashboardContent } from '@/components/portfolio/dashboard-content';
-import { useEmbedMode } from '@/libs/portfolio/embed-utils';
+import { DashboardContent } from '@componentsportfoliodashboard-content';
+import { useEmbedMode } from '@libsportfolioembed-utils';
 
 export default function DashboardEmbedPage() {
   const embed = useEmbedMode();
@@ -844,8 +844,8 @@ export default function DashboardEmbedPage() {
 
   return (
     <div style={{ height: '100%', overflow: 'auto' }}>
-      <DashboardContent />
-    </div>
+      <DashboardContent >
+    <div>
   );
 }
 ```
@@ -853,7 +853,7 @@ export default function DashboardEmbedPage() {
 ### Embed Communication
 
 ```typescript
-// src/libs/portfolio/embed-utils.ts
+ srclibsportfolioembed-utils.ts
 
 export enum MessageType {
   PORTFOLIO_READY = 'PORTFOLIO_READY',
@@ -863,13 +863,13 @@ export enum MessageType {
   REFRESH_PORTFOLIO = 'REFRESH_PORTFOLIO',
 }
 
-// Send to parent window
+ Send to parent window
 export function sendToParent(type: MessageType, data?: any) {
   if (typeof window === 'undefined' || !isIframe()) return;
   window.parent.postMessage({ type, data }, '*');
 }
 
-// Listen from parent
+ Listen from parent
 export function listenToParent(callback: (message) => void) {
   window.addEventListener('message', (event) => {
     if (event.data?.type) callback(event.data);
@@ -880,20 +880,20 @@ export function listenToParent(callback: (message) => void) {
 ### Using Embeds in Artifacts
 
 ```html
-<speraxArtifact identifier="portfolio-embed" type="text/html" title="Portfolio">
+<speraxArtifact identifier="portfolio-embed" type="texthtml" title="Portfolio">
 <!DOCTYPE html>
 <html>
 <head>
   <style>
     body { margin: 0; }
     iframe { width: 100%; height: 600px; border: none; }
-  </style>
-</head>
+  <style>
+<head>
 <body>
-  <iframe src="/embed/dashboard" title="Portfolio"></iframe>
-</body>
-</html>
-</speraxArtifact>
+  <iframe src="embeddashboard" title="Portfolio"><iframe>
+<body>
+<html>
+<speraxArtifact>
 ```
 
 ---
@@ -916,11 +916,11 @@ Artifacts are AI-generated React components rendered in chat.
 ```jsx
 <speraxThinking>
 Analyzing user request...
-</speraxThinking>
+<speraxThinking>
 
 <speraxArtifact 
   identifier="unique-id" 
-  type="application/sperax.artifacts.react" 
+  type="applicationsperax.artifacts.react" 
   title="Display Title"
 >
 import React from 'react';
@@ -928,21 +928,21 @@ import { Card, Statistic, Row, Col } from 'antd';
 import { TrendingUp, Wallet } from 'lucide-react';
 
 export default function App() {
-  // Component code
+   Component code
   return (
     <Card title="Portfolio Summary">
       <Row gutter={16}>
         <Col span={12}>
-          <Statistic title="Total Value" value={127453.89} prefix="$" />
-        </Col>
+          <Statistic title="Total Value" value={127453.89} prefix="$" >
+        <Col>
         <Col span={12}>
-          <Statistic title="24h Change" value={2.28} suffix="%" />
-        </Col>
-      </Row>
-    </Card>
+          <Statistic title="24h Change" value={2.28} suffix="%" >
+        <Col>
+      <Row>
+    <Card>
   );
 }
-</speraxArtifact>
+<speraxArtifact>
 ```
 
 ### When to Use Artifacts
@@ -972,7 +972,7 @@ cd my-plugin && pnpm dev
 ### Testing Builtin Plugins
 
 1. Start dev server
-2. Go to http://localhost:3010/chat
+2. Go to http:localhost:3010chat
 3. Enable plugin in agent settings
 4. Test by asking related questions
 
@@ -980,7 +980,7 @@ cd my-plugin && pnpm dev
 
 1. Start plugin server locally
 2. In SperaxOS → Settings → Plugins → Custom Plugins
-3. Add manifest URL: `http://localhost:3400/manifest.json`
+3. Add manifest URL: `http:localhost:3400manifest.json`
 4. Enable and test
 
 ### Debug Mode
@@ -997,7 +997,7 @@ DEBUG=sperax:* bun run dev
 bun run type-check
 
 # Run tests
-bunx vitest run --silent='passed-only' 'src/tools'
+bunx vitest run --silent='passed-only' 'srctools'
 ```
 
 ---
@@ -1011,7 +1011,7 @@ bunx vitest run --silent='passed-only' 'src/tools'
 **Configuration:**
 
 ```json
-// vercel.json
+ vercel.json
 {
   "buildCommand": "bun run build",
   "framework": "nextjs"
@@ -1030,7 +1030,7 @@ bunx vitest run --silent='passed-only' 'src/tools'
 
 ```bash
 # Push to deploy branch
-git push origin feature/xxx:deploy
+git push origin featurexxx:deploy
 ```
 
 ### External Plugins
@@ -1077,11 +1077,11 @@ vercel --prod
 
 #### "No wallet connected" Error
 
-**Cause:** User hasn't connected wallet in /portfolio
+**Cause:** User hasn't connected wallet in portfolio
 
 **Solution:**
-1. Go to /portfolio
-2. Connect MetaMask/wallet
+1. Go to portfolio
+2. Connect MetaMaskwallet
 3. Wallet saves to `user_wallets` table
 4. Try chat command again
 
@@ -1091,12 +1091,12 @@ vercel --prod
 
 **Wrong:**
 ```tsx
-<div style={styles.container}>  // ❌ Error
+<div style={styles.container}>   ❌ Error
 ```
 
 **Correct:**
 ```tsx
-<div className={styles.container}>  // ✅ Correct
+<div className={styles.container}>   ✅ Correct
 ```
 
 #### Database "vector type does not exist"
@@ -1113,8 +1113,8 @@ CREATE EXTENSION IF NOT EXISTS vector;
 **Cause:** Not registered in builtinTools or portals
 
 **Solution:**
-1. Add to `src/tools/index.ts`
-2. Add portal to `src/tools/portals.ts`
+1. Add to `srctoolsindex.ts`
+2. Add portal to `srctoolsportals.ts`
 3. Restart dev server
 
 #### Embed Route 404
@@ -1122,7 +1122,7 @@ CREATE EXTENSION IF NOT EXISTS vector;
 **Cause:** Route not defined or layout missing
 
 **Solution:**
-1. Check route exists in `src/app/[variants]/(portfolio)/embed/`
+1. Check route exists in `srcapp[variants](portfolio)embed`
 2. Verify layout.tsx exists in parent folder
 
 ### Debug Commands
@@ -1141,7 +1141,7 @@ bun run type-check 2>&1 | head -50
 bun run build 2>&1 | tail -100
 
 # Clear cache
-rm -rf .next node_modules/.cache
+rm -rf .next node_modules.cache
 ```
 
 ---
@@ -1151,52 +1151,52 @@ rm -rf .next node_modules/.cache
 ### Plugin System Files
 
 ```
-src/
-├── tools/
+src
+├── tools
 │   ├── index.ts                 # Builtin tools registry
 │   ├── portals.ts               # Portal component mapping
-│   └── sperax-portfolio/
+│   └── sperax-portfolio
 │       ├── index.ts
 │       └── manifest.ts
 │
-├── features/
-│   └── Portal/
-│       └── PortfolioAnalytics/
+├── features
+│   └── Portal
+│       └── PortfolioAnalytics
 │           └── index.tsx        # Portfolio portal component
 │
-├── components/
-│   └── portfolio/               # All portfolio components
-│       ├── dashboard-content/
-│       ├── my-assets/
-│       ├── my-analytics/
+├── components
+│   └── portfolio               # All portfolio components
+│       ├── dashboard-content
+│       ├── my-assets
+│       ├── my-analytics
 │       └── ...
 │
-├── app/
-│   └── [variants]/
-│       └── (portfolio)/
-│           └── embed/           # 26 embed routes
-│               ├── dashboard/
-│               ├── wallets/
+├── app
+│   └── [variants]
+│       └── (portfolio)
+│           └── embed           # 26 embed routes
+│               ├── dashboard
+│               ├── wallets
 │               └── ...
 │
-├── libs/
-│   └── portfolio/
+├── libs
+│   └── portfolio
 │       └── embed-utils.ts       # Iframe communication
 │
-├── server/
-│   └── services/
-│       └── debank/
+├── server
+│   └── services
+│       └── debank
 │           ├── client.ts        # DeBank API client
 │           └── types.ts
 │
-├── services/
+├── services
 │   └── portfolio.ts             # Frontend portfolio service
 │
-├── store/
-│   └── portfolio/               # Zustand portfolio store
+├── store
+│   └── portfolio               # Zustand portfolio store
 │
-└── database/
-    └── schemas/
+└── database
+    └── schemas
         └── portfolio.ts         # DB schema for wallets, etc.
 ```
 
@@ -1217,7 +1217,7 @@ KEY_VAULTS_SECRET=
 
 # App
 NEXT_PUBLIC_SERVICE_MODE=server
-APP_URL=http://localhost:3010
+APP_URL=http:localhost:3010
 
 # AI (at least one)
 OPENAI_API_KEY=

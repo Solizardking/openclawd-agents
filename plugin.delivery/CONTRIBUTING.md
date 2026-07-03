@@ -10,8 +10,8 @@ Thank you for your interest in contributing to the SperaxOS Plugin Delivery ecos
 
 | File | Location | Required |
 |------|----------|----------|
-| Plugin definition | `src/your-plugin.json` | ✅ Yes |
-| Locale file | `locales/your-plugin.en-US.json` | ✅ Yes |
+| Plugin definition | `srcyour-plugin.json` | ✅ Yes |
+| Locale file | `localesyour-plugin.en-US.json` | ✅ Yes |
 
 Then run:
 ```bash
@@ -37,7 +37,7 @@ See [Submitting a Plugin](#submitting-a-plugin) for full details.
 
 ## Code of Conduct
 
-Be respectful, inclusive, and constructive. We're building tools for the crypto/DeFi community together.
+Be respectful, inclusive, and constructive. We're building tools for the cryptoDeFi community together.
 
 ---
 
@@ -45,14 +45,14 @@ Be respectful, inclusive, and constructive. We're building tools for the crypto/
 
 ### Prerequisites
 
-- [Bun](https://bun.sh) v1.0+
-- [Node.js](https://nodejs.org) v18+ (for compatibility)
+- [Bun](https:bun.sh) v1.0+
+- [Node.js](https:nodejs.org) v18+ (for compatibility)
 - Git
 
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/nirholas/plugin.delivery.git
+git clone https:github.comsolizardkingplugin.delivery.git
 cd plugins
 bun install
 ```
@@ -60,15 +60,15 @@ bun install
 ### Project Structure
 
 ```
-plugins/
-├── packages/
-│   ├── sdk/          # @sperax/plugin-sdk
-│   └── gateway/      # @sperax/chat-plugins-gateway
-├── templates/        # Plugin starter templates
-├── docs/             # Documentation
-├── public/           # Plugin index files
-├── src/              # Plugin source files
-└── scripts/          # Build scripts
+plugins
+├── packages
+│   ├── sdk          # @speraxplugin-sdk
+│   └── gateway      # @speraxchat-plugins-gateway
+├── templates        # Plugin starter templates
+├── docs             # Documentation
+├── public           # Plugin index files
+├── src              # Plugin source files
+└── scripts          # Build scripts
 ```
 
 ---
@@ -93,7 +93,7 @@ bun run build
 bun run dev
 ```
 
-This starts a local Vercel dev server at `http://localhost:3000`.
+This starts a local Vercel dev server at `http:localhost:3000`.
 
 ---
 
@@ -101,21 +101,21 @@ This starts a local Vercel dev server at `http://localhost:3000`.
 
 ### Option 1: Via GitHub Issue
 
-1. Create a [Plugin Submission](https://github.com/nirholas/plugin.delivery/issues/new?template=plugin_submission.md) issue
+1. Create a [Plugin Submission](https:github.comsolizardkingplugin.deliveryissuesnew?template=plugin_submission.md) issue
 2. Provide your manifest URL and details
 3. We'll review and add it to the index
 
 ### Option 2: Via Pull Request
 
 1. Fork the repository
-2. Add your plugin to `src/your-plugin.json`:
+2. Add your plugin to `srcyour-plugin.json`:
 
 ```json
 {
   "identifier": "your-plugin",
   "author": "your-name",
   "createdAt": "2025-01-01",
-  "manifest": "https://your-domain.com/manifest.json",
+  "manifest": "https:your-domain.commanifest.json",
   "meta": {
     "title": "Your Plugin",
     "description": "What it does",
@@ -142,10 +142,10 @@ This starts a local Vercel dev server at `http://localhost:3000`.
 
 ### Branch Naming
 
-- `feature/description` - New features
-- `fix/description` - Bug fixes
-- `docs/description` - Documentation
-- `plugin/name` - New plugins
+- `featuredescription` - New features
+- `fixdescription` - Bug fixes
+- `docsdescription` - Documentation
+- `pluginname` - New plugins
 
 ### Commit Messages
 
@@ -174,7 +174,7 @@ plugin: add dexscreener integration
 
 - Use strict mode
 - Prefer `const` over `let`
-- Use async/await over promises
+- Use asyncawait over promises
 - Export types explicitly
 
 ### JSON
@@ -193,8 +193,8 @@ plugin: add dexscreener integration
 
 ## Questions?
 
-- GitHub Issues: [github.com/nirholas/plugins/issues](https://github.com/nirholas/plugin.delivery/issues)
-- Twitter/X: [@nichxbt](https://x.com/nichxbt)
+- GitHub Issues: [github.comsolizardkingplugin.deliveryissues](https:github.comsolizardkingplugin.deliveryissues)
+- TwitterX: [@nichxbt](https:x.comnichxbt)
 
 ---
 

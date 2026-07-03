@@ -4,7 +4,7 @@ Build and deploy your first SperaxOS plugin in under 10 minutes.
 
 ## Prerequisites
 
-- [Bun](https://bun.sh) or Node.js 18+
+- [Bun](https:bun.sh) or Node.js 18+
 - A code editor (VS Code recommended)
 - Basic TypeScript knowledge
 
@@ -14,10 +14,10 @@ Build and deploy your first SperaxOS plugin in under 10 minutes.
 
 | I want to... | Use this type | Template |
 |--------------|---------------|----------|
-| Return data for AI to explain | **Default** | `templates/default` |
-| Show formatted text/tables | **Markdown** | `templates/markdown` |
-| Build interactive UI | **Standalone** | `templates/standalone` |
-| Use existing OpenAPI spec | **OpenAPI** | `templates/openapi` |
+| Return data for AI to explain | **Default** | `templatesdefault` |
+| Show formatted texttables | **Markdown** | `templatesmarkdown` |
+| Build interactive UI | **Standalone** | `templatesstandalone` |
+| Use existing OpenAPI spec | **OpenAPI** | `templatesopenapi` |
 
 ---
 
@@ -27,11 +27,11 @@ Build and deploy your first SperaxOS plugin in under 10 minutes.
 
 ```bash
 # Clone the plugins repo
-git clone https://github.com/nirholas/plugin.delivery.git
+git clone https:github.comsolizardkingplugin.delivery.git
 cd plugins
 
 # Copy a template
-cp -r templates/default my-plugin
+cp -r templatesdefault my-plugin
 cd my-plugin
 
 # Install dependencies
@@ -43,7 +43,7 @@ bun install
 ```bash
 mkdir my-plugin && cd my-plugin
 bun init -y
-bun add @sperax/plugin-sdk
+bun add @speraxplugin-sdk
 ```
 
 ---
@@ -54,13 +54,13 @@ Every plugin needs a `manifest.json`:
 
 ```json
 {
-  "$schema": "https://plugin.delivery/schema.json",
+  "$schema": "https:plugin.deliveryschema.json",
   "identifier": "my-plugin",
   "api": [
     {
       "name": "myFunction",
       "description": "What this function does - be descriptive for the AI",
-      "url": "https://my-plugin.vercel.app/api/endpoint",
+      "url": "https:my-plugin.vercel.appapiendpoint",
       "parameters": {
         "type": "object",
         "properties": {
@@ -98,7 +98,7 @@ Every plugin needs a `manifest.json`:
 
 ## Step 4: Implement Your API
 
-Create `api/endpoint.ts`:
+Create `apiendpoint.ts`:
 
 ```typescript
 export const config = {
@@ -106,14 +106,14 @@ export const config = {
 };
 
 export default async function handler(req: Request) {
-  // Parse the request body
+   Parse the request body
   const body = await req.json();
   const { param1 } = body;
 
-  // Your logic here
+   Your logic here
   const result = await doSomething(param1);
 
-  // Return JSON response
+   Return JSON response
   return Response.json({
     success: true,
     data: result,
@@ -121,7 +121,7 @@ export default async function handler(req: Request) {
 }
 
 async function doSomething(input: string) {
-  // Your implementation
+   Your implementation
   return `Processed: ${input}`;
 }
 ```
@@ -154,14 +154,14 @@ For **Markdown** plugins, return formatted text:
 
 ```bash
 bun dev
-# Server runs at http://localhost:3400
+# Server runs at http:localhost:3400
 ```
 
 ### Test Your Endpoint
 
 ```bash
-curl -X POST http://localhost:3400/api/endpoint \
-  -H "Content-Type: application/json" \
+curl -X POST http:localhost:3400apiendpoint \
+  -H "Content-Type: applicationjson" \
   -d '{"param1": "test"}'
 ```
 
@@ -169,7 +169,7 @@ curl -X POST http://localhost:3400/api/endpoint \
 
 1. Open SperaxOS
 2. Go to **Plugin Settings** → **Add Custom Plugin**
-3. Enter: `http://localhost:3400/manifest.json`
+3. Enter: `http:localhost:3400manifest.json`
 4. Enable the plugin
 5. Chat: "Use my-plugin to..." 
 
@@ -195,7 +195,7 @@ After deployment, update `manifest.json` with production URLs:
 {
   "api": [
     {
-      "url": "https://my-plugin.vercel.app/api/endpoint"
+      "url": "https:my-plugin.vercel.appapiendpoint"
     }
   ]
 }
@@ -207,22 +207,22 @@ After deployment, update `manifest.json` with production URLs:
 
 ### Option A: Submit via GitHub Issue
 
-1. Go to [github.com/nirholas/plugins/issues](https://github.com/nirholas/plugin.delivery/issues)
+1. Go to [github.comsolizardkingplugin.deliveryissues](https:github.comsolizardkingplugin.deliveryissues)
 2. Click "New Issue" → "Plugin Submission"
 3. Fill in your plugin details
 
 ### Option B: Submit via Pull Request
 
-1. Fork [github.com/nirholas/plugins](https://github.com/nirholas/plugin.delivery)
+1. Fork [github.comsolizardkingplugin.delivery](https:github.comsolizardkingplugin.delivery)
 
-2. Add your plugin to `src/my-plugin.json`:
+2. Add your plugin to `srcmy-plugin.json`:
 
 ```json
 {
   "identifier": "my-plugin",
   "author": "your-github-username",
   "createdAt": "2025-01-01",
-  "manifest": "https://my-plugin.vercel.app/manifest.json",
+  "manifest": "https:my-plugin.vercel.appmanifest.json",
   "meta": {
     "avatar": "🔌",
     "title": "My Plugin",
@@ -233,7 +233,7 @@ After deployment, update `manifest.json` with production URLs:
 }
 ```
 
-3. **⚠️ REQUIRED: Create locale file** `locales/my-plugin.en-US.json`:
+3. **⚠️ REQUIRED: Create locale file** `localesmy-plugin.en-US.json`:
 
 ```json
 {
@@ -247,7 +247,7 @@ After deployment, update `manifest.json` with production URLs:
 
 4. Run `bun run format` to generate all translations (requires `OPENAI_API_KEY`)
 
-5. Submit PR with both `src/my-plugin.json` and `locales/my-plugin.*.json` files
+5. Submit PR with both `srcmy-plugin.json` and `localesmy-plugin.*.json` files
 
 ---
 
@@ -256,12 +256,12 @@ After deployment, update `manifest.json` with production URLs:
 ### Crypto Price Plugin
 
 ```typescript
-// api/price.ts
+ apiprice.ts
 export default async function handler(req: Request) {
   const { coin } = await req.json();
   
   const res = await fetch(
-    `https://api.coingecko.com/api/v3/simple/price?ids=${coin}&vs_currencies=usd&include_24hr_change=true`
+    `https:api.coingecko.comapiv3simpleprice?ids=${coin}&vs_currencies=usd&include_24hr_change=true`
   );
   const data = await res.json();
   
@@ -276,7 +276,7 @@ export default async function handler(req: Request) {
 ### Weather Plugin (Markdown)
 
 ```typescript
-// api/weather.ts
+ apiweather.ts
 export default async function handler(req: Request) {
   const { city } = await req.json();
   
@@ -287,7 +287,7 @@ export default async function handler(req: Request) {
 ## Weather in ${city}
 
 🌡️ **Temperature:** ${weather.temp}°C
-💨 **Wind:** ${weather.wind} km/h
+💨 **Wind:** ${weather.wind} kmh
 💧 **Humidity:** ${weather.humidity}%
     `.trim()
   });
@@ -326,7 +326,7 @@ export default async function handler(req: Request) {
     });
   }
   
-  // ... rest of handler
+   ... rest of handler
   
   return Response.json(data, {
     headers: {
@@ -340,17 +340,17 @@ export default async function handler(req: Request) {
 
 ## Next Steps
 
-- 📖 [Full Plugin Development Guide](./PLUGIN_DEVELOPMENT_GUIDE.md)
-- 🎨 [Plugin Types Deep Dive](./PLUGIN_TYPES.md)
-- 📋 [Manifest Reference](./PLUGIN_MANIFEST.md)
-- 💬 [Communication Guide](./COMMUNICATION_GUIDE.md) (for Standalone plugins)
+- 📖 [Full Plugin Development Guide](.PLUGIN_DEVELOPMENT_GUIDE.md)
+- 🎨 [Plugin Types Deep Dive](.PLUGIN_TYPES.md)
+- 📋 [Manifest Reference](.PLUGIN_MANIFEST.md)
+- 💬 [Communication Guide](.COMMUNICATION_GUIDE.md) (for Standalone plugins)
 
 ---
 
 ## Need Help?
 
-- GitHub Issues: [github.com/nirholas/plugins/issues](https://github.com/nirholas/plugin.delivery/issues)
-- Twitter/X: [@nichxbt](https://x.com/nichxbt)
+- GitHub Issues: [github.comsolizardkingplugin.deliveryissues](https:github.comsolizardkingplugin.deliveryissues)
+- TwitterX: [@nichxbt](https:x.comnichxbt)
 
 ---
 
@@ -362,19 +362,19 @@ In addition to the templates provided in this repository, you can learn about pl
 
 | Template | Type | Description | Location |
 |----------|------|-------------|----------|
-| **Default** | `default` | Standard plugin with backend API | `templates/default/` |
-| **Markdown** | `markdown` | Returns formatted Markdown | `templates/markdown/` |
-| **Standalone** | `standalone` | Interactive React application | `templates/standalone/` |
-| **OpenAPI** | `default` | Uses OpenAPI specification | `templates/openapi/` |
-| **Basic** | `default` | Minimal starter template | `templates/basic/` |
-| **Settings** | `default` | Plugin with user settings | `templates/settings/` |
+| **Default** | `default` | Standard plugin with backend API | `templatesdefault` |
+| **Markdown** | `markdown` | Returns formatted Markdown | `templatesmarkdown` |
+| **Standalone** | `standalone` | Interactive React application | `templatesstandalone` |
+| **OpenAPI** | `default` | Uses OpenAPI specification | `templatesopenapi` |
+| **Basic** | `default` | Minimal starter template | `templatesbasic` |
+| **Settings** | `default` | Plugin with user settings | `templatessettings` |
 
 ### Example Plugins
 
 | Plugin | Type | Description | Location |
 |--------|------|-------------|----------|
-| **CoinGecko** | OpenAPI | Cryptocurrency price data | `public/openai/coingecko/` |
-| **DeFiLlama** | OpenAPI | DeFi protocol analytics | `public/defillama/` |
+| **CoinGecko** | OpenAPI | Cryptocurrency price data | `publicopenaicoingecko` |
+| **DeFiLlama** | OpenAPI | DeFi protocol analytics | `publicdefillama` |
 
 ### Framework Examples
 
@@ -383,35 +383,35 @@ The plugin system supports any frontend framework. Here are examples using diffe
 **Vercel Edge Runtime (Recommended):**
 - Fast, global edge network
 - TypeScript support
-- See: `templates/openapi/`
+- See: `templatesopenapi`
 
 **Vercel Node.js Runtime:**
 - Full Node.js APIs available
 - Useful for complex server-side logic
-- See: `api/` folder examples
+- See: `api` folder examples
 
 **Next.js Pages Router:**
 - Full React framework
 - SSR and API routes
-- See: `templates/standalone/`
+- See: `templatesstandalone`
 
 **Pure Frontend (Standalone):**
 - No backend required
 - Client-side only
-- See: `templates/standalone/`
+- See: `templatesstandalone`
 
 ### Contributing Templates
 
 We welcome contributions of plugin templates for more frameworks and languages:
 
-- **Python/Flask** - FastAPI or Flask server template
+- **PythonFlask** - FastAPI or Flask server template
 - **Go** - Gin or Echo server template
 - **Rust** - Actix or Axum server template
 - **Vue.js** - Vue-based standalone plugin
 - **Svelte** - Svelte-based standalone plugin
 
 To contribute:
-1. Create your template in `templates/your-framework/`
+1. Create your template in `templatesyour-framework`
 2. Include a README.md with setup instructions
 3. Submit a pull request
 
@@ -421,10 +421,10 @@ To contribute:
 
 After completing this quick start, explore these guides for more advanced topics:
 
-- 📖 [Full Plugin Development Guide](./PLUGIN_DEVELOPMENT_GUIDE.md) - Comprehensive development documentation
-- 🎨 [Plugin Types Deep Dive](./PLUGIN_TYPES.md) - When to use each plugin type
-- 📋 [Manifest Reference](./PLUGIN_MANIFEST.md) - Complete manifest field documentation
-- 💬 [Communication Guide](./COMMUNICATION_GUIDE.md) - Frontend/backend communication patterns
-- 🔌 [SDK API Reference](./SDK_API_REFERENCE.md) - Full SDK documentation
-- 📤 [Submit Your Plugin](./SUBMIT_PLUGIN.md) - Get listed in the marketplace
+- 📖 [Full Plugin Development Guide](.PLUGIN_DEVELOPMENT_GUIDE.md) - Comprehensive development documentation
+- 🎨 [Plugin Types Deep Dive](.PLUGIN_TYPES.md) - When to use each plugin type
+- 📋 [Manifest Reference](.PLUGIN_MANIFEST.md) - Complete manifest field documentation
+- 💬 [Communication Guide](.COMMUNICATION_GUIDE.md) - Frontendbackend communication patterns
+- 🔌 [SDK API Reference](.SDK_API_REFERENCE.md) - Full SDK documentation
+- 📤 [Submit Your Plugin](.SUBMIT_PLUGIN.md) - Get listed in the marketplace
 

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "ethena",
-  "manifest": "https://plugin.delivery/ethena/manifest.json",
+  "manifest": "https:plugin.deliveryethenamanifest.json",
   "meta": {
     "avatar": "💎",
     "description": "Ethena USDe stats, sUSDe yield, and protocol metrics",

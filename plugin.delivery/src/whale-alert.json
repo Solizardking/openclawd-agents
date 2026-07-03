@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "whale-alert",
-  "manifest": "https://plugin.delivery/whale-alert/manifest.json",
+  "manifest": "https:plugin.deliverywhale-alertmanifest.json",
   "meta": {
     "avatar": "🐋",
     "description": "Track large cryptocurrency transactions over $1M across blockchains",

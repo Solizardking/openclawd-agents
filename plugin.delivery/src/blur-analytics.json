@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "blur-analytics",
-  "manifest": "https://plugin.delivery/blur-analytics/manifest.json",
+  "manifest": "https:plugin.deliveryblur-analyticsmanifest.json",
   "meta": {
     "avatar": "🟣",
     "description": "Blur NFT marketplace stats and bids",

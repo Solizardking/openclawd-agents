@@ -1,20 +1,20 @@
-<a name="readme-top"></a>
+<a name="readme-top"><a>
 
 <div align="center">
 
 
-<h1>Sperax Plugins Gateway - Plugin Delivery</h1>
+<h1>Sperax Plugins Gateway - Plugin Delivery<h1>
 
 Plugin Gateway Service for SperaxOS
 
 
-**English** · [简体中文](./README.zh-CN.md) ·
+**English** · [简体中文](.README.zh-CN.md) ·
 
 
-</div>
+<div>
 
 <details>
-<summary><kbd>Table of contents</kbd></summary>
+<summary><kbd>Table of contents<kbd><summary>
 
 #### TOC
 
@@ -31,19 +31,19 @@ Plugin Gateway Service for SperaxOS
 
 ####
 
-</details>
+<details>
 
 ## 👋 Intro
 
-Sperax Plugins Gateway is a backend service that provides a gateway for SperaxOS plugins. We use [vercel](https://vercel.com/) to deploy this service. The main API `POST /api/v1/runner` is deployed as an [Edge Function](https://vercel.com/docs/functions/edge-functions).
+Sperax Plugins Gateway is a backend service that provides a gateway for SperaxOS plugins. We use [vercel](https:vercel.com) to deploy this service. The main API `POST apiv1runner` is deployed as an [Edge Function](https:vercel.comdocsfunctionsedge-functions).
 
-The gateway service fetches Plugin Delivery index from the [SperaxOS Plugins](https://github.com/nirholas/plugin.delivery), if you want to add your plugin to the index, please [submit a PR](https://github.com/nirholas/plugin.delivery/pulls) to the SperaxOS Plugins repository.
+The gateway service fetches Plugin Delivery index from the [SperaxOS Plugins](https:github.comsolizardkingplugin.delivery), if you want to add your plugin to the index, please [submit a PR](https:github.comsolizardkingplugin.deliverypulls) to the SperaxOS Plugins repository.
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 🤯 Usage
 
@@ -51,13 +51,13 @@ The gateway service fetches Plugin Delivery index from the [SperaxOS Plugins](ht
 
 | Environment | URL                                            |
 | ----------- | ---------------------------------------------- |
-| `PROD`      | <https://plugin.delivery>     |
-| `DEV`       | <https://plugin.delivery> |
+| `PROD`      | <https:plugin.delivery>     |
+| `DEV`       | <https:plugin.delivery> |
 
 ### POST Plugin Gateway
 
 > **Note**\
-> **POST** `/api/v1/runner`\
+> **POST** `apiv1runner`\
 > Interface to communicate with the SperaxOS plugin. This interface describes how to use the SperaxOS plugin gateway API to send requests and get responses
 
 #### Body Request Parameters
@@ -140,13 +140,13 @@ The gateway service fetches Plugin Delivery index from the [SperaxOS Plugins](ht
 ]
 ```
 
-See [API Document](https://apifox.com/apidoc/shared-c574e77f-4230-4727-9c05-c5c9988eed06) for more information.
+See [API Document](https:apifox.comapidocshared-c574e77f-4230-4727-9c05-c5c9988eed06) for more information.
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 🛳 Self Hosting
 
@@ -156,7 +156,7 @@ If you want to deploy this service by yourself, you can follow the steps below.
 
 Click button below to deploy your private plugins' gateway.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fplugin.delivery&project-name=chat-plugins-gateway&repository-name=chat-plugins-gateway)
+[![Deploy with Vercel](https:vercel.combutton)](https:vercel.comnewclone?repository-url=https%3A%2F%2Fgithub.com%2Fsolizardking%2Fplugin.delivery&project-name=chat-plugins-gateway&repository-name=chat-plugins-gateway)
 
 If you want to make some customization, you can add environment variable:
 
@@ -166,22 +166,22 @@ If you want to make some customization, you can add environment variable:
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 📦 Plugin Ecosystem
 
-Plugins provide a means to extend the Function Calling capabilities of SperaxOS. They can be used to introduce new function calls and even new ways to render message results. If you are interested in plugin development, please refer to our [📘 Plugin Development Guide](https://github.com/nirholas/SperaxOS/wiki/Plugin-Development) in the Wiki.
+Plugins provide a means to extend the Function Calling capabilities of SperaxOS. They can be used to introduce new function calls and even new ways to render message results. If you are interested in plugin development, please refer to our [📘 Plugin Development Guide](https:github.comsolizardkingSperaxOSwikiPlugin-Development) in the Wiki.
 
 - [sperax-plugins][sperax-plugins]: This is the plugin index for SperaxOS. It accesses index.json from this repository to display a list of available plugins for SperaxOS to the user.
 - [chat-plugin-template][chat-plugin-template]: This is the plugin template for SperaxOS plugin development.
-- [@sperax/plugin-sdk][chat-plugin-sdk]: The Sperax Plugin SDK assists you in creating exceptional chat plugins for SperaxOS.
-- [@sperax/chat-plugins-gateway][chat-plugins-gateway]: The Sperax Plugins Gateway is a backend service that provides a gateway for SperaxOS plugins. We deploy this service using Vercel. The primary API POST /api/v1/runner is deployed as an Edge Function.
+- [@speraxplugin-sdk][chat-plugin-sdk]: The Sperax Plugin SDK assists you in creating exceptional chat plugins for SperaxOS.
+- [@speraxchat-plugins-gateway][chat-plugins-gateway]: The Sperax Plugins Gateway is a backend service that provides a gateway for SperaxOS plugins. We deploy this service using Vercel. The primary API POST apiv1runner is deployed as an Edge Function.
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## ⌨️ Local Development
 
@@ -194,7 +194,7 @@ Or clone it for local development:
 [![][bun-shield]][bun-link]
 
 ```bash
-$ git clone https://github.com/nirholas/plugin.delivery.git
+$ git clone https:github.comsolizardkingplugin.delivery.git
 $ cd chat-plugins-gateway
 $ bun install
 $ bun dev
@@ -204,31 +204,31 @@ $ bun dev
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ## 🔗 Links
 
-- **[🤖 SperaxOS](https://github.com/nirholas/SperaxOS)** - An open-source, extensible (Function Calling), high-performance chatbot framework. It supports one-click free deployment of your private ChatGPT/LLM web application.
-- **[Plugin Delivery](https://github.com/nirholas/plugin.delivery)** - This is the plugin index. It accesses index.json from this repository to display a list of available plugins for Function Calling to the user.
+- **[🤖 SperaxOS](https:github.comsolizardkingSperaxOS)** - An open-source, extensible (Function Calling), high-performance chatbot framework. It supports one-click free deployment of your private ChatGPTLLM web application.
+- **[Plugin Delivery](https:github.comsolizardkingplugin.delivery)** - This is the plugin index. It accesses index.json from this repository to display a list of available plugins for Function Calling to the user.
 
 <div align="right">
 
 [![][back-to-top]](#readme-top)
 
-</div>
+<div>
 
 ---
 
 #### 📝 License
 
-Copyright © 2026 [Plugin.Delivery][profile-link]. <br />
-This project is [MIT](./LICENSE) licensed.
+Copyright © 2026 [Plugin.Delivery][profile-link]. <br >
+This project is [MIT](.LICENSE) licensed.
 
 ---

@@ -1,6 +1,6 @@
 # Plugin SDK Documentation
 
-Complete API reference for the Plugin SDK (`@sperax/plugin-sdk`) from **nirholas/plugin.delivery**.
+Complete API reference for the Plugin SDK (`@speraxplugin-sdk`) from **solizardkingplugin.delivery**.
 
 ## Table of Contents
 
@@ -17,23 +17,23 @@ Complete API reference for the Plugin SDK (`@sperax/plugin-sdk`) from **nirholas
 ## Installation
 
 ```bash
-# Install the SDK from nirholas/plugin.delivery
-pnpm add @sperax/plugin-sdk
+# Install the SDK from solizardkingplugin.delivery
+pnpm add @speraxplugin-sdk
 
-# Or with npm/yarn/bun
-npm install @sperax/plugin-sdk
-yarn add @sperax/plugin-sdk
-bun add @sperax/plugin-sdk
+# Or with npmyarnbun
+npm install @speraxplugin-sdk
+yarn add @speraxplugin-sdk
+bun add @speraxplugin-sdk
 ```
 
 ---
 
 ## Client SDK (speraxOS)
 
-The `speraxOS` object provides methods for plugin-to-host communication from the **nirholas/plugin.delivery** SDK. Import from the client subpath:
+The `speraxOS` object provides methods for plugin-to-host communication from the **solizardkingplugin.delivery** SDK. Import from the client subpath:
 
 ```typescript
-import { speraxOS } from '@sperax/plugin-sdk/client';
+import { speraxOS } from '@speraxplugin-sdkclient';
 ```
 
 ### getPluginPayload
@@ -49,9 +49,9 @@ interface PluginPayload<T = any> {
 }
 
 const payload = await speraxOS.getPluginPayload<MyArgs>();
-console.log(payload.name);       // API name that was called
-console.log(payload.arguments);  // Arguments passed to the function
-console.log(payload.settings);   // Plugin settings from user config
+console.log(payload.name);        API name that was called
+console.log(payload.arguments);   Arguments passed to the function
+console.log(payload.settings);    Plugin settings from user config
 ```
 
 ### getPluginMessage
@@ -74,27 +74,27 @@ await speraxOS.setPluginMessage({
 });
 ```
 
-### getPluginState / setPluginState
+### getPluginState  setPluginState
 
 Manage runtime state stored in the message.
 
 ```typescript
-// Get state
+ Get state
 const counter = await speraxOS.getPluginState<number>('counter');
 
-// Set state
+ Set state
 await speraxOS.setPluginState('counter', counter + 1);
 ```
 
-### getPluginSettings / setPluginSettings
+### getPluginSettings  setPluginSettings
 
 Manage plugin configuration stored in the host application.
 
 ```typescript
-// Get all settings
+ Get all settings
 const settings = await speraxOS.getPluginSettings<MySettings>();
 
-// Update settings (partial update)
+ Update settings (partial update)
 await speraxOS.setPluginSettings({ theme: 'dark' });
 ```
 
@@ -138,20 +138,20 @@ const { data, loading } = useWatchPluginMessage<T>();
 **Example:**
 
 ```tsx
-import { useWatchPluginMessage } from '@sperax/plugin-sdk/client';
+import { useWatchPluginMessage } from '@speraxplugin-sdkclient';
 
 const MyPlugin = () => {
   const { data, loading } = useWatchPluginMessage<MyDataType>();
 
   if (loading) {
-    return <div>Loading...</div>;
+    return <div>Loading...<div>;
   }
 
   return (
     <div>
-      <h1>Plugin Message Data:</h1>
-      <pre>{JSON.stringify(data, null, 2)}</pre>
-    </div>
+      <h1>Plugin Message Data:<h1>
+      <pre>{JSON.stringify(data, null, 2)}<pre>
+    <div>
   );
 };
 
@@ -186,8 +186,8 @@ useOnStandalonePluginInit<T>(callback: (payload: PluginPayload<T>) => void): voi
 
 ```typescript
 interface PluginPayload<T = any> {
-  arguments?: T;      // Plugin initialization parameters
-  name: string;       // Plugin initialization function name
+  arguments?: T;       Plugin initialization parameters
+  name: string;        Plugin initialization function name
   settings?: Record<string, any>;
   state?: Record<string, any>;
 }
@@ -196,7 +196,7 @@ interface PluginPayload<T = any> {
 **Example:**
 
 ```tsx
-import { useOnStandalonePluginInit } from '@sperax/plugin-sdk/client';
+import { useOnStandalonePluginInit } from '@speraxplugin-sdkclient';
 
 const StandalonePlugin = () => {
   useOnStandalonePluginInit((payload) => {
@@ -206,7 +206,7 @@ const StandalonePlugin = () => {
     console.log('Settings:', payload.settings);
   });
 
-  return <div>Listening for plugin initialization</div>;
+  return <div>Listening for plugin initialization<div>;
 };
 
 export default StandalonePlugin;
@@ -247,7 +247,7 @@ const [value, updateValue] = usePluginState<T>(key: string, initialValue: T);
 **Example:**
 
 ```tsx
-import { usePluginState } from '@sperax/plugin-sdk/client';
+import { usePluginState } from '@speraxplugin-sdkclient';
 
 const Counter = () => {
   const [count, setCount] = usePluginState('count', 0);
@@ -258,9 +258,9 @@ const Counter = () => {
 
   return (
     <div>
-      <h1>Current Count: {count}</h1>
-      <button onClick={increment}>Increment</button>
-    </div>
+      <h1>Current Count: {count}<h1>
+      <button onClick={increment}>Increment<button>
+    <div>
   );
 };
 
@@ -299,7 +299,7 @@ Returns an array containing two elements: the current plugin settings value and 
 **Example:**
 
 ```tsx
-import { usePluginSettings } from '@sperax/plugin-sdk/client';
+import { usePluginSettings } from '@speraxplugin-sdkclient';
 
 const SettingsPanel = () => {
   const [settings, updateSettings] = usePluginSettings({ 
@@ -313,12 +313,12 @@ const SettingsPanel = () => {
 
   return (
     <div>
-      <h1>Plugin Settings:</h1>
+      <h1>Plugin Settings:<h1>
       <select value={settings.theme} onChange={handleThemeChange}>
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-      </select>
-    </div>
+        <option value="light">Light<option>
+        <option value="dark">Dark<option>
+      <select>
+    <div>
   );
 };
 
@@ -346,7 +346,7 @@ const data = await fetchPluginMessage<T>();
 **Example:**
 
 ```tsx
-import { fetchPluginMessage } from '@sperax/plugin-sdk/client';
+import { fetchPluginMessage } from '@speraxplugin-sdkclient';
 import { memo, useEffect, useState } from 'react';
 
 interface ResponseData {
@@ -358,23 +358,23 @@ const PluginDisplay = memo(() => {
   const [data, setData] = useState<ResponseData>();
 
   useEffect(() => {
-    // Get the current message of the plugin from SperaxOS
+     Get the current message of the plugin from SperaxOS
     fetchPluginMessage<ResponseData>().then((response) => {
       setData(response);
     });
   }, []);
 
-  if (!data) return <div>Loading...</div>;
+  if (!data) return <div>Loading...<div>;
 
   return (
     <div>
-      <h1>Plugin Data</h1>
+      <h1>Plugin Data<h1>
       <ul>
         {data.items.map((item, i) => (
-          <li key={i}>{item}</li>
+          <li key={i}>{item}<li>
         ))}
-      </ul>
-    </div>
+      <ul>
+    <div>
   );
 });
 
@@ -397,12 +397,12 @@ The SDK provides Zod schemas for validating plugin configurations.
 Validate plugin manifest files.
 
 ```typescript
-import { pluginManifestSchema } from '@sperax/plugin-sdk';
+import { pluginManifestSchema } from '@speraxplugin-sdk';
 
 const manifest = {
   identifier: 'my-plugin',
   api: [{
-    url: 'https://api.example.com/endpoint',
+    url: 'https:api.example.comendpoint',
     name: 'myFunction',
     description: 'Does something useful',
     parameters: {
@@ -414,7 +414,7 @@ const manifest = {
     }
   }],
   ui: {
-    url: 'https://plugin.example.com',
+    url: 'https:plugin.example.com',
     height: 400
   }
 };
@@ -427,14 +427,14 @@ const result = pluginManifestSchema.parse(manifest);
 Validate plugin metadata for the index.
 
 ```typescript
-import { pluginMetaSchema } from '@sperax/plugin-sdk';
+import { pluginMetaSchema } from '@speraxplugin-sdk';
 
 const meta = {
   author: 'MyCompany',
   createdAt: '2024-01-01',
-  homepage: 'https://example.com',
+  homepage: 'https:example.com',
   identifier: 'my-plugin',
-  manifest: 'https://plugin.example.com/manifest.json',
+  manifest: 'https:plugin.example.commanifest.json',
   meta: {
     avatar: '🔌',
     tags: ['utility', 'search'],
@@ -451,10 +451,10 @@ const result = pluginMetaSchema.parse(meta);
 Validate individual API definitions.
 
 ```typescript
-import { pluginApiSchema } from '@sperax/plugin-sdk';
+import { pluginApiSchema } from '@speraxplugin-sdk';
 
 const api = {
-  url: 'https://api.example.com/search',
+  url: 'https:api.example.comsearch',
   name: 'search',
   description: 'Search for items',
   parameters: {
@@ -475,15 +475,15 @@ const result = pluginApiSchema.parse(api);
 Use `PluginErrorType` for standardized error responses.
 
 ```typescript
-import { PluginErrorType, createErrorResponse } from '@sperax/plugin-sdk';
+import { PluginErrorType, createErrorResponse } from '@speraxplugin-sdk';
 
 export default async (req: Request) => {
-  // Method validation
+   Method validation
   if (req.method !== 'POST') {
     return createErrorResponse(PluginErrorType.MethodNotAllowed);
   }
 
-  // Settings validation
+   Settings validation
   const settings = getPluginSettingsFromRequest(req);
   if (!settings?.apiKey) {
     return createErrorResponse(PluginErrorType.PluginSettingsInvalid, {
@@ -491,7 +491,7 @@ export default async (req: Request) => {
     });
   }
 
-  // Your logic here...
+   Your logic here...
 };
 ```
 
@@ -539,7 +539,7 @@ export default async (req: Request) => {
 Extract plugin settings from the request headers.
 
 ```typescript
-import { getPluginSettingsFromRequest } from '@sperax/plugin-sdk';
+import { getPluginSettingsFromRequest } from '@speraxplugin-sdk';
 
 interface MySettings {
   apiKey: string;
@@ -553,7 +553,7 @@ export default async (req: Request) => {
     return createErrorResponse(PluginErrorType.PluginSettingsInvalid);
   }
 
-  // Use settings.apiKey for API calls
+   Use settings.apiKey for API calls
 };
 ```
 
@@ -562,10 +562,10 @@ export default async (req: Request) => {
 Create headers with plugin settings (useful for testing).
 
 ```typescript
-import { createHeadersWithPluginSettings } from '@sperax/plugin-sdk';
+import { createHeadersWithPluginSettings } from '@speraxplugin-sdk';
 
 const headers = createHeadersWithPluginSettings({ apiKey: 'test-key' });
-const req = new Request('https://api.example.com', { headers });
+const req = new Request('https:api.example.com', { headers });
 ```
 
 ---
@@ -575,7 +575,7 @@ const req = new Request('https://api.example.com', { headers });
 For advanced use cases, you can use the low-level `PluginChannel` constants.
 
 ```typescript
-import { PluginChannel } from '@sperax/plugin-sdk';
+import { PluginChannel } from '@speraxplugin-sdk';
 ```
 
 ### Initialization
@@ -622,14 +622,14 @@ import type {
   PluginApi,
   PluginPayload,
   PluginErrorType,
-} from '@sperax/plugin-sdk';
+} from '@speraxplugin-sdk';
 ```
 
 ---
 
 ## Next Steps
 
-- [Plugin Manifest Reference](./PLUGIN_MANIFEST.md) - Complete manifest schema
-- [Plugin Types Guide](./PLUGIN_TYPES.md) - Choose the right plugin type
-- [Quick Start](./QUICK_START.md) - Build your first plugin
+- [Plugin Manifest Reference](.PLUGIN_MANIFEST.md) - Complete manifest schema
+- [Plugin Types Guide](.PLUGIN_TYPES.md) - Choose the right plugin type
+- [Quick Start](.QUICK_START.md) - Build your first plugin
 

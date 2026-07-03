@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "funding-rates",
-  "manifest": "https://plugin.delivery/funding-rates/manifest.json",
+  "manifest": "https:plugin.deliveryfunding-ratesmanifest.json",
   "meta": {
     "avatar": "📊",
     "description": "Perpetual futures funding rates from Coinglass across exchanges",

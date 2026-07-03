@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "eigenlayer",
-  "manifest": "https://plugin.delivery/eigenlayer/manifest.json",
+  "manifest": "https:plugin.deliveryeigenlayermanifest.json",
   "meta": {
     "avatar": "🔄",
     "description": "EigenLayer restaking TVL, operators, and AVS data",

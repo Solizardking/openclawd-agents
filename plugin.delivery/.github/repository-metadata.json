@@ -2,11 +2,11 @@
     "name": "plugin.delivery",
     "description": "AI plugin marketplace. SDK, gateway & developer tools for building function-calling plugins. OpenAPI compatible, multi-language support, Vercel edge deployment. Build chat plugins, AI tools & extensions. Primary use in cryptocurrency, DeFI, crypto trading, and blockchain analytics.",
     "version": "1.0.0",
-    "publisher": "nirholas",
-    "repository": "https://github.com/nirholas/plugin.delivery",
+    "publisher": "solizardking",
+    "repository": "https:github.comsolizardkingplugin.delivery",
     "language": "TypeScript",
     "topics": [
-        "nirholas",
+        "solizardking",
         "open-source",
         "delivery",
         "plugin"

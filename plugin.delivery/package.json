@@ -2,40 +2,40 @@
   "name": "plugin.delivery",
   "version": "1.0.0",
   "description": "AI Plugin Index - Function call plugins and tools for SperaxOS",
-  "homepage": "https://plugin.delivery",
+  "homepage": "https:plugin.delivery",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nirholas/plugin.delivery.git"
+    "url": "https:github.comsolizardkingplugin.delivery.git"
   },
   "license": "MIT",
   "author": "Sperax <contact@sperax.io>",
   "type": "module",
-  "main": "public/index.json",
+  "main": "publicindex.json",
   "files": [
     "public"
   ],
   "workspaces": [
-    "packages/*",
-    "api/plugins/*"
+    "packages*",
+    "apiplugins*"
   ],
   "scripts": {
-    "build": "bun scripts/build.ts",
-    "build:index": "bun scripts/build.ts",
-    "format": "bun scripts/format.ts",
-    "lint": "eslint \"scripts/**/*.ts\" --fix",
-    "test": "bun scripts/test.ts",
+    "build": "bun scriptsbuild.ts",
+    "build:index": "bun scriptsbuild.ts",
+    "format": "bun scriptsformat.ts",
+    "lint": "eslint \"scripts***.ts\" --fix",
+    "test": "bun scriptstest.ts",
     "dev": "vercel dev",
     "deploy": "vercel --prod"
   },
   "dependencies": {
-    "@sperax/chat-plugins-gateway": "workspace:*",
-    "@sperax/plugin-sdk": "workspace:*"
+    "@speraxchat-plugins-gateway": "workspace:*",
+    "@speraxplugin-sdk": "workspace:*"
   },
   "devDependencies": {
-    "@types/fs-extra": "^11.0.4",
-    "@types/lodash-es": "^4.17.12",
-    "@types/node": "^20.17.16",
-    "@vercel/node": "^2",
+    "@typesfs-extra": "^11.0.4",
+    "@typeslodash-es": "^4.17.12",
+    "@typesnode": "^20.17.16",
+    "@vercelnode": "^2",
     "consola": "^3.4.0",
     "dayjs": "^1.11.13",
     "dirty-json": "^0.9.2",

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "audit-checker",
-  "manifest": "https://plugin.delivery/audit-checker/manifest.json",
+  "manifest": "https:plugin.deliveryaudit-checkermanifest.json",
   "meta": {
     "avatar": "📋",
     "description": "Aggregates audit reports from multiple databases",

@@ -1,17 +1,16 @@
 cff-version: 1.2.0
-message: "If you use defi-agents, please cite it as below."
+message: "If you use Solizard Agents, please cite it as below."
 type: software
-title: "defi-agents"
-abstract: "DeFi agent definitions JSON API + MCP - Production-ready agents for Web3, crypto trading, portfolio management, and blockchain automation. MCP compatible."
+title: "Solizard Agents Registry"
+abstract: "Solizard-maintained JSON agent catalog for DeFi, trading, portfolio management, yield optimization, and blockchain automation."
 authors:
-  - alias: nirholas
-    name: nirholas
-repository-code: "https://github.com/nirholas/defi-agents"
-url: "https://github.com/nirholas/defi-agents"
+  - alias: solizardking
+    name: Solizard King
+repository-code: "https://github.com/solizardking/agents"
+url: "https://github.com/solizardking/agents"
 license: MIT
-version: "1.0.0"
-date-released: "2026-02-11"
+version: "1.42.0"
+date-released: "2026-07-03"
 keywords:
   - open-source
-  - nirholas
-
+  - solizardking

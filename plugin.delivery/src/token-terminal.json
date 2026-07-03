@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "token-terminal",
-  "manifest": "https://plugin.delivery/token-terminal/manifest.json",
+  "manifest": "https:plugin.deliverytoken-terminalmanifest.json",
   "meta": {
     "avatar": "📊",
     "description": "Protocol fundamentals, revenue, and financial metrics",

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "magic-eden",
-  "manifest": "https://plugin.delivery/magic-eden/manifest.json",
+  "manifest": "https:plugin.deliverymagic-edenmanifest.json",
   "meta": {
     "avatar": "🧙",
     "description": "Magic Eden NFT data for Solana and Bitcoin",

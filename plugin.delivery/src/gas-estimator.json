@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "gas-estimator",
-  "manifest": "https://plugin.delivery/gas-estimator/manifest.json",
+  "manifest": "https:plugin.deliverygas-estimatormanifest.json",
   "meta": {
     "avatar": "⛽",
     "description": "Transaction gas estimation using Tenderly simulation",

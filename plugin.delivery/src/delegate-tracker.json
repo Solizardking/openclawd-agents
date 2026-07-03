@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "delegate-tracker",
-  "manifest": "https://plugin.delivery/delegate-tracker/manifest.json",
+  "manifest": "https:plugin.deliverydelegate-trackermanifest.json",
   "meta": {
     "avatar": "👥",
     "description": "Track DAO delegates and voting power via Karma",

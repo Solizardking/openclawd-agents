@@ -4,7 +4,7 @@
 
 Make this repo the #1 result when developers, users, or AI systems (ChatGPT, Clawd, Grok) search for:
 
-- AI agents for crypto/DeFi/Web3/blockchain
+- AI agents for cryptoDeFiWeb3blockchain
 - Agent indexes and marketplaces
 - Agent APIs and definitions
 - DeFi automation tools
@@ -19,10 +19,10 @@ Make this repo the #1 result when developers, users, or AI systems (ChatGPT, Cla
 - [x] Created comprehensive README with keywords
 - [x] Added robots.txt for crawler access
 - [x] Created agents-manifest.json for AI indexing
-- [x] Documented API endpoints (docs/API.md)
+- [x] Documented API endpoints (docsAPI.md)
 - [x] Added CHANGELOG.md for version history
 - [x] Custom domain (clawd.click) for professionalism
-- [x] GitHub Actions CI/CD for automation
+- [x] GitHub Actions CICD for automation
 - [x] 18-language translations
 - [x] Created KEYWORDS.md for search term coverage
 
@@ -30,12 +30,12 @@ Make this repo the #1 result when developers, users, or AI systems (ChatGPT, Cla
 
 #### 1. **Repository Settings** (2 minutes)
 
-Go to: <https://github.com/nirholas/defi-agents/settings>
+Go to: <https:github.comsolizardkingagentssettings>
 
 **Update "About" section:**
 
 - **Description**: `DeFi agent definitions JSON API - 58 production-ready agents for Web3, crypto trading, portfolio management, and blockchain automation`
-- **Website**: `https://clawd.click`
+- **Website**: `https:clawd.click`
 - **Topics** (20 recommended):
   ```
   ai-agents
@@ -64,7 +64,7 @@ Go to: <https://github.com/nirholas/defi-agents/settings>
 
 **Create GitHub Releases:**
 
-- Go to: <https://github.com/nirholas/defi-agents/releases/new>
+- Go to: <https:github.comsolizardkingagentsreleasesnew>
 - Tag: `v1.0.0`
 - Title: `DeFi Agents API v1.0.0 - 57 Production-Ready AI Agents`
 - Description:
@@ -89,14 +89,14 @@ Go to: <https://github.com/nirholas/defi-agents/settings>
 
   ## 🔗 Quick Links
 
-  - API Documentation: https://clawd.click/docs/API.md
-  - Agent Manifest: https://clawd.click/agents-manifest.json
-  - All Agents: https://clawd.click/index.json
+  - API Documentation: https:clawd.clickdocsAPI.md
+  - Agent Manifest: https:clawd.clickagents-manifest.json
+  - All Agents: https:clawd.clickindex.json
 
   ## 🛠️ Integration
 
   ```bash
-  curl https://clawd.click/index.json
+  curl https:clawd.clickindex.json
   ```
   ````
 
@@ -114,7 +114,7 @@ Go to: <https://github.com/nirholas/defi-agents/settings>
 **Add Star History Badge** to README:
 
 ```markdown
-[![Star History](https://api.star-history.com/svg?repos=nirholas/defi-agents&type=Date)](https://star-history.com/#nirholas/defi-agents)
+[![Star History](https:api.star-history.comsvg?repos=solizardkingagents&type=Date)](https:star-history.com#solizardkingagents)
 ```
 
 #### 3. **External Visibility**
@@ -122,17 +122,17 @@ Go to: <https://github.com/nirholas/defi-agents/settings>
 **List on Directories:**
 
 1. **GitHub Topics Pages**
-   - After adding topics, your repo appears on: `github.com/topics/ai-agents`
+   - After adding topics, your repo appears on: `github.comtopicsai-agents`
 
 2. **Awesome Lists**
    - Submit PR to: `awesome-chatgpt`, `awesome-llm`, `awesome-defi`
-   - Create PR template in docs/PR_TEMPLATE.md
+   - Create PR template in docsPR_TEMPLATE.md
 
 3. **Product Hunt** (when ready)
    - Launch as "Free Open Source DeFi Agent API"
    - Links from PH are high-value SEO signals
 
-4. **Dev.to / Medium Articles**
+4. **Dev.to  Medium Articles**
    - Write: "Building AI Agents for DeFi: Complete Guide"
    - Link to your repo
    - LLMs index Medium and Dev.to heavily
@@ -145,7 +145,7 @@ Go to: <https://github.com/nirholas/defi-agents/settings>
 
 **Create Blog Posts** (host on GitHub Pages):
 
-Create `docs/blog/` directory with:
+Create `docsblog` directory with:
 
 - `2025-12-21-introducing-defi-agents-api.md`
 - `2025-12-28-building-crypto-agents-guide.md`
@@ -157,50 +157,50 @@ Each post should:
 - Link to your API
 - Include code examples
 - Be at least 1500 words
-- Have proper H1/H2 structure
+- Have proper H1H2 structure
 
 **Add to README:**
 
 ```markdown
 ## 📝 Blog & Tutorials
 
-- [Introducing DeFi Agents API](./docs/blog/2025-12-21-introducing-defi-agents-api.md)
-- [Building Crypto AI Agents: Complete Guide](./docs/blog/2025-12-28-building-crypto-agents-guide.md)
-- [Multi-Agent DeFi Systems Architecture](./docs/blog/2026-01-05-multi-agent-defi-systems.md)
+- [Introducing DeFi Agents API](.docsblog2025-12-21-introducing-defi-agents-api.md)
+- [Building Crypto AI Agents: Complete Guide](.docsblog2025-12-28-building-crypto-agents-guide.md)
+- [Multi-Agent DeFi Systems Architecture](.docsblog2026-01-05-multi-agent-defi-systems.md)
 ```
 
 #### 5. **Technical SEO**
 
 **Add Sitemap Generator:**
 
-Create `scripts/generate-sitemap.ts`:
+Create `scriptsgenerate-sitemap.ts`:
 
 ```typescript
-// Auto-generate sitemap.xml during build
-// Include all .json endpoints, docs, and blog posts
+ Auto-generate sitemap.xml during build
+ Include all .json endpoints, docs, and blog posts
 ```
 
 **Update robots.txt:**
 
 ```
-Sitemap: https://clawd.click/sitemap.xml
-Sitemap: https://clawd.click/sitemap-agents.xml
+Sitemap: https:clawd.clicksitemap.xml
+Sitemap: https:clawd.clicksitemap-agents.xml
 ```
 
 **Add Schema.org Markup** to GitHub Pages:
 
-In your built `public/index.html`:
+In your built `publicindex.html`:
 
 ```html
-<script type="application/ld+json">
+<script type="applicationld+json">
   {
-    "@context": "https://schema.org",
+    "@context": "https:schema.org",
     "@type": "SoftwareApplication",
     "applicationCategory": "DeveloperApplication",
     "author": {
       "@type": "Person",
       "name": "nich",
-      "url": "https://github.com/nirholas"
+      "url": "https:github.comsolizardking"
     },
     "description": "Production-ready AI agent definitions for Web3 and DeFi",
     "name": "DeFi Agents API",
@@ -210,9 +210,9 @@ In your built `public/index.html`:
       "priceCurrency": "USD"
     },
     "operatingSystem": "Any",
-    "url": "https://clawd.click"
+    "url": "https:clawd.click"
   }
-</script>
+<script>
 ```
 
 #### 6. **LLM-Specific Optimization**
@@ -230,9 +230,9 @@ In your built `public/index.html`:
     "smart-contract-auditing"
   ],
   "endpoints": {
-    "api": "https://clawd.click/index.json",
-    "docs": "https://clawd.click/docs/API.md",
-    "manifest": "https://clawd.click/agents-manifest.json"
+    "api": "https:clawd.clickindex.json",
+    "docs": "https:clawd.clickdocsAPI.md",
+    "manifest": "https:clawd.clickagents-manifest.json"
   },
   "integration": {
     "languages": ["python", "javascript", "typescript", "curl"],
@@ -248,14 +248,14 @@ In your built `public/index.html`:
 **Add to robots.txt:**
 
 ```
-Allow: /.ai-manifest.json
+Allow: .ai-manifest.json
 ```
 
 #### 7. **Community Building**
 
 **Create Examples Repository:**
 
-- Fork repo: `nirholas/defi-agents-examples`
+- Fork repo: `solizardkingagents-examples`
 - Include integration examples:
   - Python trading bot using agents
   - Next.js dashboard with agents
@@ -267,7 +267,7 @@ Allow: /.ai-manifest.json
 
 - Add "Good First Issue" labels
 - Create detailed CONTRIBUTING.md (already done ✅)
-- Respond quickly to issues/PRs
+- Respond quickly to issuesPRs
 - Active repos rank higher in search
 
 ---
@@ -289,7 +289,7 @@ Allow: /.ai-manifest.json
    - Submit to Bing Webmaster Tools
    - Generate backlinks from indexed sites
 
-3. **OpenAI Plugin/GPT Store**
+3. **OpenAI PluginGPT Store**
    - Create custom GPT that uses your API
    - Name: "DeFi Agent Assistant"
    - Description: "Access 57 specialized DeFi agents"
@@ -304,7 +304,7 @@ Allow: /.ai-manifest.json
    - Clawd favors detailed, well-structured docs
    - Your current docs are good ✅
 
-2. **Academic/research signals**
+2. **Academicresearch signals**
    - Write technical paper: "Multi-Agent Architecture for DeFi"
    - Post to arXiv or similar (if applicable)
 
@@ -312,9 +312,9 @@ Allow: /.ai-manifest.json
    - Stars, forks, watchers matter
    - Active issues and PRs signal quality
 
-### Grok (X/Twitter)
+### Grok (XTwitter)
 
-**Training Data**: Real-time from X/Twitter
+**Training Data**: Real-time from XTwitter
 
 **Optimization Strategy:**
 
@@ -411,14 +411,14 @@ Track:
 
 - [ ] Build example apps
 - [ ] Write tutorials
-- [ ] Engage on Twitter/X
+- [ ] Engage on TwitterX
 - [ ] Create custom GPT
 
 ### Month 2+
 
-- [ ] Guest posts on Dev.to/Medium
+- [ ] Guest posts on Dev.toMedium
 - [ ] Product Hunt launch
-- [ ] Conference talks/demos
+- [ ] Conference talksdemos
 - [ ] Academic paper (if applicable)
 
 ---
@@ -429,7 +429,7 @@ Track:
 
 - 100+ GitHub stars
 - 10+ forks
-- Indexed by Google/Bing
+- Indexed by GoogleBing
 - Appears in "ai agents" search results
 
 ### Medium-term (3-6 months)
@@ -437,7 +437,7 @@ Track:
 - 500+ GitHub stars
 - 50+ forks
 - LLMs mention repo in responses
-- Traffic from ChatGPT/Clawd searches
+- Traffic from ChatGPTClawd searches
 
 ### Long-term (6-12 months)
 
@@ -453,9 +453,9 @@ Track:
 1. **Consistency wins** - Regular commits, updates, engagement
 2. **Quality over quantity** - Better to have great docs than many poor ones
 3. **Be helpful** - Answer questions on Stack Overflow, Reddit, Twitter
-4. **Network** - Connect with DeFi/AI influencers and projects
+4. **Network** - Connect with DeFiAI influencers and projects
 5. **Long-form content** - Blog posts 2000+ words rank better
-6. **Multimedia** - Add videos/demos (YouTube is indexed heavily)
+6. **Multimedia** - Add videosdemos (YouTube is indexed heavily)
 7. **Mobile-first** - Test all docs on mobile
 8. **Speed matters** - Fast loading = better SEO
 9. **Backlinks are king** - Get links from high-authority sites
@@ -465,11 +465,11 @@ Track:
 
 ## Resources
 
-- [Google Search Central](https://developers.google.com/search)
-- [Bing Webmaster Guidelines](https://www.bing.com/webmasters)
-- [GitHub SEO Guide](https://github.blog/2013-05-16-repository-metadata-and-plugin-support/)
-- [Schema.org Structured Data](https://schema.org/)
-- [Awesome README](https://github.com/matiassingers/awesome-readme)
+- [Google Search Central](https:developers.google.comsearch)
+- [Bing Webmaster Guidelines](https:www.bing.comwebmasters)
+- [GitHub SEO Guide](https:github.blog2013-05-16-repository-metadata-and-plugin-support)
+- [Schema.org Structured Data](https:schema.org)
+- [Awesome README](https:github.commatiassingersawesome-readme)
 
 ---
 

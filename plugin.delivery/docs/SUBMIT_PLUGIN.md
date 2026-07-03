@@ -8,8 +8,8 @@ This guide explains how to list your plugin in the SperaxOS Plugin Marketplace s
 
 > **BUILD WILL FAIL** if you don't create both files:
 >
-> 1. `src/your-plugin.json` - Plugin definition
-> 2. `locales/your-plugin.en-US.json` - **REQUIRED** locale file
+> 1. `srcyour-plugin.json` - Plugin definition
+> 2. `localesyour-plugin.en-US.json` - **REQUIRED** locale file
 >
 > Then run `bun run format` to auto-generate other locales.
 
@@ -33,7 +33,7 @@ This guide explains how to list your plugin in the SperaxOS Plugin Marketplace s
 
 The SperaxOS Plugin Marketplace is a curated registry of plugins available to all SperaxOS users. Submitting your plugin makes it discoverable in the plugin store and allows users to install it with one click.
 
-**Repository:** [github.com/nirholas/plugin.delivery](https://github.com/nirholas/plugin.delivery)
+**Repository:** [github.comsolizardkingplugin.delivery](https:github.comsolizardkingplugin.delivery)
 
 ---
 
@@ -63,15 +63,15 @@ Open an issue with the "Plugin Submission" template and provide your plugin deta
 
 ## Plugin Entry Format
 
-Your plugin entry should be a JSON file in the `src/` directory:
+Your plugin entry should be a JSON file in the `src` directory:
 
 ```json
 {
   "author": "YourName",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/yourname/your-plugin",
+  "homepage": "https:github.comyournameyour-plugin",
   "identifier": "your-plugin-identifier",
-  "manifest": "https://your-plugin.vercel.app/manifest.json",
+  "manifest": "https:your-plugin.vercel.appmanifest.json",
   "meta": {
     "avatar": "🔌",
     "description": "A brief description of what your plugin does",
@@ -116,12 +116,12 @@ Your plugin entry should be a JSON file in the `src/` directory:
 
 ## Locale Files
 
-For multi-language support, create locale files in the `locales/` directory:
+For multi-language support, create locale files in the `locales` directory:
 
 ### Structure
 
 ```
-locales/
+locales
 ├── your-plugin.en-US.json
 ├── your-plugin.zh-CN.json
 ├── your-plugin.ja-JP.json
@@ -171,16 +171,16 @@ locales/
 
 ```bash
 # Fork via GitHub UI, then clone your fork
-git clone https://github.com/YOUR_USERNAME/plugin.delivery.git
+git clone https:github.comYOUR_USERNAMEplugin.delivery.git
 cd plugin.delivery
 ```
 
 ### Step 2: Create Plugin Entry
 
-Create a new file `src/your-plugin.json`:
+Create a new file `srcyour-plugin.json`:
 
 ```bash
-touch src/your-plugin.json
+touch srcyour-plugin.json
 ```
 
 Add your plugin definition (see [Plugin Entry Format](#plugin-entry-format)).
@@ -192,7 +192,7 @@ Add your plugin definition (see [Plugin Entry Format](#plugin-entry-format)).
 Create the required English locale file:
 
 ```bash
-touch locales/your-plugin.en-US.json
+touch localesyour-plugin.en-US.json
 ```
 
 Add your locale content (copy `title`, `description`, `tags` from your plugin's `meta`):
@@ -231,14 +231,14 @@ bun run build
 ### Step 6: Commit and Push
 
 ```bash
-git add src/your-plugin.json locales/your-plugin.*.json
+git add srcyour-plugin.json localesyour-plugin.*.json
 git commit -m "feat: add your-plugin to marketplace"
 git push origin main
 ```
 
 ### Step 7: Open Pull Request
 
-1. Go to [github.com/nirholas/plugin.delivery](https://github.com/nirholas/plugin.delivery)
+1. Go to [github.comsolizardkingplugin.delivery](https:github.comsolizardkingplugin.delivery)
 2. Click "Compare & pull request"
 3. Fill in the PR template with:
    - Plugin name and description
@@ -308,7 +308,7 @@ If you need to:
 
 Once your plugin is merged:
 
-1. **Build runs automatically** - The CI/CD pipeline builds the index
+1. **Build runs automatically** - The CICD pipeline builds the index
 2. **Plugin appears in store** - Usually within minutes of deployment
 3. **Users can install** - Via the SperaxOS Plugin Store
 4. **Analytics** - Track usage through your own analytics (if implemented)
@@ -317,7 +317,7 @@ Once your plugin is merged:
 
 To update an already-listed plugin:
 
-1. Update your `src/your-plugin.json` file
+1. Update your `srcyour-plugin.json` file
 2. Update locale files if descriptions changed
 3. Submit a PR with the changes
 4. Changes deploy automatically after merge
@@ -330,25 +330,25 @@ Learn from these official reference implementations:
 
 | Plugin | Type | Description | Repository |
 |--------|------|-------------|------------|
-| **CoinGecko** | OpenAPI | Cryptocurrency data | `public/openai/coingecko/` |
-| **DeFiLlama** | OpenAPI | DeFi analytics | `public/defillama/` |
-| **Search Engine** | Default | Web search | Templates: `templates/default/` |
-| **Markdown Demo** | Markdown | Formatted output | Templates: `templates/markdown/` |
-| **Interactive Widget** | Standalone | Full interaction | Templates: `templates/standalone/` |
+| **CoinGecko** | OpenAPI | Cryptocurrency data | `publicopenaicoingecko` |
+| **DeFiLlama** | OpenAPI | DeFi analytics | `publicdefillama` |
+| **Search Engine** | Default | Web search | Templates: `templatesdefault` |
+| **Markdown Demo** | Markdown | Formatted output | Templates: `templatesmarkdown` |
+| **Interactive Widget** | Standalone | Full interaction | Templates: `templatesstandalone` |
 
 ---
 
 ## Getting Help
 
 - **Documentation:** This guide and related docs
-- **GitHub Issues:** [github.com/nirholas/plugin.delivery/issues](https://github.com/nirholas/plugin.delivery/issues)
-- **Twitter/X:** [@nichxbt](https://x.com/nichxbt)
+- **GitHub Issues:** [github.comsolizardkingplugin.deliveryissues](https:github.comsolizardkingplugin.deliveryissues)
+- **TwitterX:** [@nichxbt](https:x.comnichxbt)
 
 ---
 
 ## Next Steps
 
-- [Quick Start Guide](./QUICK_START.md) - Build your first plugin
-- [Plugin Manifest Reference](./PLUGIN_MANIFEST.md) - Complete manifest documentation
-- [Plugin Development Guide](./PLUGIN_DEVELOPMENT_GUIDE.md) - Full development documentation
+- [Quick Start Guide](.QUICK_START.md) - Build your first plugin
+- [Plugin Manifest Reference](.PLUGIN_MANIFEST.md) - Complete manifest documentation
+- [Plugin Development Guide](.PLUGIN_DEVELOPMENT_GUIDE.md) - Full development documentation
 

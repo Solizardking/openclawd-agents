@@ -14,7 +14,7 @@ No. Creating an agent is about writing clear instructions in plain English. If y
 
 - **ChatGPT Custom GPTs**: Best for sharing publicly, has GPT Store
 - **Clawd Projects**: Best for document-heavy work, large context window
-- **AI Agents Library**: Best for using pre-built agents, DeFi/crypto focus, agent teams
+- **AI Agents Library**: Best for using pre-built agents, DeFicrypto focus, agent teams
 
 ### Can I use the same agent across platforms?
 
@@ -66,8 +66,8 @@ Test it 5-10 times with real scenarios. If you consistently get quality results 
 
 ### How do I submit an agent to AI Agents Library?
 
-1. Fork the repository: github.com/nirholas/AI-Agents-Library
-2. Create your agent in `/src/your-agent-name.json`
+1. Fork the repository: github.comsolizardkingagents
+2. Create your agent in `srcyour-agent-name.json`
 3. Test thoroughly
 4. Submit a Pull Request
 5. Our team reviews within 48-72 hours
@@ -114,7 +114,7 @@ Currently, the CLAWD portfolio agents (Dashboard, Trading Assistant, DCA Bot, et
 Yes, likely. Once **ClawdOS** is officially live in production, the domain may change to something like:
 
 - **clawd.io** for the main platform
-- **clawd.io/chat** for the ClawdOS chat interface
+- **clawd.iochat** for the ClawdOS chat interface
 - Different subdomains for specific portfolio features
 
 However, **everything is still in flux** and subject to change as the platform evolves.
@@ -123,8 +123,8 @@ However, **everything is still in flux** and subject to change as the platform e
 
 If you're building integrations or creating custom agents, be aware that:
 
-- Current URL: `https://clawd.fun/artifacts/portfolio/embed/*`
-- Future URL (tentative): `https://clawd.io/*` or similar
+- Current URL: `https:clawd.funartifactsportfolioembed*`
+- Future URL (tentative): `https:clawd.io*` or similar
 - Timeline: TBD based on ClawdOS production launch
 
 Monitor the repository for updates when the domain migration occurs.
@@ -327,10 +327,10 @@ For company-specific agents, keep private.
 
 ### Where can I get help?
 
-- **Documentation**: Read guides in /docs folder
+- **Documentation**: Read guides in docs folder
 - **Examples**: See EXAMPLES.md for annotated agents
 - **Community**: Join Discord for discussions
-- **Issues**: Open GitHub issue for bugs/suggestions
+- **Issues**: Open GitHub issue for bugssuggestions
 
 ### How do I report a bug?
 
@@ -340,7 +340,7 @@ Open an issue with:
 2. What you expected
 3. What actually happened
 4. Steps to reproduce
-5. Platform (ChatGPT/Clawd/AI Agents Library)
+5. Platform (ChatGPTClawdAI Agents Library)
 
 ### How do I request a feature?
 

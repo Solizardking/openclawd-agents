@@ -1,5 +1,5 @@
 {
-  "name": "@sperax/plugin-sdk",
+  "name": "@speraxplugin-sdk",
   "version": "1.0.0",
   "description": "SperaxOS Plugin SDK - Build plugins for SperaxOS",
   "keywords": [
@@ -9,33 +9,33 @@
     "plugin",
     "chat-plugin"
   ],
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nirholas/plugin.delivery.git"
+    "url": "https:github.comsolizardkingplugin.delivery.git"
   },
   "license": "MIT",
   "author": "Sperax <contact@sperax.io>",
   "sideEffects": false,
-  "main": "./index.ts",
-  "types": "./index.ts",
+  "main": ".index.ts",
+  "types": ".index.ts",
   "exports": {
     ".": {
-      "import": "./index.ts",
-      "require": "./index.ts",
-      "types": "./index.ts"
+      "import": ".index.ts",
+      "require": ".index.ts",
+      "types": ".index.ts"
     },
-    "./client": {
-      "import": "./client/index.ts",
-      "types": "./client/index.ts"
+    ".client": {
+      "import": ".clientindex.ts",
+      "types": ".clientindex.ts"
     },
-    "./schema": {
-      "import": "./schema/index.ts",
-      "types": "./schema/index.ts"
+    ".schema": {
+      "import": ".schemaindex.ts",
+      "types": ".schemaindex.ts"
     },
-    "./openapi": {
-      "import": "./openapi/index.ts",
-      "types": "./openapi/index.ts"
+    ".openapi": {
+      "import": ".openapiindex.ts",
+      "types": ".openapiindex.ts"
     }
   },
   "scripts": {
@@ -43,8 +43,8 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@apidevtools/swagger-parser": "^10.1.0",
-    "@types/json-schema": "^7.0.14",
+    "@apidevtoolsswagger-parser": "^10.1.0",
+    "@typesjson-schema": "^7.0.14",
     "openapi-jsonschema-parameters": "^12.1.3",
     "openapi-types": "^12.1.3",
     "zod": "^3.24.1",
@@ -54,7 +54,7 @@
     "react": ">=18"
   },
   "devDependencies": {
-    "@types/react": "^18",
+    "@typesreact": "^18",
     "typescript": "^5.7.3",
     "vitest": "^3.2.4"
   }

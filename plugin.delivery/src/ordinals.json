@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "ordinals",
-  "manifest": "https://plugin.delivery/ordinals/manifest.json",
+  "manifest": "https:plugin.deliveryordinalsmanifest.json",
   "meta": {
     "avatar": "🔶",
     "description": "Bitcoin ordinals inscriptions and collection data",

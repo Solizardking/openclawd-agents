@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "defillama",
-  "manifest": "https://plugin.delivery/defillama/manifest.json",
+  "manifest": "https:plugin.deliverydefillamamanifest.json",
   "meta": {
     "avatar": "🦙",
     "description": "DeFi analytics with TVL, yields, stablecoins across 3000+ protocols",

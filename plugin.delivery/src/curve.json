@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "curve",
-  "manifest": "https://plugin.delivery/curve/manifest.json",
+  "manifest": "https:plugin.deliverycurvemanifest.json",
   "meta": {
     "avatar": "🌀",
     "description": "Curve pools, stablecoin APYs, and gauge weights",

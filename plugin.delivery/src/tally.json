@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "tally",
-  "manifest": "https://plugin.delivery/tally/manifest.json",
+  "manifest": "https:plugin.deliverytallymanifest.json",
   "meta": {
     "avatar": "🗳️",
     "description": "On-chain governance tracking and proposal data",

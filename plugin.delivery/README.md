@@ -4,19 +4,19 @@
 
 **AI Function Call Plugins & Tools for SperaxOS**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https:img.shields.iobadgeLicense-MIT-yellow.svg)](https:opensource.orglicensesMIT)
 
-**Live:** [`plugin.delivery`](https://plugin.delivery)
+**Live:** [`plugin.delivery`](https:plugin.delivery)
 
 [📚 Docs](#documentation) • [🚀 Quick Start](#quick-start) • [📦 Templates](#plugin-templates) • [🎨 Plugin Types](#plugin-types) • [🔧 Development](#development)
 
-</div>
+<div>
  
 ---
 
 ## What Is Plugin Delivery? 
 
-The **official plugin marketplace and SDK** for SperaxOS — a crypto/DeFi-focused AI assistant platform.
+The **official plugin marketplace and SDK** for SperaxOS — a cryptoDeFi-focused AI assistant platform.
 
 | Feature | Description |
 |---------|-------------|
@@ -53,7 +53,7 @@ SperaxOS supports **4 distinct plugin types**, each optimized for different use 
 |------|-----------|----------|------------|
 | **Default** | Server-rendered JSON → AI formats | Data APIs, lookups | ⭐ Simple |
 | **Markdown** | Pre-formatted rich text | Documentation, reports | ⭐ Simple |
-| **Standalone** | Full React/HTML app in iframe | Interactive dashboards | ⭐⭐⭐ Advanced |
+| **Standalone** | Full ReactHTML app in iframe | Interactive dashboards | ⭐⭐⭐ Advanced |
 | **OpenAPI** | Auto-generated from spec | Existing APIs | ⭐⭐ Medium |
 
 ### Default Plugins
@@ -86,13 +86,13 @@ Returns pre-formatted Markdown that displays directly in chat.
 
 ### Standalone Plugins (Artifacts)
 
-Embeds a full React/HTML application in an iframe within the chat.
+Embeds a full ReactHTML application in an iframe within the chat.
 
 ```json
 {
   "ui": {
     "mode": "standalone",
-    "url": "https://your-plugin.com/ui",
+    "url": "https:your-plugin.comui",
     "height": 400
   }
 }
@@ -108,7 +108,7 @@ Auto-generated from an OpenAPI 3.x specification. No custom code needed.
 
 ```json
 {
-  "openapi": "https://your-api.com/openapi.json"
+  "openapi": "https:your-api.comopenapi.json"
 }
 ```
 
@@ -132,14 +132,14 @@ Artifacts are **rich interactive content** that plugins can render directly in c
 Render raw HTML directly:
 
 ```typescript
-// In your plugin API response
+ In your plugin API response
 return {
   type: 'html',
   content: `
     <div style="padding: 20px;">
-      <h2>Price Alert</h2>
-      <p>ETH crossed $3,500!</p>
-    </div>
+      <h2>Price Alert<h2>
+      <p>ETH crossed $3,500!<p>
+    <div>
   `
 };
 ```
@@ -149,14 +149,14 @@ return {
 Render React components (standalone plugins):
 
 ```tsx
-// ui/page.tsx
+ uipage.tsx
 export default function PriceChart({ data }) {
   return (
     <div className="p-4">
       <LineChart data={data}>
-        <Line dataKey="price" stroke="#22c55e" />
-      </LineChart>
-    </div>
+        <Line dataKey="price" stroke="#22c55e" >
+      <LineChart>
+    <div>
   );
 }
 ```
@@ -169,7 +169,7 @@ Embed external content:
 {
   "ui": {
     "mode": "standalone",
-    "url": "https://tradingview.com/chart/?symbol=BTCUSD",
+    "url": "https:tradingview.comchart?symbol=BTCUSD",
     "height": 500
   }
 }
@@ -180,9 +180,9 @@ Embed external content:
 Standalone plugins can trigger additional function calls:
 
 ```typescript
-import { speraxOS } from '@sperax/plugin-sdk/client';
+import { speraxOS } from '@speraxplugin-sdkclient';
 
-// Trigger a new function call from your UI
+ Trigger a new function call from your UI
 speraxOS.triggerFunctionCall({
   name: 'getTokenDetails',
   arguments: { token: 'ETH' }
@@ -197,18 +197,18 @@ Get started fast with our official templates:
 
 | Template | Type | Description | Use Case |
 |----------|------|-------------|----------|
-| [**basic**](./templates/basic) | Default | Standard plugin with API endpoint | Simple data lookups |
-| [**default**](./templates/default) | Default | Plugin with settings UI | Configurable plugins |
-| [**markdown**](./templates/markdown) | Markdown | Rich text output | Formatted reports |
-| [**openapi**](./templates/openapi) | OpenAPI | Auto-generated from spec | Existing APIs |
-| [**settings**](./templates/settings) | Default | Plugin with user preferences | Personalized tools |
-| [**standalone**](./templates/standalone) | Standalone | Full React application | Interactive dashboards |
+| [**basic**](.templatesbasic) | Default | Standard plugin with API endpoint | Simple data lookups |
+| [**default**](.templatesdefault) | Default | Plugin with settings UI | Configurable plugins |
+| [**markdown**](.templatesmarkdown) | Markdown | Rich text output | Formatted reports |
+| [**openapi**](.templatesopenapi) | OpenAPI | Auto-generated from spec | Existing APIs |
+| [**settings**](.templatessettings) | Default | Plugin with user preferences | Personalized tools |
+| [**standalone**](.templatesstandalone) | Standalone | Full React application | Interactive dashboards |
 
 ### Using a Template
 
 ```bash
 # Clone template to new directory
-cp -r templates/standalone my-plugin
+cp -r templatesstandalone my-plugin
 cd my-plugin
 
 # Install dependencies
@@ -221,13 +221,13 @@ bun dev
 ### Template Structure
 
 ```
-templates/standalone/
-├── public/
+templatesstandalone
+├── public
 │   └── manifest.json    # Plugin manifest
-├── src/
-│   ├── api/            # API endpoints
+├── src
+│   ├── api            # API endpoints
 │   │   └── index.ts    # Main handler
-│   └── ui/             # React UI (standalone only)
+│   └── ui             # React UI (standalone only)
 │       └── page.tsx    # UI component
 ├── package.json
 └── README.md
@@ -240,22 +240,22 @@ templates/standalone/
 ### 1. Install the SDK
 
 ```bash
-bun add @sperax/plugin-sdk
+bun add @speraxplugin-sdk
 # or
-npm install @sperax/plugin-sdk
+npm install @speraxplugin-sdk
 ```
 
 ### 2. Create manifest.json
 
 ```json
 {
-  "$schema": "https://plugin.delivery/schema.json",
+  "$schema": "https:plugin.deliveryschema.json",
   "identifier": "my-crypto-plugin",
   "api": [
     {
       "name": "getPrice",
       "description": "Get cryptocurrency price",
-      "url": "https://my-plugin.vercel.app/api/price",
+      "url": "https:my-plugin.vercel.appapiprice",
       "parameters": {
         "type": "object",
         "properties": {
@@ -280,12 +280,12 @@ npm install @sperax/plugin-sdk
 ### 3. Create API Handler
 
 ```typescript
-// api/price.ts
+ apiprice.ts
 export default async function handler(req: Request) {
   const { coin } = await req.json();
   
   const res = await fetch(
-    `https://api.coingecko.com/api/v3/simple/price?ids=${coin}&vs_currencies=usd`
+    `https:api.coingecko.comapiv3simpleprice?ids=${coin}&vs_currencies=usd`
   );
   const data = await res.json();
   
@@ -312,14 +312,14 @@ vercel --prod
 
 | Guide | Description |
 |-------|-------------|
-| [📖 Plugin Development Guide](./docs/PLUGIN_DEVELOPMENT_GUIDE.md) | Complete development walkthrough |
-| [📋 Plugin Manifest Reference](./docs/PLUGIN_MANIFEST.md) | Full manifest.json specification |
-| [🎨 Plugin Types Guide](./docs/PLUGIN_TYPES.md) | Default, Markdown, Standalone explained |
-| [🔌 SDK API Reference](./docs/SDK_API_REFERENCE.md) | Client SDK documentation |
-| [🌐 OpenAPI Integration](./docs/OPENAPI_INTEGRATION.md) | Using OpenAPI specs |
-| [💬 Communication Guide](./docs/COMMUNICATION_GUIDE.md) | Plugin ↔ Host messaging |
-| [🎭 Artifacts Guide](./docs/ARTIFACTS_GUIDE.md) | Rich UI components |
-| [⚡ Complete Guide](./docs/SPERAXOS_PLUGIN_COMPLETE_GUIDE.md) | Everything in one doc |
+| [📖 Plugin Development Guide](.docsPLUGIN_DEVELOPMENT_GUIDE.md) | Complete development walkthrough |
+| [📋 Plugin Manifest Reference](.docsPLUGIN_MANIFEST.md) | Full manifest.json specification |
+| [🎨 Plugin Types Guide](.docsPLUGIN_TYPES.md) | Default, Markdown, Standalone explained |
+| [🔌 SDK API Reference](.docsSDK_API_REFERENCE.md) | Client SDK documentation |
+| [🌐 OpenAPI Integration](.docsOPENAPI_INTEGRATION.md) | Using OpenAPI specs |
+| [💬 Communication Guide](.docsCOMMUNICATION_GUIDE.md) | Plugin ↔ Host messaging |
+| [🎭 Artifacts Guide](.docsARTIFACTS_GUIDE.md) | Rich UI components |
+| [⚡ Complete Guide](.docsSPERAXOS_PLUGIN_COMPLETE_GUIDE.md) | Everything in one doc |
 
 ---
 
@@ -329,8 +329,8 @@ vercel --prod
 
 | Plugin | Description | Type | API |
 |--------|-------------|------|-----|
-| 🪙 **[CoinGecko Crypto](./src/coingecko.json)** | Prices, trends, market data for 1M+ tokens | OpenAPI | Free |
-| 🦙 **[DeFiLlama Analytics](./src/defillama.json)** | TVL, yields, stablecoins, protocol metrics | Default | Free |
+| 🪙 **[CoinGecko Crypto](.srccoingecko.json)** | Prices, trends, market data for 1M+ tokens | OpenAPI | Free |
+| 🦙 **[DeFiLlama Analytics](.srcdefillama.json)** | TVL, yields, stablecoins, protocol metrics | Default | Free |
 
 ### Coming Soon
 
@@ -353,7 +353,7 @@ vercel --prod
 
 ```bash
 # Clone
-git clone https://github.com/nirholas/plugin.delivery.git
+git clone https:github.comsolizardkingplugin.delivery.git
 cd plugins
 
 # Install
@@ -380,18 +380,18 @@ bun dev
 ### Step-by-Step Workflow
 
 > ⚠️ **CRITICAL:** You MUST create both files or the build will fail:
-> 1. `src/[plugin-name].json` - Plugin definition
-> 2. `locales/[plugin-name].en-US.json` - Locale file (**REQUIRED**)
+> 1. `src[plugin-name].json` - Plugin definition
+> 2. `locales[plugin-name].en-US.json` - Locale file (**REQUIRED**)
 
-1. **Create plugin definition** in `src/[plugin-name].json`:
+1. **Create plugin definition** in `src[plugin-name].json`:
 
 ```json
 {
   "author": "Your Name",
   "createdAt": "2025-12-29",
-  "homepage": "https://example.com",
+  "homepage": "https:example.com",
   "identifier": "my-plugin",
-  "manifest": "https://plugin.delivery/my-plugin/manifest.json",
+  "manifest": "https:plugin.deliverymy-pluginmanifest.json",
   "meta": {
     "avatar": "🔌",
     "description": "What your plugin does",
@@ -403,7 +403,7 @@ bun dev
 }
 ```
 
-2. **Create locale file** in `locales/[plugin-name].en-US.json` (**REQUIRED**):
+2. **Create locale file** in `locales[plugin-name].en-US.json` (**REQUIRED**):
 
 ```json
 {
@@ -415,15 +415,15 @@ bun dev
 }
 ```
 
-3. **Create manifest** in `public/[plugin-name]/manifest.json`:
+3. **Create manifest** in `public[plugin-name]manifest.json`:
 
 ```json
 {
-  "$schema": "https://plugin.delivery/schema.json",
+  "$schema": "https:plugin.deliveryschema.json",
   "identifier": "my-plugin",
   "api": [
     {
-      "url": "https://plugin.delivery/api/my-plugin/endpoint",
+      "url": "https:plugin.deliveryapimy-pluginendpoint",
       "name": "myFunction",
       "description": "What this function does",
       "parameters": {
@@ -444,9 +444,9 @@ bun dev
 }
 ```
 
-4. **Create API endpoints** in `api/[plugin-name]/[endpoint].ts`
+4. **Create API endpoints** in `api[plugin-name][endpoint].ts`
 
-5. **⚠️ REQUIRED: Create locale file** `locales/[plugin-name].en-US.json`:
+5. **⚠️ REQUIRED: Create locale file** `locales[plugin-name].en-US.json`:
 
 ```json
 {
@@ -479,7 +479,7 @@ bun run build
 8. **Commit and push**:
 
 ```bash
-git add src/[plugin-name].json locales/[plugin-name].*.json
+git add src[plugin-name].json locales[plugin-name].*.json
 git commit -m "feat: add [plugin-name] plugin"
 git push
 ```
@@ -489,24 +489,24 @@ git push
 ### Project Structure
 
 ```
-plugins/
-├── packages/
-│   ├── sdk/              # @sperax/plugin-sdk
-│   └── gateway/          # @sperax/chat-plugins-gateway
-├── templates/            # Starter templates
-│   ├── basic/
-│   ├── default/
-│   ├── markdown/
-│   ├── openapi/
-│   ├── settings/
-│   └── standalone/
-├── public/               # Static files (auto-generated)
+plugins
+├── packages
+│   ├── sdk              # @speraxplugin-sdk
+│   └── gateway          # @speraxchat-plugins-gateway
+├── templates            # Starter templates
+│   ├── basic
+│   ├── default
+│   ├── markdown
+│   ├── openapi
+│   ├── settings
+│   └── standalone
+├── public               # Static files (auto-generated)
 │   ├── index.json        # Plugin registry
-│   └── openai/           # OpenAPI manifests
-├── src/                  # Plugin definitions
-├── locales/              # i18n translations
-├── docs/                 # Documentation
-└── api/                  # Serverless functions
+│   └── openai           # OpenAPI manifests
+├── src                  # Plugin definitions
+├── locales              # i18n translations
+├── docs                 # Documentation
+└── api                  # Serverless functions
 ```
 
 ---
@@ -515,8 +515,8 @@ plugins/
 
 | Package | Description | npm |
 |---------|-------------|-----|
-| `@sperax/plugin-sdk` | Plugin SDK for building SperaxOS plugins | [![npm](https://img.shields.io/npm/v/@sperax/plugin-sdk)](https://www.npmjs.com/package/@sperax/plugin-sdk) |
-| `@sperax/chat-plugins-gateway` | Gateway service for routing plugin calls | [![npm](https://img.shields.io/npm/v/@sperax/chat-plugins-gateway)](https://www.npmjs.com/package/@sperax/chat-plugins-gateway) |
+| `@speraxplugin-sdk` | Plugin SDK for building SperaxOS plugins | [![npm](https:img.shields.ionpmv@speraxplugin-sdk)](https:www.npmjs.compackage@speraxplugin-sdk) |
+| `@speraxchat-plugins-gateway` | Gateway service for routing plugin calls | [![npm](https:img.shields.ionpmv@speraxchat-plugins-gateway)](https:www.npmjs.compackage@speraxchat-plugins-gateway) |
 
 ### SDK Usage
 
@@ -525,10 +525,10 @@ import {
   pluginManifestSchema,
   createPluginResponse,
   PluginError 
-} from '@sperax/plugin-sdk';
+} from '@speraxplugin-sdk';
 
-// Client-side (in standalone UI)
-import { speraxOS } from '@sperax/plugin-sdk/client';
+ Client-side (in standalone UI)
+import { speraxOS } from '@speraxplugin-sdkclient';
 ```
 
 ---
@@ -550,25 +550,25 @@ SperaxOS → Gateway → Plugin API
 
 ```bash
 # Clone gateway
-cd packages/gateway
+cd packagesgateway
 
 # Deploy
 vercel --prod
 
 # Set in SperaxOS
-PLUGINS_GATEWAY_URL=https://your-gateway.vercel.app
+PLUGINS_GATEWAY_URL=https:your-gateway.vercel.app
 ```
 
 ---
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](./CONTRIBUTING.md).
+We welcome contributions! See [CONTRIBUTING.md](.CONTRIBUTING.md).
 
 ### Submit a Plugin
 
-1. **Option A:** Open a [Plugin Submission](https://github.com/nirholas/plugin.delivery/issues/new?template=plugin_submission.md) issue
-2. **Option B:** Submit a PR adding your plugin to `src/`
+1. **Option A:** Open a [Plugin Submission](https:github.comsolizardkingplugin.deliveryissuesnew?template=plugin_submission.md) issue
+2. **Option B:** Submit a PR adding your plugin to `src`
 
 ### Requirements
 
@@ -583,31 +583,31 @@ We welcome contributions! See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 | Resource | URL |
 |----------|-----|
-| 🌐 **Plugin Index** | [plugin.delivery](https://plugin.delivery) |
-| 📦 **SDK on npm** | [@sperax/plugin-sdk](https://www.npmjs.com/package/@sperax/plugin-sdk) |
-| 🐙 **GitHub** | [github.com/nirholas/plugins](https://github.com/nirholas/plugin.delivery) |
-| 🐦 **Twitter/X** | [@nichxbt](https://x.com/nichxbt) |
+| 🌐 **Plugin Index** | [plugin.delivery](https:plugin.delivery) |
+| 📦 **SDK on npm** | [@speraxplugin-sdk](https:www.npmjs.compackage@speraxplugin-sdk) |
+| 🐙 **GitHub** | [github.comsolizardkingplugin.delivery](https:github.comsolizardkingplugin.delivery) |
+| 🐦 **TwitterX** | [@nichxbt](https:x.comnichxbt) |
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/nirholas/plugin.delivery)
+[![Deploy with Vercel](https:vercel.combutton)](https:vercel.comnewclone?repository-url=https:github.comsolizardkingplugin.delivery)
 
 ---
 
 ## License
 
-MIT © [Sperax](https://sperax.io)
+MIT © [Sperax](https:sperax.io)
 
 ---
 
 <div align="center">
 
-**[🔌 plugin.delivery](https://plugin.delivery)** — AI Function Calls for the Crypto Era
+**[🔌 plugin.delivery](https:plugin.delivery)** — AI Function Calls for the Crypto Era
 
-Built with ❤️ by [nich](https://x.com/nichxbt)
+Built with ❤️ by [nich](https:x.comnichxbt)
 
-</div>
+<div>
 
 <details>
-<summary>.</summary>
+<summary>.<summary>
 # ERC-8004 Keywords & SEO Terms
 
 > Comprehensive keyword list for ERC-8004 Trustless Agents ecosystem
@@ -748,7 +748,7 @@ DeFi agent, DeFi bot, DeFi automation, DeFi yield, DeFi farming, DeFi staking, D
 
 ## Industry & Vertical Keywords
 
-healthcare agent, medical agent, clinical agent, diagnostic agent, treatment agent, pharmaceutical agent, drug discovery agent, patient agent, doctor agent, nurse agent, hospital agent, clinic agent, telemedicine agent, telehealth agent, health monitoring agent, wellness agent, fitness agent, nutrition agent, mental health agent, therapy agent, counseling agent, psychology agent, psychiatry agent, insurance agent, claims agent, underwriting agent, risk assessment agent, actuarial agent, policy agent, coverage agent, benefits agent, reimbursement agent, billing agent, invoicing agent, accounting agent, bookkeeping agent, tax agent, audit agent, compliance agent, regulatory agent, legal agent, contract agent, agreement agent, negotiation agent, dispute agent, arbitration agent, mediation agent, litigation agent, court agent, judge agent, lawyer agent, attorney agent, paralegal agent, notary agent, real estate agent, property agent, housing agent, rental agent, lease agent, mortgage agent, appraisal agent, valuation agent, inspection agent, construction agent, architecture agent, engineering agent, design agent, planning agent, zoning agent, permit agent, licensing agent, certification agent, accreditation agent, quality agent, testing agent, inspection agent, manufacturing agent, production agent, assembly agent, logistics agent, supply chain agent, inventory agent, warehouse agent, shipping agent, delivery agent, transportation agent, fleet agent, routing agent, dispatch agent, tracking agent, monitoring agent, surveillance agent, security agent, protection agent, safety agent, emergency agent, disaster agent, crisis agent, response agent, recovery agent, restoration agent, maintenance agent, repair agent, service agent, support agent, helpdesk agent, ticketing agent, incident agent, problem agent, change agent, release agent, deployment agent, configuration agent, asset agent, resource agent, capacity agent, performance agent, optimization agent, efficiency agent, productivity agent, automation agent, integration agent, migration agent, transformation agent, modernization agent, innovation agent, research agent, development agent, experimentation agent, prototyping agent, testing agent, validation agent, verification agent, certification agent, documentation agent, training agent, education agent, learning agent, teaching agent, tutoring agent, mentoring agent, coaching agent, consulting agent, advisory agent, strategy agent, planning agent, forecasting agent, prediction agent, analysis agent, reporting agent, visualization agent, dashboard agent, monitoring agent, alerting agent, notification agent, communication agent, collaboration agent, coordination agent, scheduling agent, calendar agent, meeting agent, conference agent, presentation agent, demonstration agent, proposal agent, quotation agent, estimation agent, budgeting agent, costing agent, pricing agent, discount agent, promotion agent, marketing agent, advertising agent, branding agent, campaign agent, outreach agent, engagement agent, conversion agent, retention agent, loyalty agent, advocacy agent, referral agent, partnership agent, alliance agent, consortium agent, federation agent, network agent, community agent, ecosystem agent, platform agent, marketplace agent, exchange agent, trading agent, brokerage agent, clearing agent, settlement agent, custody agent, escrow agent, trust agent, fiduciary agent, investment agent, portfolio agent, wealth agent, asset management agent, fund agent, hedge fund agent, mutual fund agent, ETF agent, index agent, bond agent, equity agent, derivative agent, option agent, future agent, swap agent, commodity agent, currency agent, forex agent, crypto agent, bitcoin agent, ethereum agent, altcoin agent, token agent, NFT agent, DeFi agent, yield agent, staking agent, lending agent, borrowing agent, liquidity agent, AMM agent, DEX agent, CEX agent, bridge agent, oracle agent, governance agent, DAO agent, treasury agent, proposal agent, voting agent, delegation agent, staking agent, validator agent, node agent, miner agent, block agent, transaction agent, gas agent, fee agent, reward agent, penalty agent, slashing agent, epoch agent, finality agent, consensus agent, proof agent, attestation agent, signature agent, encryption agent, decryption agent, hashing agent, merkle agent, trie agent, state agent, storage agent, memory agent, cache agent, database agent, query agent, index agent, search agent, retrieval agent, ranking agent, recommendation agent, personalization agent, segmentation agent, targeting agent, attribution agent, analytics agent, metrics agent, KPI agent, OKR agent, goal agent, objective agent, milestone agent, deadline agent, timeline agent, roadmap agent, backlog agent, sprint agent, iteration agent, release agent, version agent, changelog agent, documentation agent, specification agent, requirement agent, user story agent, acceptance criteria agent, test case agent, bug agent, issue agent, ticket agent, task agent, subtask agent, epic agent, feature agent, enhancement agent, improvement agent, optimization agent, refactoring agent, debugging agent, profiling agent, benchmarking agent, load testing agent, stress testing agent, penetration testing agent, security testing agent, vulnerability agent, exploit agent, patch agent, hotfix agent, update agent, upgrade agent, migration agent, rollback agent, backup agent, restore agent, disaster recovery agent, business continuity agent, high availability agent, fault tolerance agent, redundancy agent, replication agent, synchronization agent, consistency agent, durability agent, availability agent, partition tolerance agent, CAP agent, ACID agent, BASE agent, eventual consistency agent, strong consistency agent, linearizability agent, serializability agent, isolation agent, atomicity agent, transaction agent, commit agent, rollback agent, savepoint agent, checkpoint agent, snapshot agent, backup agent, archive agent, retention agent, lifecycle agent, expiration agent, deletion agent, purging agent, cleanup agent, garbage collection agent, memory management agent, resource management agent, capacity planning agent, scaling agent, autoscaling agent, load balancing agent, traffic management agent, rate limiting agent, throttling agent, circuit breaker agent, retry agent, timeout agent, fallback agent, graceful degradation agent, feature flag agent, A/B testing agent, canary deployment agent, blue-green deployment agent, rolling deployment agent, immutable deployment agent, infrastructure agent, platform agent, container agent, kubernetes agent, docker agent, serverless agent, function agent, lambda agent, edge agent, CDN agent, caching agent, proxy agent, gateway agent, API gateway agent, service mesh agent, sidecar agent, envoy agent, istio agent, linkerd agent, consul agent, vault agent, terraform agent, ansible agent, puppet agent, chef agent, saltstack agent, cloudformation agent, pulumi agent, crossplane agent, argocd agent, fluxcd agent, jenkins agent, github actions agent, gitlab CI agent, circleci agent, travisci agent, drone agent, tekton agent, spinnaker agent, harness agent, octopus agent, buildkite agent, teamcity agent, bamboo agent, azure devops agent, AWS codepipeline agent, GCP cloud build agent, monitoring agent, observability agent, logging agent, tracing agent, metrics agent, alerting agent, incident management agent, on-call agent, pagerduty agent, opsgenie agent, victorops agent, datadog agent, newrelic agent, dynatrace agent, splunk agent, elastic agent, prometheus agent, grafana agent, loki agent, tempo agent, jaeger agent, zipkin agent, opentelemetry agent, sentry agent, rollbar agent, bugsnag agent, honeybadger agent, raygun agent, airbrake agent
+healthcare agent, medical agent, clinical agent, diagnostic agent, treatment agent, pharmaceutical agent, drug discovery agent, patient agent, doctor agent, nurse agent, hospital agent, clinic agent, telemedicine agent, telehealth agent, health monitoring agent, wellness agent, fitness agent, nutrition agent, mental health agent, therapy agent, counseling agent, psychology agent, psychiatry agent, insurance agent, claims agent, underwriting agent, risk assessment agent, actuarial agent, policy agent, coverage agent, benefits agent, reimbursement agent, billing agent, invoicing agent, accounting agent, bookkeeping agent, tax agent, audit agent, compliance agent, regulatory agent, legal agent, contract agent, agreement agent, negotiation agent, dispute agent, arbitration agent, mediation agent, litigation agent, court agent, judge agent, lawyer agent, attorney agent, paralegal agent, notary agent, real estate agent, property agent, housing agent, rental agent, lease agent, mortgage agent, appraisal agent, valuation agent, inspection agent, construction agent, architecture agent, engineering agent, design agent, planning agent, zoning agent, permit agent, licensing agent, certification agent, accreditation agent, quality agent, testing agent, inspection agent, manufacturing agent, production agent, assembly agent, logistics agent, supply chain agent, inventory agent, warehouse agent, shipping agent, delivery agent, transportation agent, fleet agent, routing agent, dispatch agent, tracking agent, monitoring agent, surveillance agent, security agent, protection agent, safety agent, emergency agent, disaster agent, crisis agent, response agent, recovery agent, restoration agent, maintenance agent, repair agent, service agent, support agent, helpdesk agent, ticketing agent, incident agent, problem agent, change agent, release agent, deployment agent, configuration agent, asset agent, resource agent, capacity agent, performance agent, optimization agent, efficiency agent, productivity agent, automation agent, integration agent, migration agent, transformation agent, modernization agent, innovation agent, research agent, development agent, experimentation agent, prototyping agent, testing agent, validation agent, verification agent, certification agent, documentation agent, training agent, education agent, learning agent, teaching agent, tutoring agent, mentoring agent, coaching agent, consulting agent, advisory agent, strategy agent, planning agent, forecasting agent, prediction agent, analysis agent, reporting agent, visualization agent, dashboard agent, monitoring agent, alerting agent, notification agent, communication agent, collaboration agent, coordination agent, scheduling agent, calendar agent, meeting agent, conference agent, presentation agent, demonstration agent, proposal agent, quotation agent, estimation agent, budgeting agent, costing agent, pricing agent, discount agent, promotion agent, marketing agent, advertising agent, branding agent, campaign agent, outreach agent, engagement agent, conversion agent, retention agent, loyalty agent, advocacy agent, referral agent, partnership agent, alliance agent, consortium agent, federation agent, network agent, community agent, ecosystem agent, platform agent, marketplace agent, exchange agent, trading agent, brokerage agent, clearing agent, settlement agent, custody agent, escrow agent, trust agent, fiduciary agent, investment agent, portfolio agent, wealth agent, asset management agent, fund agent, hedge fund agent, mutual fund agent, ETF agent, index agent, bond agent, equity agent, derivative agent, option agent, future agent, swap agent, commodity agent, currency agent, forex agent, crypto agent, bitcoin agent, ethereum agent, altcoin agent, token agent, NFT agent, DeFi agent, yield agent, staking agent, lending agent, borrowing agent, liquidity agent, AMM agent, DEX agent, CEX agent, bridge agent, oracle agent, governance agent, DAO agent, treasury agent, proposal agent, voting agent, delegation agent, staking agent, validator agent, node agent, miner agent, block agent, transaction agent, gas agent, fee agent, reward agent, penalty agent, slashing agent, epoch agent, finality agent, consensus agent, proof agent, attestation agent, signature agent, encryption agent, decryption agent, hashing agent, merkle agent, trie agent, state agent, storage agent, memory agent, cache agent, database agent, query agent, index agent, search agent, retrieval agent, ranking agent, recommendation agent, personalization agent, segmentation agent, targeting agent, attribution agent, analytics agent, metrics agent, KPI agent, OKR agent, goal agent, objective agent, milestone agent, deadline agent, timeline agent, roadmap agent, backlog agent, sprint agent, iteration agent, release agent, version agent, changelog agent, documentation agent, specification agent, requirement agent, user story agent, acceptance criteria agent, test case agent, bug agent, issue agent, ticket agent, task agent, subtask agent, epic agent, feature agent, enhancement agent, improvement agent, optimization agent, refactoring agent, debugging agent, profiling agent, benchmarking agent, load testing agent, stress testing agent, penetration testing agent, security testing agent, vulnerability agent, exploit agent, patch agent, hotfix agent, update agent, upgrade agent, migration agent, rollback agent, backup agent, restore agent, disaster recovery agent, business continuity agent, high availability agent, fault tolerance agent, redundancy agent, replication agent, synchronization agent, consistency agent, durability agent, availability agent, partition tolerance agent, CAP agent, ACID agent, BASE agent, eventual consistency agent, strong consistency agent, linearizability agent, serializability agent, isolation agent, atomicity agent, transaction agent, commit agent, rollback agent, savepoint agent, checkpoint agent, snapshot agent, backup agent, archive agent, retention agent, lifecycle agent, expiration agent, deletion agent, purging agent, cleanup agent, garbage collection agent, memory management agent, resource management agent, capacity planning agent, scaling agent, autoscaling agent, load balancing agent, traffic management agent, rate limiting agent, throttling agent, circuit breaker agent, retry agent, timeout agent, fallback agent, graceful degradation agent, feature flag agent, AB testing agent, canary deployment agent, blue-green deployment agent, rolling deployment agent, immutable deployment agent, infrastructure agent, platform agent, container agent, kubernetes agent, docker agent, serverless agent, function agent, lambda agent, edge agent, CDN agent, caching agent, proxy agent, gateway agent, API gateway agent, service mesh agent, sidecar agent, envoy agent, istio agent, linkerd agent, consul agent, vault agent, terraform agent, ansible agent, puppet agent, chef agent, saltstack agent, cloudformation agent, pulumi agent, crossplane agent, argocd agent, fluxcd agent, jenkins agent, github actions agent, gitlab CI agent, circleci agent, travisci agent, drone agent, tekton agent, spinnaker agent, harness agent, octopus agent, buildkite agent, teamcity agent, bamboo agent, azure devops agent, AWS codepipeline agent, GCP cloud build agent, monitoring agent, observability agent, logging agent, tracing agent, metrics agent, alerting agent, incident management agent, on-call agent, pagerduty agent, opsgenie agent, victorops agent, datadog agent, newrelic agent, dynatrace agent, splunk agent, elastic agent, prometheus agent, grafana agent, loki agent, tempo agent, jaeger agent, zipkin agent, opentelemetry agent, sentry agent, rollbar agent, bugsnag agent, honeybadger agent, raygun agent, airbrake agent
 
 ## Technology Stack Keywords
 
@@ -824,7 +824,7 @@ how to buy Bitcoin, how to buy Ethereum, how to buy crypto, best crypto exchange
 
 ## AI Search Terms Batch 1
 
-ChatGPT tutorial, how to use ChatGPT, ChatGPT tips and tricks, ChatGPT prompts, best ChatGPT prompts, ChatGPT for beginners, ChatGPT Plus worth it, ChatGPT vs Claude, ChatGPT vs Gemini, ChatGPT alternatives, ChatGPT API, ChatGPT integration, ChatGPT plugins, ChatGPT custom GPTs, how to create GPT, GPT store, GPT marketplace, Claude AI tutorial, how to use Claude, Claude prompts, Claude vs ChatGPT, Claude API, Claude for coding, Claude for writing, Claude for research, Anthropic AI, Constitutional AI, Claude 3, Claude Opus, Claude Sonnet, Claude Haiku, Gemini AI tutorial, how to use Gemini, Gemini vs ChatGPT, Gemini vs Claude, Gemini Pro, Gemini Ultra, Gemini API, Google AI, Google Bard, Perplexity AI, how to use Perplexity, Perplexity vs ChatGPT, AI search engine, AI answer engine, AI research tool, Copilot AI, Microsoft Copilot, Copilot for Word, Copilot for Excel, Copilot for PowerPoint, Copilot for Outlook, Copilot for Teams, GitHub Copilot tutorial, GitHub Copilot tips, Copilot for coding, AI pair programming, AI code completion, AI code generation, Cursor AI tutorial, how to use Cursor, Cursor vs Copilot, Cursor AI tips, Codeium tutorial, free AI coding, Tabnine tutorial, Amazon CodeWhisperer, AI coding assistant comparison, best AI for coding, AI for developers, AI for programmers, AI for software engineers, Midjourney tutorial, how to use Midjourney, Midjourney prompts, best Midjourney prompts, Midjourney v6, Midjourney tips, Midjourney styles, Midjourney aspect ratio, Midjourney parameters, Stable Diffusion tutorial, how to use Stable Diffusion, Stable Diffusion prompts, Stable Diffusion models, SDXL tutorial, Stable Diffusion local, ComfyUI tutorial, Automatic1111 tutorial, Stable Diffusion ControlNet, Stable Diffusion LoRA, how to train LoRA, custom AI model, fine-tune Stable Diffusion, DALL-E tutorial, how to use DALL-E, DALL-E 3, DALL-E prompts, DALL-E vs Midjourney, AI image generation comparison, best AI image generator, free AI image generator, AI art generator, AI avatar generator, AI headshot generator, AI photo editor, AI photo enhancer, AI background remover, AI image upscaler, AI image restoration, AI colorization, AI style transfer, AI image to image, AI inpainting, AI outpainting, Runway ML tutorial, Runway Gen-2, AI video generation, text to video AI, Sora AI, Pika Labs, Synthesia AI, AI video editing, AI video enhancement, AI video upscaling, AI video summarization, AI video transcription, ElevenLabs tutorial, AI voice cloning, AI voice generation, text to speech AI, best TTS AI, AI voiceover, AI narration, AI podcast, AI audiobook, Whisper AI, AI transcription, AI speech to text, AI meeting notes, Otter AI, Fireflies AI, AI meeting assistant, AI note taking, Notion AI, AI writing assistant, Jasper AI, Copy.ai, Writesonic, Rytr, AI copywriting, AI blog writing, AI article writing, AI SEO writing, AI content optimization, Surfer SEO AI, AI keyword research, AI content strategy, AI social media, AI Twitter, AI LinkedIn, AI Instagram, AI TikTok, AI content calendar, AI scheduling, Buffer AI, Hootsuite AI, AI influencer, AI UGC, AI marketing, AI advertising, AI ad copy, AI creative, AI campaign, AI targeting, AI personalization, AI recommendation, AI customer journey, AI funnel, AI conversion, AI analytics, AI attribution, AI reporting, AI dashboard, AI insights, AI predictions, AI forecasting, AI demand planning, AI inventory, AI supply chain, AI logistics, AI routing, AI scheduling, AI workforce, AI HR, AI recruiting, AI resume screening, AI interview, AI onboarding, AI training, AI learning, AI tutoring, AI education, Khan Academy AI, Duolingo AI, AI language learning, AI math tutor, AI science tutor, AI homework help, AI essay writing, AI thesis, AI research paper, AI citation, AI plagiarism checker, Grammarly AI, AI grammar, AI spelling, AI punctuation, AI writing style, AI tone, AI readability, AI accessibility, AI translation, DeepL, Google Translate AI, AI real-time translation, AI interpretation, AI localization, AI customer service, AI chatbot builder, Intercom AI, Zendesk AI, Freshdesk AI, AI support ticket, AI FAQ, AI knowledge base, AI self-service, AI escalation, AI sentiment analysis, AI feedback analysis, AI survey, AI NPS, AI customer insights, AI churn prediction, AI retention, AI upsell, AI cross-sell, AI sales, AI lead generation, AI lead scoring, AI prospecting, AI outreach, AI cold email, AI follow-up, AI CRM, Salesforce AI, HubSpot AI, AI pipeline, AI forecasting, AI quota, AI territory, AI compensation, AI coaching, AI enablement, AI productivity, AI time management, AI calendar, Calendly AI, AI scheduling assistant, AI email, AI inbox, AI email summary, AI email draft, AI email reply, Superhuman AI, AI task management, AI project management, AI Gantt, AI roadmap, AI sprint, AI agile, AI scrum, AI kanban, AI collaboration, AI whiteboard, AI brainstorm, AI ideation, AI mind map, AI diagram, AI flowchart, AI presentation, AI slides, AI deck, Tome AI, Gamma AI, Beautiful.ai, AI design, Canva AI, AI graphic design, AI logo, AI branding, AI color palette, AI font pairing, AI layout, AI template, AI mockup, AI prototype, Figma AI, AI UX, AI UI, AI wireframe, AI user research, AI usability testing, AI A/B testing, AI experimentation, AI feature flag, AI rollout, AI deployment, AI DevOps, AI infrastructure, AI cloud, AI serverless, AI container, AI Kubernetes, AI monitoring, AI observability, AI logging, AI tracing, AI alerting, AI incident, AI on-call, AI runbook, AI automation, AI script, AI workflow, Zapier AI, Make AI, n8n AI, AI integration, AI API, AI webhook, AI event, AI trigger, AI action, AI condition, AI loop, AI variable, AI function, AI module, AI component, AI library, AI framework, AI SDK, AI toolkit, AI platform, AI marketplace, AI store, AI app, AI extension, AI plugin, AI add-on, AI integration
+ChatGPT tutorial, how to use ChatGPT, ChatGPT tips and tricks, ChatGPT prompts, best ChatGPT prompts, ChatGPT for beginners, ChatGPT Plus worth it, ChatGPT vs Claude, ChatGPT vs Gemini, ChatGPT alternatives, ChatGPT API, ChatGPT integration, ChatGPT plugins, ChatGPT custom GPTs, how to create GPT, GPT store, GPT marketplace, Claude AI tutorial, how to use Claude, Claude prompts, Claude vs ChatGPT, Claude API, Claude for coding, Claude for writing, Claude for research, Anthropic AI, Constitutional AI, Claude 3, Claude Opus, Claude Sonnet, Claude Haiku, Gemini AI tutorial, how to use Gemini, Gemini vs ChatGPT, Gemini vs Claude, Gemini Pro, Gemini Ultra, Gemini API, Google AI, Google Bard, Perplexity AI, how to use Perplexity, Perplexity vs ChatGPT, AI search engine, AI answer engine, AI research tool, Copilot AI, Microsoft Copilot, Copilot for Word, Copilot for Excel, Copilot for PowerPoint, Copilot for Outlook, Copilot for Teams, GitHub Copilot tutorial, GitHub Copilot tips, Copilot for coding, AI pair programming, AI code completion, AI code generation, Cursor AI tutorial, how to use Cursor, Cursor vs Copilot, Cursor AI tips, Codeium tutorial, free AI coding, Tabnine tutorial, Amazon CodeWhisperer, AI coding assistant comparison, best AI for coding, AI for developers, AI for programmers, AI for software engineers, Midjourney tutorial, how to use Midjourney, Midjourney prompts, best Midjourney prompts, Midjourney v6, Midjourney tips, Midjourney styles, Midjourney aspect ratio, Midjourney parameters, Stable Diffusion tutorial, how to use Stable Diffusion, Stable Diffusion prompts, Stable Diffusion models, SDXL tutorial, Stable Diffusion local, ComfyUI tutorial, Automatic1111 tutorial, Stable Diffusion ControlNet, Stable Diffusion LoRA, how to train LoRA, custom AI model, fine-tune Stable Diffusion, DALL-E tutorial, how to use DALL-E, DALL-E 3, DALL-E prompts, DALL-E vs Midjourney, AI image generation comparison, best AI image generator, free AI image generator, AI art generator, AI avatar generator, AI headshot generator, AI photo editor, AI photo enhancer, AI background remover, AI image upscaler, AI image restoration, AI colorization, AI style transfer, AI image to image, AI inpainting, AI outpainting, Runway ML tutorial, Runway Gen-2, AI video generation, text to video AI, Sora AI, Pika Labs, Synthesia AI, AI video editing, AI video enhancement, AI video upscaling, AI video summarization, AI video transcription, ElevenLabs tutorial, AI voice cloning, AI voice generation, text to speech AI, best TTS AI, AI voiceover, AI narration, AI podcast, AI audiobook, Whisper AI, AI transcription, AI speech to text, AI meeting notes, Otter AI, Fireflies AI, AI meeting assistant, AI note taking, Notion AI, AI writing assistant, Jasper AI, Copy.ai, Writesonic, Rytr, AI copywriting, AI blog writing, AI article writing, AI SEO writing, AI content optimization, Surfer SEO AI, AI keyword research, AI content strategy, AI social media, AI Twitter, AI LinkedIn, AI Instagram, AI TikTok, AI content calendar, AI scheduling, Buffer AI, Hootsuite AI, AI influencer, AI UGC, AI marketing, AI advertising, AI ad copy, AI creative, AI campaign, AI targeting, AI personalization, AI recommendation, AI customer journey, AI funnel, AI conversion, AI analytics, AI attribution, AI reporting, AI dashboard, AI insights, AI predictions, AI forecasting, AI demand planning, AI inventory, AI supply chain, AI logistics, AI routing, AI scheduling, AI workforce, AI HR, AI recruiting, AI resume screening, AI interview, AI onboarding, AI training, AI learning, AI tutoring, AI education, Khan Academy AI, Duolingo AI, AI language learning, AI math tutor, AI science tutor, AI homework help, AI essay writing, AI thesis, AI research paper, AI citation, AI plagiarism checker, Grammarly AI, AI grammar, AI spelling, AI punctuation, AI writing style, AI tone, AI readability, AI accessibility, AI translation, DeepL, Google Translate AI, AI real-time translation, AI interpretation, AI localization, AI customer service, AI chatbot builder, Intercom AI, Zendesk AI, Freshdesk AI, AI support ticket, AI FAQ, AI knowledge base, AI self-service, AI escalation, AI sentiment analysis, AI feedback analysis, AI survey, AI NPS, AI customer insights, AI churn prediction, AI retention, AI upsell, AI cross-sell, AI sales, AI lead generation, AI lead scoring, AI prospecting, AI outreach, AI cold email, AI follow-up, AI CRM, Salesforce AI, HubSpot AI, AI pipeline, AI forecasting, AI quota, AI territory, AI compensation, AI coaching, AI enablement, AI productivity, AI time management, AI calendar, Calendly AI, AI scheduling assistant, AI email, AI inbox, AI email summary, AI email draft, AI email reply, Superhuman AI, AI task management, AI project management, AI Gantt, AI roadmap, AI sprint, AI agile, AI scrum, AI kanban, AI collaboration, AI whiteboard, AI brainstorm, AI ideation, AI mind map, AI diagram, AI flowchart, AI presentation, AI slides, AI deck, Tome AI, Gamma AI, Beautiful.ai, AI design, Canva AI, AI graphic design, AI logo, AI branding, AI color palette, AI font pairing, AI layout, AI template, AI mockup, AI prototype, Figma AI, AI UX, AI UI, AI wireframe, AI user research, AI usability testing, AI AB testing, AI experimentation, AI feature flag, AI rollout, AI deployment, AI DevOps, AI infrastructure, AI cloud, AI serverless, AI container, AI Kubernetes, AI monitoring, AI observability, AI logging, AI tracing, AI alerting, AI incident, AI on-call, AI runbook, AI automation, AI script, AI workflow, Zapier AI, Make AI, n8n AI, AI integration, AI API, AI webhook, AI event, AI trigger, AI action, AI condition, AI loop, AI variable, AI function, AI module, AI component, AI library, AI framework, AI SDK, AI toolkit, AI platform, AI marketplace, AI store, AI app, AI extension, AI plugin, AI add-on, AI integration
 
 ## Blockchain Search Terms Batch 1
 
@@ -833,18 +833,18 @@ what is blockchain, blockchain explained, blockchain for beginners, blockchain t
 ## Google Search Terms Batch 1
 
 cryptocurrency, bitcoin, ethereum, blockchain, NFT, DeFi, Web3, metaverse, crypto wallet, crypto exchange, buy bitcoin, buy ethereum, buy crypto, crypto price, bitcoin price, ethereum price, altcoin, token, coin, digital currency, virtual currency, digital asset, crypto investment, crypto trading, crypto market, bull market, bear market, crypto crash, crypto recovery, crypto prediction, bitcoin prediction, ethereum prediction, price prediction, technical analysis, fundamental analysis, crypto news, breaking crypto news, crypto announcement, crypto update, crypto launch, new coin, new token, token launch, airdrop, free crypto, earn crypto, crypto rewards, staking, yield farming, liquidity mining, passive income crypto, crypto interest, crypto lending, crypto borrowing, crypto loan, collateral, liquidation, margin call, leverage trading, futures, options, derivatives, perpetual, long position, short position, hedge, arbitrage, market making, liquidity, volume, order book, bid ask, spread, slippage, gas, transaction fee, network fee, miner fee, priority fee, fast transaction, pending transaction, failed transaction, stuck transaction, speed up transaction, cancel transaction, wallet address, public key, private key, seed phrase, recovery phrase, mnemonic, backup wallet, restore wallet, import wallet, export wallet, connect wallet, disconnect wallet, approve transaction, sign transaction, confirm transaction, reject transaction, hardware wallet, software wallet, mobile wallet, desktop wallet, browser wallet, extension wallet, custodial wallet, non-custodial wallet, self-custody, cold storage, hot wallet, paper wallet, multi-sig, threshold signature, social recovery, account abstraction, smart wallet, email wallet, social login wallet, passkey, biometric, face ID, fingerprint, security key, 2FA, two-factor authentication, authenticator app, SMS verification, email verification, KYC, identity verification, compliance, regulated exchange, licensed exchange, centralized exchange, decentralized exchange, DEX, CEX, hybrid exchange, swap, trade, convert, exchange rate, market rate, limit order, market order, stop order, OCO, trailing stop, DCA, dollar cost averaging, recurring buy, auto-invest, savings, earn, rewards program, referral, affiliate, bonus, promotion, discount, fee discount, VIP, tier, level, volume discount, maker fee, taker fee, withdrawal fee, deposit fee, network selection, chain selection, cross-chain, bridge, wrap, unwrap, mint, burn, transfer, send, receive, deposit, withdraw, withdrawal limit, daily limit, monthly limit, verification level, account security, password, PIN, biometric lock, whitelist address, address book, transaction history, trade history, order history, portfolio, balance, available balance, locked balance, in orders, pending, processing, completed, confirmed, unconfirmed, mempool, block confirmation, finality, irreversible, rollback, refund, dispute, support ticket, customer service, help center, FAQ, knowledge base, tutorial, guide, how-to, step by step, beginner guide, advanced guide, pro tips, expert advice, strategy, technique, method, approach, framework, system, indicator, signal, alert, notification, price alert, portfolio alert, whale alert, large transaction, smart money, institutional, retail, sentiment, fear greed index, market sentiment, social sentiment, trending, viral, popular, top, best, worst, gainers, losers, volume leaders, most active, new listing, delisting, trading pair, base currency, quote currency, fiat, USD, EUR, GBP, JPY, CNY, KRW, INR, BRL, CAD, AUD, CHF, stablecoin, USDT, USDC, DAI, BUSD, TUSD, FRAX, LUSD, algorithmic stablecoin, backed stablecoin, collateralized, over-collateralized, under-collateralized, peg, depeg, redemption, reserve, audit, proof of reserves, transparency, trust, security, insurance, fund protection, SAFU, secure asset fund, compensation, recovery, hack, exploit, vulnerability, bug, patch, upgrade, fork, hard fork, soft fork, chain split, snapshot, migration, swap token, old token, new token, legacy, deprecated, sunset, end of life, roadmap, whitepaper, litepaper, documentation, technical documentation, API documentation, developer documentation, SDK, library, framework, tool, utility, resource, template, boilerplate, starter kit, example, sample, demo, tutorial project, test project, mainnet, testnet, devnet, local network, private network, public network, permissioned, permissionless, open source, closed source, proprietary, license, MIT, Apache, GPL, BSL, fair launch, VC backed, community owned, decentralized governance, DAO, proposal, vote, governance token, voting power, delegation, representative, council, committee, foundation, team, core contributors, developers, maintainers, auditors, advisors, investors, backers, supporters, community, ecosystem, network effect, adoption, growth, expansion, partnership, integration, collaboration, announcement, news, press release, blog post, article, report, analysis, research, study, survey, poll, statistics, data, metrics, KPI, benchmark, comparison, ranking, rating, review, feedback, testimonial, case study, success story, use case, application, implementation, deployment, production, live, active, operational, functional, working, available, accessible, usable, user-friendly, intuitive, simple, easy, straightforward, complex, advanced, sophisticated, powerful, flexible, customizable, configurable, scalable, performant, efficient, fast, quick, instant, real-time, near-instant, delayed, slow, congested, overloaded, capacity, throughput, bandwidth, latency, response time, uptime, availability, reliability, stability, consistency, durability, persistence, backup, redundancy, failover, disaster recovery, business continuity, SLA, guarantee, commitment, promise, expectation, requirement, specification, standard, protocol, interface, API, endpoint, method, function, parameter, argument, request, response, error, exception, status, code, message, log, trace, debug, monitor, alert, notification, webhook, callback, event, trigger, action, automation, workflow, process, pipeline, job, task, schedule, cron, timer, interval, delay, timeout, retry, fallback, circuit breaker, rate limit, throttle, quota, limit, cap, maximum, minimum, default, optional, required, mandatory, conditional, dynamic, static, constant, variable, configuration, setting, option, preference, profile, account, user, member, subscriber, customer, client, tenant, organization, team, group, role, permission, access, authorization, authentication, identity, credential, token, session, cookie, JWT, OAuth, OIDC, SAML, SSO, MFA, passwordless, magic link, OTP, TOTP, HOTP, backup code, recovery code, security question, security answer
-</details>
+<details>
 
 
 ---
 
 ## 🌐 Live HTTP Deployment
 
-**Plugin Delivery** is deployed and accessible over HTTP via [MCP Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http) transport — no local installation required.
+**Plugin Delivery** is deployed and accessible over HTTP via [MCP Streamable HTTP](https:modelcontextprotocol.iospecification2025-03-26basictransports#streamable-http) transport — no local installation required.
 
 **Endpoint:**
 ```
-https://modelcontextprotocol.name/mcp/plugin-delivery
+https:modelcontextprotocol.namemcpplugin-delivery
 ```
 
 ### Connect from any MCP Client
@@ -856,7 +856,7 @@ Add to your MCP client configuration (Claude Desktop, Cursor, SperaxOS, etc.):
   "mcpServers": {
     "plugin-delivery": {
       "type": "http",
-      "url": "https://modelcontextprotocol.name/mcp/plugin-delivery"
+      "url": "https:modelcontextprotocol.namemcpplugin-delivery"
     }
   }
 }
@@ -873,30 +873,30 @@ Add to your MCP client configuration (Claude Desktop, Cursor, SperaxOS, etc.):
 
 **Search AI plugins:**
 ```bash
-curl -X POST https://modelcontextprotocol.name/mcp/plugin-delivery \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_plugins","arguments":{"query":"weather"}}}'
+curl -X POST https:modelcontextprotocol.namemcpplugin-delivery \
+  -H "Content-Type: applicationjson" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"toolscall","params":{"name":"search_plugins","arguments":{"query":"weather"}}}'
 ```
 
 **Platform info:**
 ```bash
-curl -X POST https://modelcontextprotocol.name/mcp/plugin-delivery \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_plugin_info","arguments":{}}}'
+curl -X POST https:modelcontextprotocol.namemcpplugin-delivery \
+  -H "Content-Type: applicationjson" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"toolscall","params":{"name":"get_plugin_info","arguments":{}}}'
 ```
 
 ### List All Tools
 
 ```bash
-curl -X POST https://modelcontextprotocol.name/mcp/plugin-delivery \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+curl -X POST https:modelcontextprotocol.namemcpplugin-delivery \
+  -H "Content-Type: applicationjson" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"toolslist"}'
 ```
 
 ### Also Available On
 
-- **[SperaxOS](https://speraxos.vercel.app)** — Browse and install from the [MCP marketplace](https://speraxos.vercel.app/community/mcp)
-- **All 27 MCP servers** — See the full catalog at [modelcontextprotocol.name](https://modelcontextprotocol.name)
+- **[SperaxOS](https:speraxos.vercel.app)** — Browse and install from the [MCP marketplace](https:speraxos.vercel.appcommunitymcp)
+- **All 27 MCP servers** — See the full catalog at [modelcontextprotocol.name](https:modelcontextprotocol.name)
 
-> Powered by [modelcontextprotocol.name](https://modelcontextprotocol.name) — the open MCP HTTP gateway
+> Powered by [modelcontextprotocol.name](https:modelcontextprotocol.name) — the open MCP HTTP gateway
 

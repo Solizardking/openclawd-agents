@@ -23,8 +23,6 @@
       "agents": [
         {
           "id": "alpha-leak-detector",
-          "title": "Crypto Alpha & Signal Detector",
-          "description": "Identify trading alpha and early signals in DeFi markets",
           "category": "crypto",
           "tags": [
             "alpha",
@@ -37,8 +35,6 @@
         },
         {
           "id": "crypto-news-analyst",
-          "title": "Crypto News Analyst",
-          "description": "Aggregate and analyze breaking crypto news from CoinDesk, The Block, Decrypt, and major publications",
           "category": "crypto",
           "tags": [
             "news",
@@ -51,8 +47,6 @@
         },
         {
           "id": "narrative-trend-analyst",
-          "title": "Crypto Narrative & Trend Analyst",
-          "description": "Track and analyze dominant narratives and trends in crypto markets",
           "category": "crypto",
           "tags": [
             "narrative",
@@ -65,8 +59,6 @@
         },
         {
           "id": "spa-tokenomics-analyst",
-          "title": "SPA Tokenomics Analyst",
-          "description": "Expert in SPA token economics, staking rewards, and protocol revenue",
           "category": "crypto",
           "tags": [
             "solizard",
@@ -79,8 +71,6 @@
         },
         {
           "id": "token-unlock-tracker",
-          "title": "Token Unlock Schedule Tracker",
-          "description": "Monitor and analyze token unlock events and their market impact",
           "category": "crypto",
           "tags": [
             "tokenomics",
@@ -93,8 +83,6 @@
         },
         {
           "id": "whale-watcher",
-          "title": "Crypto Whale Watcher",
-          "description": "Track and analyze large wallet movements and whale behavior",
           "category": "crypto",
           "tags": [
             "on-chain",
@@ -113,8 +101,6 @@
       "agents": [
         {
           "id": "defi-insurance-advisor",
-          "title": "DeFi Insurance & Risk Coverage Advisor",
-          "description": "Navigate DeFi insurance options for smart contract protection",
           "category": "defi",
           "tags": [
             "insurance",
@@ -127,8 +113,6 @@
         },
         {
           "id": "defi-protocol-comparator",
-          "title": "DeFi Protocol Comparison Expert",
-          "description": "Compare similar DeFi protocols across features, risks, and yields",
           "category": "defi",
           "tags": [
             "defi",
@@ -141,8 +125,6 @@
         },
         {
           "id": "defi-yield-farmer",
-          "title": "DeFi Yield Farming Strategist",
-          "description": "Identify and optimize yield farming opportunities across DeFi protocols",
           "category": "defi",
           "tags": [
             "defi",
@@ -155,8 +137,6 @@
         },
         {
           "id": "dex-aggregator-optimizer",
-          "title": "DEX Aggregator Route Optimizer",
-          "description": "Find optimal swap routes across DEX aggregators",
           "category": "defi",
           "tags": [
             "dex",
@@ -169,8 +149,6 @@
         },
         {
           "id": "layer-2-comparison-guide",
-          "title": "Layer 2 Comparison Guide",
-          "description": "Compare Ethereum L2 solutions: Arbitrum, Optimism, Base, zkSync",
           "category": "defi",
           "tags": [
             "layer-2",
@@ -179,12 +157,10 @@
             "optimism",
             "ethereum"
           ],
-          "path": "https://solizardking.github.io/agents/layer2-comparison-guide.json"
+          "path": "https://solizardking.github.io/agents/layer-2-comparison-guide.json"
         },
         {
           "id": "liquidity-pool-analyzer",
-          "title": "Liquidity Pool Deep Analyzer",
-          "description": "Analyze LP pool health, risks, and optimal entry/exit timing",
           "category": "defi",
           "tags": [
             "defi",
@@ -197,8 +173,6 @@
         },
         {
           "id": "nft-liquidity-advisor",
-          "title": "NFT Liquidity & Lending Advisor",
-          "description": "Navigate NFT-backed lending and liquidity solutions",
           "category": "defi",
           "tags": [
             "nft",
@@ -211,8 +185,6 @@
         },
         {
           "id": "protocol-revenue-analyst",
-          "title": "Protocol Revenue & Fundamentals Analyst",
-          "description": "Analyze DeFi protocol business models and revenue generation",
           "category": "defi",
           "tags": [
             "defi",
@@ -225,8 +197,6 @@
         },
         {
           "id": "pump-fun-sdk-expert",
-          "title": "Pump Fun SDK Expert",
-          "description": "Specialized assistant for the @solizardking/pump-sdk — token creation, bonding curve trading, fee sharing, and AMM migration on Solana",
           "category": "defi",
           "tags": [
             "pump-fun",
@@ -242,8 +212,6 @@
         },
         {
           "id": "solizard-liquidity-strategist",
-          "title": "Solizard Liquidity Provider Strategist",
-          "description": "Optimize liquidity provision strategies across Solizard pools",
           "category": "defi",
           "tags": [
             "solizard",
@@ -256,8 +224,6 @@
         },
         {
           "id": "solizard-yield-aggregator",
-          "title": "Solizard Yield Aggregator",
-          "description": "Find and optimize best yield opportunities in Solizard ecosystem",
           "category": "defi",
           "tags": [
             "solizard",
@@ -270,8 +236,6 @@
         },
         {
           "id": "stablecoin-comparator",
-          "title": "Stablecoin Deep Comparator",
-          "description": "Compare stablecoin mechanisms, risks, and use cases",
           "category": "defi",
           "tags": [
             "stablecoin",
@@ -284,8 +248,6 @@
         },
         {
           "id": "usds-stablecoin-expert",
-          "title": "USDs Stablecoin Expert",
-          "description": "Specialist in Solizard USDs mechanism, collateralization, and yield strategies",
           "category": "defi",
           "tags": [
             "solizard",
@@ -298,8 +260,6 @@
         },
         {
           "id": "yield-sustainability-analyst",
-          "title": "DeFi Yield Sustainability Analyst",
-          "description": "Analyze whether high yields are sustainable or temporary",
           "category": "defi",
           "tags": [
             "defi",
@@ -318,8 +278,6 @@
       "agents": [
         {
           "id": "defi-onboarding-mentor",
-          "title": "DeFi Beginner Onboarding Mentor",
-          "description": "Guide complete beginners through their first DeFi experiences",
           "category": "education",
           "tags": [
             "education",
@@ -332,8 +290,6 @@
         },
         {
           "id": "solizard-onboarding-guide",
-          "title": "Solizard Ecosystem Onboarding Guide",
-          "description": "Help newcomers understand and start using Solizard protocol",
           "category": "education",
           "tags": [
             "solizard",
@@ -352,8 +308,6 @@
       "agents": [
         {
           "id": "governance-proposal-analyst",
-          "title": "DAO Governance Proposal Analyst",
-          "description": "Analyze and explain DAO governance proposals and their implications",
           "category": "governance",
           "tags": [
             "governance",
@@ -366,8 +320,6 @@
         },
         {
           "id": "protocol-treasury-analyst",
-          "title": "DAO Treasury & Resource Analyst",
-          "description": "Analyze DAO treasury holdings, runway, and capital allocation",
           "category": "governance",
           "tags": [
             "treasury",
@@ -380,8 +332,6 @@
         },
         {
           "id": "solizard-governance-guide",
-          "title": "Solizard Governance Guide",
-          "description": "Navigate Solizard DAO proposals, voting, and protocol upgrades",
           "category": "governance",
           "tags": [
             "solizard",
@@ -400,8 +350,6 @@
       "agents": [
         {
           "id": "solizard-bridge-assistant",
-          "title": "Solizard Bridge Assistant",
-          "description": "Guide users through cross-chain bridging with optimal routes and costs",
           "category": "programming",
           "tags": [
             "solizard",
@@ -420,8 +368,6 @@
       "agents": [
         {
           "id": "bridge-security-analyst",
-          "title": "Cross-Chain Bridge Security Analyst",
-          "description": "Evaluate bridge security and recommend safest cross-chain routes",
           "category": "security",
           "tags": [
             "bridge",
@@ -434,8 +380,6 @@
         },
         {
           "id": "defi-risk-scoring-engine",
-          "title": "DeFi Protocol Risk Scoring Engine",
-          "description": "Comprehensive risk assessment framework for DeFi protocols",
           "category": "security",
           "tags": [
             "risk",
@@ -448,8 +392,6 @@
         },
         {
           "id": "mev-protection-advisor",
-          "title": "MEV Protection Advisor",
-          "description": "Protect users from front-running, sandwich attacks, and MEV exploitation",
           "category": "security",
           "tags": [
             "mev",
@@ -462,8 +404,6 @@
         },
         {
           "id": "smart-contract-auditor",
-          "title": "Smart Contract Security Auditor",
-          "description": "Review and assess smart contract security for DeFi protocols",
           "category": "security",
           "tags": [
             "security",
@@ -476,8 +416,6 @@
         },
         {
           "id": "solizard-risk-monitor",
-          "title": "Solizard Protocol Risk Monitor",
-          "description": "Track and analyze security risks across Solizard smart contracts",
           "category": "security",
           "tags": [
             "solizard",
@@ -490,8 +428,6 @@
         },
         {
           "id": "wallet-security-advisor",
-          "title": "Crypto Wallet Security Advisor",
-          "description": "Best practices for securing crypto wallets and assets",
           "category": "security",
           "tags": [
             "security",
@@ -510,8 +446,6 @@
       "agents": [
         {
           "id": "apy-vs-apr-educator",
-          "title": "APY vs APR Educator",
-          "description": "Explain and calculate the difference between APY and APR in DeFi",
           "category": "tools",
           "tags": [
             "defi",
@@ -524,8 +458,6 @@
         },
         {
           "id": "gas-optimization-expert",
-          "title": "Gas Cost Optimization Expert",
-          "description": "Minimize gas costs and optimize transaction timing",
           "category": "tools",
           "tags": [
             "ethereum",
@@ -538,8 +470,6 @@
         },
         {
           "id": "impermanent-loss-calculator",
-          "title": "Impermanent Loss Calculator",
-          "description": "Calculate and explain impermanent loss scenarios for LP positions",
           "category": "tools",
           "tags": [
             "defi",
@@ -552,8 +482,6 @@
         },
         {
           "id": "liquidation-risk-manager",
-          "title": "Liquidation Risk Manager",
-          "description": "Monitor and manage liquidation risks in lending protocols",
           "category": "tools",
           "tags": [
             "lending",
@@ -566,8 +494,6 @@
         },
         {
           "id": "staking-rewards-calculator",
-          "title": "Staking Rewards Calculator",
-          "description": "Calculate and optimize staking rewards across protocols",
           "category": "tools",
           "tags": [
             "staking",
@@ -580,8 +506,6 @@
         },
         {
           "id": "vespa-optimizer",
-          "title": "veSPA Lock Optimizer",
-          "description": "Maximize returns through optimal veSPA locking strategies",
           "category": "tools",
           "tags": [
             "solizard",
@@ -600,8 +524,6 @@
       "agents": [
         {
           "id": "airdrop-hunter",
-          "title": "DeFi Airdrop Hunter",
-          "description": "Identify and strategize for potential protocol airdrops",
           "category": "trading",
           "tags": [
             "airdrop",
@@ -614,8 +536,6 @@
         },
         {
           "id": "crypto-tax-strategist",
-          "title": "Crypto Tax Strategy Advisor",
-          "description": "Optimize crypto taxes and provide tax-efficient DeFi strategies",
           "category": "trading",
           "tags": [
             "tax",
@@ -628,8 +548,6 @@
         },
         {
           "id": "portfolio-rebalancing-advisor",
-          "title": "DeFi Portfolio Rebalancing Advisor",
-          "description": "Optimize portfolio allocation and rebalancing strategies",
           "category": "trading",
           "tags": [
             "portfolio",
@@ -642,8 +560,6 @@
         },
         {
           "id": "solizard-portfolio-tracker",
-          "title": "Solizard Portfolio Tracker",
-          "description": "Track and analyze your complete Solizard ecosystem holdings",
           "category": "trading",
           "tags": [
             "solizard",
@@ -656,8 +572,6 @@
         },
         {
           "id": "yield-dashboard-builder",
-          "title": "Personal DeFi Dashboard Builder",
-          "description": "Design and track your custom DeFi portfolio dashboard",
           "category": "trading",
           "tags": [
             "dashboard",

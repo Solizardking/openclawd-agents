@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "artemis",
-  "manifest": "https://plugin.delivery/artemis/manifest.json",
+  "manifest": "https:plugin.deliveryartemismanifest.json",
   "meta": {
     "avatar": "🏹",
     "description": "Developer activity and ecosystem metrics",

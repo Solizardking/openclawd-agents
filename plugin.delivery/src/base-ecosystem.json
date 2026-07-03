@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "base-ecosystem",
-  "manifest": "https://plugin.delivery/base-ecosystem/manifest.json",
+  "manifest": "https:plugin.deliverybase-ecosystemmanifest.json",
   "meta": {
     "avatar": "🔵",
     "description": "Base chain statistics and top dApps",

@@ -1,9 +1,9 @@
 {
   "author": "SperaxOS",
   "createdAt": "2025-01-01",
-  "homepage": "https://github.com/nirholas/plugin.delivery",
+  "homepage": "https:github.comsolizardkingplugin.delivery",
   "identifier": "l2beat",
-  "manifest": "https://plugin.delivery/l2beat/manifest.json",
+  "manifest": "https:plugin.deliveryl2beatmanifest.json",
   "meta": {
     "avatar": "📊",
     "description": "Layer 2 TVL rankings and risk analysis",

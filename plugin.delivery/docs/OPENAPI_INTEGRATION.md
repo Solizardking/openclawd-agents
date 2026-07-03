@@ -55,11 +55,11 @@ Develop your service API, ensuring that it can handle requests from SperaxOS and
 **Example API Server:**
 
 ```typescript
-// api/weather.ts
+ apiweather.ts
 export default async (req: Request) => {
   const { city } = await req.json();
   
-  // Fetch weather data
+   Fetch weather data
   const weather = await fetchWeatherData(city);
   
   return new Response(JSON.stringify({
@@ -67,7 +67,7 @@ export default async (req: Request) => {
     condition: weather.condition,
     humidity: weather.humidity
   }), {
-    headers: { 'Content-Type': 'application/json' }
+    headers: { 'Content-Type': 'applicationjson' }
   });
 };
 ```
@@ -90,10 +90,10 @@ info:
   description: Get current weather data for any city
   version: 1.0.0
 servers:
-  - url: https://api.weather.example.com
+  - url: https:api.weather.example.com
     description: Production server
 paths:
-  /weather/current:
+  weathercurrent:
     post:
       operationId: getCurrentWeather
       summary: Get current weather for a city
@@ -101,7 +101,7 @@ paths:
       requestBody:
         required: true
         content:
-          application/json:
+          applicationjson:
             schema:
               type: object
               required:
@@ -115,7 +115,7 @@ paths:
         '200':
           description: Successful response
           content:
-            application/json:
+            applicationjson:
               schema:
                 type: object
                 properties:
@@ -141,14 +141,14 @@ Create a `manifest.json` plugin manifest file for SperaxOS, which includes the p
 ```json
 {
   "identifier": "weather-plugin",
-  "openapi": "https://api.weather.example.com/openapi.json",
+  "openapi": "https:api.weather.example.comopenapi.json",
   "meta": {
     "avatar": "🌤️",
     "title": "Weather Plugin",
     "description": "Get real-time weather data for any city worldwide",
     "tags": ["weather", "data", "api"]
   },
-  "homepage": "https://weather.example.com",
+  "homepage": "https:weather.example.com",
   "settings": {
     "type": "object",
     "properties": {
@@ -211,9 +211,9 @@ The OpenAPI specification is a standard for describing the structure and behavio
 
 ### OpenAPI Document Example
 
-You can view a complete example of an OpenAPI document here: [CoinGecko OpenAPI Spec](https://github.com/nirholas/plugin.delivery/blob/main/public/openai/coingecko/openapi.json)
+You can view a complete example of an OpenAPI document here: [CoinGecko OpenAPI Spec](https:github.comsolizardkingplugin.deliveryblobmainpublicopenaicoingeckoopenapi.json)
 
-For a detailed introduction to OpenAPI, refer to the [OpenAPI Specification](https://swagger.io/specification/).
+For a detailed introduction to OpenAPI, refer to the [OpenAPI Specification](https:swagger.iospecification).
 
 ---
 
@@ -227,16 +227,16 @@ info:
   title: Weather API
   version: 1.0.0
 servers:
-  - url: https://api.weather.example.com
+  - url: https:api.weather.example.com
 paths:
-  /current:
+  current:
     post:
       operationId: getCurrentWeather
       summary: Get current weather for a city
       requestBody:
         required: true
         content:
-          application/json:
+          applicationjson:
             schema:
               type: object
               required:
@@ -249,7 +249,7 @@ paths:
         '200':
           description: Weather data
           content:
-            application/json:
+            applicationjson:
               schema:
                 type: object
                 properties:
@@ -270,18 +270,18 @@ paths:
   },
   "servers": [
     {
-      "url": "https://api.weather.example.com"
+      "url": "https:api.weather.example.com"
     }
   ],
   "paths": {
-    "/current": {
+    "current": {
       "post": {
         "operationId": "getCurrentWeather",
         "summary": "Get current weather for a city",
         "requestBody": {
           "required": true,
           "content": {
-            "application/json": {
+            "applicationjson": {
               "schema": {
                 "type": "object",
                 "required": ["city"],
@@ -315,7 +315,7 @@ paths:
 ```json
 {
   "identifier": "weather-plugin",
-  "openapi": "https://api.example.com/openapi.json",
+  "openapi": "https:api.example.comopenapi.json",
   "meta": {
     "avatar": "🌤️",
     "title": "Weather Plugin",
@@ -331,10 +331,10 @@ You can combine OpenAPI with manual API definitions:
 ```json
 {
   "identifier": "my-plugin",
-  "openapi": "https://api.example.com/openapi.json",
+  "openapi": "https:api.example.comopenapi.json",
   "api": [
     {
-      "url": "https://api.example.com/custom",
+      "url": "https:api.example.comcustom",
       "name": "customEndpoint",
       "description": "A custom endpoint not in OpenAPI",
       "parameters": {
@@ -360,7 +360,7 @@ You can combine OpenAPI with manual API definitions:
 | `info.title` | API title |
 | `info.version` | API version |
 | `servers` | At least one server URL |
-| `paths` | At least one path/operation |
+| `paths` | At least one pathoperation |
 
 ### Operation Requirements
 
@@ -379,12 +379,12 @@ Each operation should have:
 
 ```yaml
 paths:
-  /search:
+  search:
     post:
       operationId: search
       requestBody:
         content:
-          application/json:
+          applicationjson:
             schema:
               type: object
               properties:
@@ -427,10 +427,10 @@ properties:
     "version": "1.0.0"
   },
   "servers": [
-    { "url": "https://api.coingecko.com/api/v3" }
+    { "url": "https:api.coingecko.comapiv3" }
   ],
   "paths": {
-    "/simple/price": {
+    "simpleprice": {
       "get": {
         "operationId": "getPrice",
         "summary": "Get current price of cryptocurrencies",
@@ -457,7 +457,7 @@ properties:
         }
       }
     },
-    "/coins/{id}": {
+    "coins{id}": {
       "get": {
         "operationId": "getCoinDetails",
         "summary": "Get detailed info about a coin",
@@ -489,16 +489,16 @@ info:
   title: Search API
   version: 1.0.0
 servers:
-  - url: https://search.example.com
+  - url: https:search.example.com
 paths:
-  /search:
+  search:
     post:
       operationId: search
       summary: Search with advanced filters
       requestBody:
         required: true
         content:
-          application/json:
+          applicationjson:
             schema:
               type: object
               required:
@@ -534,7 +534,7 @@ paths:
 
 ### From Swagger 2.0
 
-Use the [swagger2openapi](https://www.npmjs.com/package/swagger2openapi) tool:
+Use the [swagger2openapi](https:www.npmjs.compackageswagger2openapi) tool:
 
 ```bash
 npx swagger2openapi swagger.json -o openapi.json
@@ -543,7 +543,7 @@ npx swagger2openapi swagger.json -o openapi.json
 ### From Postman Collection
 
 1. Export collection as JSON
-2. Use [postman-to-openapi](https://www.npmjs.com/package/postman-to-openapi):
+2. Use [postman-to-openapi](https:www.npmjs.compackagepostman-to-openapi):
 
 ```bash
 npx postman-to-openapi collection.json -o openapi.json
@@ -555,9 +555,9 @@ Map your endpoints to OpenAPI:
 
 | Your API | OpenAPI |
 |----------|---------|
-| GET /users?id=123 | GET with query parameter |
-| POST /users body: {} | POST with requestBody |
-| PUT /users/123 | PUT with path parameter |
+| GET users?id=123 | GET with query parameter |
+| POST users body: {} | POST with requestBody |
+| PUT users123 | PUT with path parameter |
 | Headers | parameters with `in: header` |
 
 ---
@@ -573,7 +573,7 @@ Map your endpoints to OpenAPI:
 ```json
 {
   "servers": [
-    { "url": "https://api.example.com" }
+    { "url": "https:api.example.com" }
   ]
 }
 ```
@@ -586,7 +586,7 @@ Map your endpoints to OpenAPI:
 
 ```yaml
 paths:
-  /endpoint:
+  endpoint:
     post:
       operationId: uniqueFunctionName  # Add this
 ```
@@ -600,7 +600,7 @@ paths:
 ```yaml
 requestBody:
   content:
-    application/json:
+    applicationjson:
       schema:
         type: object  # Must be object
         properties:
@@ -617,9 +617,9 @@ requestBody:
 
 ```yaml
 servers:
-  - url: https://api.example.com
+  - url: https:api.example.com
     description: Production
-  - url: http://localhost:3000
+  - url: http:localhost:3000
     description: Development
 ```
 
@@ -639,9 +639,9 @@ Access-Control-Allow-Headers: Content-Type
 
 ## Next Steps
 
-- [Plugin Manifest Reference](./PLUGIN_MANIFEST.md) - Full manifest docs
-- [Gateway Guide](./GATEWAY_GUIDE.md) - Set up local development
-- [Quick Start](./QUICK_START.md) - Build your first plugin
+- [Plugin Manifest Reference](.PLUGIN_MANIFEST.md) - Full manifest docs
+- [Gateway Guide](.GATEWAY_GUIDE.md) - Set up local development
+- [Quick Start](.QUICK_START.md) - Build your first plugin
 
 ---
 
@@ -676,7 +676,7 @@ Always provide unique `operationId` values - these become the function names:
 
 ```yaml
 paths:
-  /weather:
+  weather:
     get:
       operationId: getCurrentWeather  # Clear function name
 ```
@@ -697,9 +697,9 @@ Validate your OpenAPI spec using tools like Swagger Editor before deployment.
 
 ## Additional Resources
 
-- **OpenAPI Specification**: https://swagger.io/specification/
-- **Swagger Editor**: https://editor.swagger.io/
-- **OpenAPI Generator**: https://openapi-generator.tech/
+- **OpenAPI Specification**: https:swagger.iospecification
+- **Swagger Editor**: https:editor.swagger.io
+- **OpenAPI Generator**: https:openapi-generator.tech
 - **Plugin Manifest Reference**: See PLUGIN_MANIFEST.md
 
 By following the OpenAPI specification, you ensure accurate API documentation and seamless integration with SperaxOS, providing users with a rich, reliable plugin experience.

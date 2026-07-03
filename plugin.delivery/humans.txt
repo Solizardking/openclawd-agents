@@ -1,9 +1,9 @@
-/* TEAM */
-Creator: nirholas
-GitHub: https://github.com/nirholas
+* TEAM *
+Creator: solizardking
+GitHub: https:github.comsolizardking
 From: Earth
 
-/* SITE */
+* SITE *
 Last update: 2026-02-11
 Language: English
 Doctype: Markdown

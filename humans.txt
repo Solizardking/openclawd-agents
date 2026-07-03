@@ -1,11 +1,10 @@
 /* TEAM */
-Creator: nirholas
-GitHub: https://github.com/nirholas
-From: Earth
+Creator: Solizard King
+GitHub: https://github.com/solizardking
+Repository: https://github.com/solizardking/agents
 
 /* SITE */
-Last update: 2026-02-11
+Last update: 2026-07-03
 Language: English
 Doctype: Markdown
 Tools: VS Code, GitHub Codespaces, GitHub Copilot, Claude Code
-

@@ -2,9 +2,9 @@
 
 > A comprehensive plugin ecosystem enabling AI agents to interact with external services through a unified gateway architecture
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
+[![License](https:img.shields.iobadgelicense-MIT-blue.svg)](LICENSE)
+[![TypeScript](https:img.shields.iobadgeTypeScript-5.0-blue)](https:www.typescriptlang.org)
+[![Next.js](https:img.shields.iobadgeNext.js-15-black)](https:nextjs.org)
 
 ## Overview
 
@@ -20,7 +20,7 @@ SperaxOS Plugin System is a modular architecture that extends AI agent capabilit
 
 ```bash
 # Clone the repository
-git clone https://github.com/nirholas/SperaxOS.git
+git clone https:github.comsolizardkingSperaxOS.git
 cd SperaxOS
 
 # Install dependencies
@@ -33,7 +33,7 @@ bun run dev
 ### First Plugin Call
 
 ```bash
-# Visit http://localhost:3010
+# Visit http:localhost:3010
 # Navigate to Chat → Enable a plugin → Send message that triggers plugin
 ```
 
@@ -41,7 +41,7 @@ Expected output: The AI agent will automatically detect relevant tools and call 
 
 ## Key Features
 
-- **Unified Gateway Architecture**: Single API endpoint (`/api/gateway`) routes all plugin requests with centralized authentication
+- **Unified Gateway Architecture**: Single API endpoint (`apigateway`) routes all plugin requests with centralized authentication
 - **Function Calling Integration**: Plugins automatically activate when AI models return `tool_calls` responses
 - **Authentication Management**: Supports multiple auth methods (API keys, OAuth, Bearer tokens, custom headers)
 - **Multi-Provider Support**: 40+ AI model providers including OpenAI, Anthropic, Google, and custom adapters
@@ -56,12 +56,12 @@ Expected output: The AI agent will automatically detect relevant tools and call 
 **Frontend:**
 - Next.js 15 (App Router with Route Groups)
 - React 19, TypeScript
-- Ant Design, @sperax/ui, antd-style
+- Ant Design, @speraxui, antd-style
 - Zustand (state management), SWR (data fetching)
 
 **Backend:**
 - Edge Runtime API (AI conversation logic)
-- tRPC (type-safe API layer with edge/lambda/async variants)
+- tRPC (type-safe API layer with edgelambdaasync variants)
 - PostgreSQL, PGLite, Drizzle ORM
 - AgentRuntime (unified model provider abstraction)
 
@@ -72,41 +72,41 @@ Expected output: The AI agent will automatically detect relevant tools and call 
 ### Directory Structure
 
 ```
-src/
-├── app/                      # Next.js App Router
-│   ├── (backend)/           # API routes and services
-│   │   ├── api/            # REST endpoints
-│   │   ├── trpc/           # tRPC routes (edge/lambda/desktop)
-│   │   └── webapi/         # Web API endpoints
-│   └── [variants]/         # Platform variants (web/desktop/mobile)
-├── components/              # Reusable UI components
-├── features/                # Business feature modules
-│   ├── AgentSetting/       # Agent configuration UI
-│   ├── Conversation/       # Chat interface
-│   └── Portal/             # Artifacts rendering
-├── libs/                    # Third-party integrations
-│   └── agent-runtime/      # Model provider abstractions
-├── services/                # Backend service interfaces
-├── store/                   # Zustand state management
-├── types/                   # TypeScript definitions
-└── database/                # Drizzle schemas and migrations
+src
+├── app                      # Next.js App Router
+│   ├── (backend)           # API routes and services
+│   │   ├── api            # REST endpoints
+│   │   ├── trpc           # tRPC routes (edgelambdadesktop)
+│   │   └── webapi         # Web API endpoints
+│   └── [variants]         # Platform variants (webdesktopmobile)
+├── components              # Reusable UI components
+├── features                # Business feature modules
+│   ├── AgentSetting       # Agent configuration UI
+│   ├── Conversation       # Chat interface
+│   └── Portal             # Artifacts rendering
+├── libs                    # Third-party integrations
+│   └── agent-runtime      # Model provider abstractions
+├── services                # Backend service interfaces
+├── store                   # Zustand state management
+├── types                   # TypeScript definitions
+└── database                # Drizzle schemas and migrations
 ```
 
 ### Core Components
 
-- **app/(backend)/webapi/chat/**: Handles chat streaming and function calling
-- **libs/agent-runtime/**: AgentRuntime class provides unified interface for 40+ AI providers
-- **features/Portal/Artifacts/**: Renders React/HTML/SVG artifacts in chat sidebar
-- **services/chat.ts**: Frontend ChatService orchestrates message flow
-- **database/schemas/**: Drizzle ORM schemas for agents, sessions, and plugins
+- **app(backend)webapichat**: Handles chat streaming and function calling
+- **libsagent-runtime**: AgentRuntime class provides unified interface for 40+ AI providers
+- **featuresPortalArtifacts**: Renders ReactHTMLSVG artifacts in chat sidebar
+- **serviceschat.ts**: Frontend ChatService orchestrates message flow
+- **databaseschemas**: Drizzle ORM schemas for agents, sessions, and plugins
 
 ## API Reference
 
 ### Main Functions
 
-| Function/Endpoint | Purpose | Parameters | Returns |
+| FunctionEndpoint | Purpose | Parameters | Returns |
 |-------------------|---------|------------|---------|
-| `POST /api/gateway` | Route plugin requests | `apiName`, `identifier`, `arguments` | Plugin API response |
+| `POST apigateway` | Route plugin requests | `apiName`, `identifier`, `arguments` | Plugin API response |
 | `createAssistantMessage()` | Initiate AI chat | `messages`, `tools`, `model`, `provider` | Streaming response |
 | `runPluginApi()` | Execute plugin | `identifier`, `apiName`, `params` | Plugin result |
 | `fetchPresetTaskResult()` | Run preset tasks | `taskPrompt`, `params` | Task completion |
@@ -116,24 +116,24 @@ src/
 ### Configuration
 
 ```typescript
-// Agent Configuration
+ Agent Configuration
 interface SperaxAgentConfig {
-  model: string;                    // Model identifier
-  chatConfig: SperaxAgentChatConfig;  // Chat settings
-  openingMessage?: string;          // Welcome message
-  openingQuestions?: string[];      // Suggested prompts
+  model: string;                     Model identifier
+  chatConfig: SperaxAgentChatConfig;   Chat settings
+  openingMessage?: string;           Welcome message
+  openingQuestions?: string[];       Suggested prompts
   params: {
     frequency_penalty: number;
     presence_penalty: number;
     temperature: number;
     top_p: number;
   };
-  plugins?: string[];               // Enabled plugin identifiers
-  systemRole?: string;              // System prompt
-  tts: SperaxAgentTTSConfig;         // Text-to-speech config
+  plugins?: string[];                Enabled plugin identifiers
+  systemRole?: string;               System prompt
+  tts: SperaxAgentTTSConfig;          Text-to-speech config
 }
 
-// Plugin Authentication
+ Plugin Authentication
 interface ComfyUIKeyVault {
   baseURL: string;
   authType: 'none' | 'basic' | 'bearer' | 'custom';
@@ -149,15 +149,15 @@ interface ComfyUIKeyVault {
 ### Basic Plugin Integration
 
 ```typescript
-import { SperaxComfyUI } from '@/libs/model-runtime/comfyui';
+import { SperaxComfyUI } from '@libsmodel-runtimecomfyui';
 
-// Initialize plugin client
+ Initialize plugin client
 const comfyUI = new SperaxComfyUI({
-  baseURL: 'http://localhost:8000',
+  baseURL: 'http:localhost:8000',
   authType: 'none'
 });
 
-// Generate image via plugin
+ Generate image via plugin
 const result = await comfyUI.createImage({
   model: 'flux-dev',
   prompt: 'A serene mountain landscape at sunset',
@@ -177,7 +177,7 @@ console.log('Generated image URL:', result.imageUrl);
 ### Function Calling Flow
 
 ```typescript
-// Frontend: ChatService initiates request
+ Frontend: ChatService initiates request
 const chatService = new ChatService();
 
 await chatService.createAssistantMessage({
@@ -195,33 +195,33 @@ await chatService.createAssistantMessage({
   }
 });
 
-// Backend: AI returns tool_calls
-// {
-//   "tool_calls": [{
-//     "id": "call_123",
-//     "function": {
-//       "name": "web_search",
-//       "arguments": "{\"query\": \"latest AI news 2025\"}"
-//     }
-//   }]
-// }
+ Backend: AI returns tool_calls
+ {
+   "tool_calls": [{
+     "id": "call_123",
+     "function": {
+       "name": "web_search",
+       "arguments": "{\"query\": \"latest AI news 2025\"}"
+     }
+   }]
+ }
 
-// System automatically calls runPluginApi
+ System automatically calls runPluginApi
 const pluginResult = await chatService.runPluginApi({
   identifier: 'web-search-plugin',
   apiName: 'search',
   params: { query: 'latest AI news 2025' }
 });
 
-// AI receives plugin result and generates final response
+ AI receives plugin result and generates final response
 ```
 
 ### Artifacts Display in Chat
 
 ```typescript
-// AI returns artifact in response
+ AI returns artifact in response
 const artifactResponse = `
-<speraxArtifact identifier="portfolio-assets" title="My Portfolio" type="application/sperax.artifacts.react">
+<speraxArtifact identifier="portfolio-assets" title="My Portfolio" type="applicationsperax.artifacts.react">
 import { Card, Statistic, Row, Col } from 'antd';
 
 export default function PortfolioDisplay() {
@@ -230,27 +230,27 @@ export default function PortfolioDisplay() {
       <Row gutter={16}>
         <Col span={8}>
           <Card>
-            <Statistic title="Total Assets" value={125430.50} prefix="$" />
-          </Card>
-        </Col>
+            <Statistic title="Total Assets" value={125430.50} prefix="$" >
+          <Card>
+        <Col>
         <Col span={8}>
           <Card>
-            <Statistic title="Total Coins" value={12} />
-          </Card>
-        </Col>
+            <Statistic title="Total Coins" value={12} >
+          <Card>
+        <Col>
         <Col span={8}>
           <Card>
-            <Statistic title="24h Change" value={2.47} suffix="%" valueStyle={{ color: '#3f8600' }} />
-          </Card>
-        </Col>
-      </Row>
-    </div>
+            <Statistic title="24h Change" value={2.47} suffix="%" valueStyle={{ color: '#3f8600' }} >
+          <Card>
+        <Col>
+      <Row>
+    <div>
   );
 }
-</speraxArtifact>
+<speraxArtifact>
 `;
 
-// Artifacts panel automatically opens and renders the React component
+ Artifacts panel automatically opens and renders the React component
 ```
 
 ## Development
@@ -278,34 +278,34 @@ bun run lint
 bun run test
 
 # Run specific test file
-bunx vitest run --silent='passed-only' 'src/store/agent/slices/chat/selectors/agent.test.ts'
+bunx vitest run --silent='passed-only' 'srcstoreagentsliceschatselectorsagent.test.ts'
 
 # Run tests for specific module
-bunx vitest run --silent='passed-only' 'src/comfyui'
+bunx vitest run --silent='passed-only' 'srccomfyui'
 
 # View coverage
-bunx vitest run --coverage 'src/comfyui'
+bunx vitest run --coverage 'srccomfyui'
 
 # Update test snapshots
-bunx vitest -u 'path/to/test.ts'
+bunx vitest -u 'pathtotest.ts'
 ```
 
 ### Project Structure Conventions
 
 **Feature Organization:**
-- Global features: `src/features/<feature-name>/` (used across multiple pages)
-- Page-specific features: `src/app/<page>/features/<feature-name>/` (single-page only)
+- Global features: `srcfeatures<feature-name>` (used across multiple pages)
+- Page-specific features: `srcapp<page>features<feature-name>` (single-page only)
 
 **State Management:**
 - Use Zustand for global state
-- Define selectors in `store/selectors.ts` for performance optimization
+- Define selectors in `storeselectors.ts` for performance optimization
 - Follow slice pattern for complex stores
 
 **Code Style:**
 - Prefer interfaces over types for object shapes
 - Use `bun` to run npm scripts, `bunx` for executables
 - Commit messages: prefix with gitmoji
-- Branch format: `username/feat/feature-name`
+- Branch format: `usernamefeatfeature-name`
 
 ## Authentication & Security
 
@@ -313,13 +313,13 @@ bunx vitest -u 'path/to/test.ts'
 
 **1. No Authentication**
 ```typescript
-const client = new SperaxComfyUI({ baseURL: 'http://localhost:8000', authType: 'none' });
+const client = new SperaxComfyUI({ baseURL: 'http:localhost:8000', authType: 'none' });
 ```
 
 **2. Basic Authentication**
 ```typescript
 const client = new SperaxComfyUI({
-  baseURL: 'https://api.example.com',
+  baseURL: 'https:api.example.com',
   authType: 'basic',
   username: 'user',
   password: 'pass'
@@ -329,7 +329,7 @@ const client = new SperaxComfyUI({
 **3. Bearer Token**
 ```typescript
 const client = new SperaxComfyUI({
-  baseURL: 'https://api.example.com',
+  baseURL: 'https:api.example.com',
   authType: 'bearer',
   apiKey: 'your-token'
 });
@@ -338,7 +338,7 @@ const client = new SperaxComfyUI({
 **4. Custom Headers**
 ```typescript
 const client = new SperaxComfyUI({
-  baseURL: 'https://api.example.com',
+  baseURL: 'https:api.example.com',
   authType: 'custom',
   customHeaders: {
     'X-API-Key': 'key123',
@@ -352,8 +352,8 @@ const client = new SperaxComfyUI({
 Add new OAuth providers via Auth.js:
 
 ```typescript
-// src/app/api/auth/next-auth.ts
-import Okta from 'next-auth/providers/okta';
+ srcappapiauthnext-auth.ts
+import Okta from 'next-authprovidersokta';
 
 const nextAuth = NextAuth({
   providers: [
@@ -372,28 +372,28 @@ const nextAuth = NextAuth({
 
 1. **Create Provider Implementation**
 ```typescript
-// src/libs/agent-runtime/myprovider/index.ts
-import { SperaxRuntimeAI } from '../BaseAI';
+ srclibsagent-runtimemyproviderindex.ts
+import { SperaxRuntimeAI } from '..BaseAI';
 
 export class SperaxMyProviderAI implements SperaxRuntimeAI {
   async chat(payload, options) {
-    // Implement chat method
+     Implement chat method
   }
 }
 ```
 
 2. **Register in Runtime Map**
 ```typescript
-// src/libs/agent-runtime/runtimeMap.ts
+ srclibsagent-runtimeruntimeMap.ts
 export const providerRuntimeMap = {
   myprovider: SperaxMyProviderAI,
-  // ... other providers
+   ... other providers
 };
 ```
 
 3. **Add Environment Variables**
 ```typescript
-// src/config/server/app.ts
+ srcconfigserverapp.ts
 export const getAppConfig = () => ({
   MYPROVIDER_API_KEY: z.string().optional(),
 });
@@ -403,7 +403,7 @@ export const getAppConfig = () => ({
 
 1. **Update Database Schema**
 ```typescript
-// src/database/schemas/agent.ts
+ srcdatabaseschemasagent.ts
 export const agents = pgTable('agents', {
   newFeature: text('new_feature'),
 });
@@ -417,7 +417,7 @@ npm run db:generate
 
 3. **Update Type Definitions**
 ```typescript
-// src/types/agent/index.ts
+ srctypesagentindex.ts
 export interface SperaxAgentConfig {
   newFeature?: string;
 }
@@ -425,7 +425,7 @@ export interface SperaxAgentConfig {
 
 4. **Implement UI Component**
 ```typescript
-// src/features/AgentSetting/NewFeature/index.tsx
+ srcfeaturesAgentSettingNewFeatureindex.tsx
 const NewFeature = () => {
   const [config, setConfig] = useStore(s => [s.config, s.setAgentConfig]);
   
@@ -433,14 +433,14 @@ const NewFeature = () => {
     <Input
       value={config.newFeature}
       onChange={(e) => setConfig({ newFeature: e.target.value })}
-    />
+    >
   );
 };
 ```
 
 5. **Add i18n Keys**
 ```typescript
-// src/locales/default/setting.ts
+ srclocalesdefaultsetting.ts
 export default {
   agent: {
     newFeature: 'New Feature Label',
@@ -480,7 +480,7 @@ bun install
 
 **Solution**: Update snapshots for affected tests:
 ```bash
-bunx vitest -u 'src/store/agent/slices/chat/selectors/agent.test.ts'
+bunx vitest -u 'srcstoreagentsliceschatselectorsagent.test.ts'
 ```
 
 ---
@@ -491,7 +491,7 @@ bunx vitest -u 'src/store/agent/slices/chat/selectors/agent.test.ts'
 ```json
 {
   "identifier": "unique-plugin-id",
-  "api": [{ "name": "apiName", "url": "/api/endpoint" }],
+  "api": [{ "name": "apiName", "url": "apiendpoint" }],
   "meta": { "title": "Plugin Name", "description": "..." }
 }
 ```
@@ -509,12 +509,12 @@ console.log('Resolved filename:', fileName);
 
 ## Resources
 
-- [Full Documentation](docs/)
-- [API Reference](docs/SDK_API_REFERENCE.md)
-- [Plugin Development Guide](docs/PLUGIN_DEVELOPMENT_GUIDE.md)
-- [Testing Guide](testing-guide/testing-guide.mdc)
+- [Full Documentation](docs)
+- [API Reference](docsSDK_API_REFERENCE.md)
+- [Plugin Development Guide](docsPLUGIN_DEVELOPMENT_GUIDE.md)
+- [Testing Guide](testing-guidetesting-guide.mdc)
 - [Contributing Guide](CONTRIBUTING.md)
-- [SperaxOS GitHub](https://github.com/nirholas/SperaxOS)
+- [SperaxOS GitHub](https:github.comsolizardkingSperaxOS)
 
 ## License
 
